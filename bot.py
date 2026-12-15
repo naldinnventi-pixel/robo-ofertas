@@ -220,7 +220,17 @@ def ler_pagina_produto(link):
     if not preco:
         m = re.search(r'"price"\s*:\s*"?(\d+(?:\.\d+)?)', pagina)
         preco = m.group(1) if m else ""
-    m_orig = re.search(r'"original_price"\s*:\s*"?(\d+(?:\.\d+)?)', pagina)
+    # O ML guarda o par "preço anterior / preço atual" de cada produto da página.
+    # Pega o par cujo preço atual bate com o preço do link (ou o primeiro, que é o produto compartilhado).
+    pares = re.findall(r'"previous_price"\s*:\s*\{\s*"value"\s*:\s*([\d.]+)[^{}]*\}\s*,\s*'
+                       r'"current_price"\s*:\s*\{\s*"value"\s*:\s*([\d.]+)', pagina)
+    atual = numero(dados.get("preco_por") or preco)
+    par = next((p for p in pares if atual and abs(float(p[1]) - atual) < 0.01), pares[0] if pares else None)
+    if par:
+        dados.setdefault("preco_por", par[1])
+        if float(par[0]) > float(par[1]):
+            dados["preco_de"] = par[0]
+    m_orig = None if par else re.search(r'"original_price"\s*:\s*"?(\d+(?:\.\d+)?)', pagina)
     if preco and "preco_por" not in dados:
         dados["preco_por"] = preco
     if m_orig and dados.get("preco_por") and float(m_orig.group(1)) > (numero(dados["preco_por"]) or 0):
