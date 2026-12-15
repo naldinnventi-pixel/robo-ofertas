@@ -4,7 +4,7 @@ name: Postar oferta
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # a cada 30 min (o GitHub pode atrasar alguns minutos)
+    - cron: "*/15 11-23,0 * * *"   # a cada 15 min, das 8h às 22h (horário de Brasília)
   workflow_dispatch:          # botão "Run workflow" para postar na hora
 
 permissions:
@@ -27,7 +27,7 @@ jobs:
           ML_APP_ID: ${{ secrets.ML_APP_ID }}
           ML_SECRET: ${{ secrets.ML_SECRET }}
           ML_CODE: ${{ secrets.ML_CODE }}
-          POR_RODADA: "2"
+          POR_RODADA: "1"
           DESCONTO_MINIMO: "20"
           HORARIO_INICIO: "8"
           HORARIO_FIM: "22"
