@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write             # para salvar a data de envio na planilha
 
+concurrency:
+  group: estado-do-robo
+  cancel-in-progress: false
+
 jobs:
   postar:
     runs-on: ubuntu-latest
@@ -40,4 +44,5 @@ jobs:
           git add ofertas.csv
           if [ -f estado.json ]; then git add estado.json; fi
           git diff --cached --quiet || git commit -m "oferta enviada"
+          git pull --rebase -q || true
           git push

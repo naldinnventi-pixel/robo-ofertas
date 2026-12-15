@@ -1,0 +1,57 @@
+# Vídeos diários: ofertas (~12h) e Rattech (~14h, horário de Brasília).
+# Manda no seu privado do Telegram e publica no Instagram (se configurado).
+name: Videos diarios
+
+on:
+  schedule:
+    - cron: "53 14 * * *"   # 11:53 em Brasília -> vídeo das ofertas
+    - cron: "47 16 * * *"   # 13:47 em Brasília -> post da Rattech
+  workflow_dispatch:
+    inputs:
+      qual:
+        description: "Qual vídeo gerar agora"
+        type: choice
+        options: [ofertas, rattech]
+        default: ofertas
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estado-do-robo
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pillow==11.* && ffmpeg -version | head -1
+      - name: Gerar e publicar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          IG_TOKEN_RATTECH: ${{ secrets.IG_TOKEN_RATTECH }}
+          IG_USUARIO_RATTECH: ${{ secrets.IG_USUARIO_RATTECH }}
+          IG_TOKEN_ACHADINHOS: ${{ secrets.IG_TOKEN_ACHADINHOS }}
+          IG_USUARIO_ACHADINHOS: ${{ secrets.IG_USUARIO_ACHADINHOS }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then QUAL="${{ inputs.qual }}";
+          elif [ "${{ github.event.schedule }}" = "47 16 * * *" ]; then QUAL=rattech; else QUAL=ofertas; fi
+          echo "Gerando: $QUAL"
+          if [ "$QUAL" = "rattech" ]; then python rattech_diario.py; else python ofertas_diario.py; fi
+      - name: Salvar estado
+        if: always()
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add rattech/posts.csv
+          if [ -f estado.json ]; then git add estado.json; fi
+          git diff --cached --quiet || git commit -m "video diario"
+          git pull --rebase -q || true
+          git push
