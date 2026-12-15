@@ -1,0 +1,23 @@
+{
+  "achadinhos": {
+    "nome": "Achadinhos Tecno",
+    "grupo_link": "t.me/+318YQYZLKxIxZTcx",
+    "instagram": "@achadinhostecno",
+    "cor_fundo": "#120E22",
+    "cor_destaque": "#39FF88",
+    "cor_texto": "#FFFFFF",
+    "hashtags": "#achadinhos #promoção #ofertas #mercadolivre #gamer #setupgamer #pcgamer #desconto"
+  },
+  "rattech": {
+    "nome": "RATTECH",
+    "slogan": "Tecnologia que resolve. Inovação que transforma.",
+    "whatsapp": "(79) 99899-1337",
+    "site": "rattech.netlify.app",
+    "instagram": "@rattech.br",
+    "cidade": "Itabaiana-SE",
+    "cor_fundo": "#0B1220",
+    "cor_destaque": "#22D3EE",
+    "cor_texto": "#FFFFFF",
+    "hashtags": "#rattech #itabaiana #sergipe #assistenciatecnica #informatica #tecnologia #notebook #computador"
+  }
+}

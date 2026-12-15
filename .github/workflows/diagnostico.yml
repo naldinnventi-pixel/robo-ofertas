@@ -1,0 +1,28 @@
+name: Diagnostico pagina ML
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "Link do produto"
+        required: true
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ler pagina
+        env:
+          LINK: ${{ inputs.link }}
+        run: |
+          python3 - <<'PY'
+          import os, re, urllib.request
+          req = urllib.request.Request(os.environ["LINK"], headers={
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+              "Accept-Language": "pt-BR,pt;q=0.9"})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              url = r.geturl(); p = r.read(3_000_000).decode("utf-8", "ignore")
+          print("URL FINAL:", url[:300]); print("TAMANHO:", len(p))
+          for chave in ["original_price", "previous", "Antes", "regular_amount", "price\":", "og:title", "andes-money-amount__fraction", "discount", "OFF"]:
+              achados = [m.start() for m in re.finditer(re.escape(chave), p)][:4]
+              for a in achados:
+                  print(f"--- {chave} @{a}:", re.sub(r"\s+", " ", p[max(0, a-150):a+250]))
+          PY
