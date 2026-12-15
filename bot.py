@@ -238,6 +238,11 @@ def ler_atualizacoes(estado, ofertas, topicos):
             if chat.get("type") == "supergroup" and not estado.get("grupo"):
                 estado["grupo"] = chat["id"]
                 print(f"Grupo encontrado: {chat.get('title')} ({chat['id']})")
+                if estado.get("dono"):
+                    tg("sendMessage", {"chat_id": estado["dono"], "text":
+                       f"✅ Grupo conectado: {chat.get('title')}. Vou criar os tópicos e começar a postar."})
+            elif chat.get("type") == "group":
+                print(f"O grupo '{chat.get('title')}' está sem Tópicos ligados: ligue Tópicos nas configurações dele.")
         msg = upd.get("message") or {}
         if (msg.get("chat") or {}).get("type") != "private":
             continue
@@ -275,14 +280,22 @@ def preparar(estado, topicos):
     if os.environ.get("TELEGRAM_GRUPO"):
         estado["grupo"] = int(os.environ["TELEGRAM_GRUPO"])
     if not estado.get("grupo"):
-        sys.exit("Não achei o grupo. Adicione o robô como admin no grupo (com Tópicos ligados), "
-                 "mande qualquer mensagem lá e rode de novo.")
+        print("Ainda não achei o grupo: mande /ativar dentro do grupo. As ofertas ficam na fila.")
+        if estado.get("dono") and not estado.get("avisou_grupo"):
+            tg("sendMessage", {"chat_id": estado["dono"], "text":
+               "⚠️ Ainda não sei qual é o seu grupo.\n\n1) Deixe o robô como administrador do grupo "
+               "(com 'Gerenciar tópicos' ligado)\n2) Mande /ativar dentro do grupo\n\n"
+               "Suas ofertas continuam guardadas na fila."})
+            estado["avisou_grupo"] = True
+            salvar_estado(estado)
+        return False
     for cat, nome in topicos.items():
         if cat not in estado["topicos"]:
             t = tg("createForumTopic", {"chat_id": estado["grupo"], "name": nome[:128]})
             estado["topicos"][cat] = t["message_thread_id"]
             print(f"Tópico criado: {nome}")
     salvar_estado(estado)
+    return True
 
 
 def enviar(o, grupo, topico):
@@ -380,7 +393,8 @@ def rodada(teste=False):
         print("Nenhuma oferta pendente.")
         return
 
-    preparar(estado, topicos)
+    if not preparar(estado, topicos):
+        return
     for o, cat in escolhidas:
         try:
             enviar(o, estado["grupo"], estado["topicos"][cat])

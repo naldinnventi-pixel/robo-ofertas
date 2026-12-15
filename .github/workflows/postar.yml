@@ -1,19 +1,21 @@
+# A cada 30 minutos posta ofertas nos tópicos do grupo, de graça, usando o GitHub Actions.
+# O horário silencioso (HORARIO_INICIO / HORARIO_FIM) é respeitado pelo bot.py.
 name: Postar oferta
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
-  workflow_dispatch:
+    - cron: "*/30 * * * *"   # a cada 30 min (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:          # botão "Run workflow" para postar na hora
 
 permissions:
-  contents: write
+  contents: write             # para salvar a data de envio na planilha
 
 jobs:
   postar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Enviar ofertas
@@ -31,6 +33,7 @@ jobs:
           HORARIO_FIM: "22"
         run: python bot.py
       - name: Salvar planilha atualizada
+        if: always()   # salva a fila mesmo se o envio der erro
         run: |
           git config user.name "robo-ofertas"
           git config user.email "robo@users.noreply.github.com"
