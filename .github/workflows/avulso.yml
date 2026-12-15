@@ -1,0 +1,35 @@
+name: Tarefas avulsas
+on:
+  workflow_dispatch:
+    inputs:
+      tarefa:
+        description: "O que rodar"
+        type: choice
+        options: [boas_vindas, resumo]
+permissions:
+  contents: write
+concurrency:
+  group: estado-do-robo
+  cancel-in-progress: false
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Rodar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
+        run: python ${{ inputs.tarefa }}.py
+      - name: Salvar estado
+        if: always()
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          if [ -f estado.json ]; then git add estado.json; fi
+          git diff --cached --quiet || git commit -m "tarefa avulsa"
+          git pull --rebase -q || true
+          git push

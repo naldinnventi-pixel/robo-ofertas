@@ -6,12 +6,13 @@ on:
   schedule:
     - cron: "53 14 * * *"   # 11:53 em Brasília -> vídeo das ofertas
     - cron: "47 16 * * *"   # 13:47 em Brasília -> post da Rattech
+    - cron: "41 0 * * *"    # 21:41 em Brasília -> resumo do dia no seu privado
   workflow_dispatch:
     inputs:
       qual:
         description: "Qual vídeo gerar agora"
         type: choice
-        options: [ofertas, rattech]
+        options: [ofertas, rattech, resumo]
         default: ofertas
 
 permissions:
@@ -34,6 +35,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
+          ML_APP_ID: ${{ secrets.ML_APP_ID }}
           META_APP_ID: ${{ secrets.META_APP_ID }}
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
           IG_TOKEN_RATTECH: ${{ secrets.IG_TOKEN_RATTECH }}
@@ -42,9 +44,11 @@ jobs:
           IG_USUARIO_ACHADINHOS: ${{ secrets.IG_USUARIO_ACHADINHOS }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then QUAL="${{ inputs.qual }}";
-          elif [ "${{ github.event.schedule }}" = "47 16 * * *" ]; then QUAL=rattech; else QUAL=ofertas; fi
+          elif [ "${{ github.event.schedule }}" = "47 16 * * *" ]; then QUAL=rattech;
+          elif [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then QUAL=resumo; else QUAL=ofertas; fi
           echo "Gerando: $QUAL"
-          if [ "$QUAL" = "rattech" ]; then python rattech_diario.py; else python ofertas_diario.py; fi
+          if [ "$QUAL" = "rattech" ]; then python rattech_diario.py;
+          elif [ "$QUAL" = "resumo" ]; then python resumo.py; else python ofertas_diario.py; fi
       - name: Salvar estado
         if: always()
         run: |
