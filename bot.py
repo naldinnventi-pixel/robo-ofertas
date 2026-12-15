@@ -227,6 +227,7 @@ def ler_atualizacoes(estado, ofertas, topicos):
     if estado.get("ultimo_update"):
         params["offset"] = estado["ultimo_update"] + 1
     novas = 0
+    ajuda_enviada = False
     for upd in tg("getUpdates", params):
         estado["ultimo_update"] = upd["update_id"]
         for k in ("my_chat_member", "message"):
@@ -246,9 +247,13 @@ def ler_atualizacoes(estado, ofertas, topicos):
             continue
         texto = msg.get("text") or msg.get("caption") or ""
         o = ler_mensagem_oferta(texto)
-        if not o:
-            tg("sendMessage", {"chat_id": dono, "text":
-               "Não achei o link. Mande assim:\n\nNome do produto\nde 199,90 por 129,90\ncupom XYZ (opcional)\nlink de afiliado"})
+        if not o:  # /start, "oi" etc.: responde a ajuda uma vez só por rodada
+            if not ajuda_enviada:
+                tg("sendMessage", {"chat_id": dono, "text":
+                   "👋 Robô ligado! Para colocar uma oferta na fila, mande assim:\n\n"
+                   "Nome do produto\nde 199,90 por 129,90\ncupom XYZ (opcional)\nlink de afiliado\n\n"
+                   "Pode mandar com a foto do produto. As ofertas automáticas eu busco sozinho."})
+                ajuda_enviada = True
             continue
         if msg.get("photo"):  # foto mandada junto vira a imagem do post
             o["imagem_url"] = msg["photo"][-1]["file_id"]
