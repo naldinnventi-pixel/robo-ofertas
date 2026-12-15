@@ -99,8 +99,7 @@ def colar_contido(base, foto, caixa):
 def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
     """
     cenas: lista de imagens PIL (1080x1920). Gera um MP4 H.264 com transição entre as cenas
-    e uma faixa de áudio silenciosa (o Instagram/TikTok aceitam melhor com áudio;
-    você pode colocar uma música em alta na hora de postar).
+    e a trilha própria (midia/trilha.m4a). No TikTok você ainda pode trocar por uma música em alta.
     """
     with tempfile.TemporaryDirectory() as tmp:
         arquivos = []
@@ -114,7 +113,11 @@ def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
         for a in arquivos:
             entradas += ["-loop", "1", "-t", f"{segundos_por_cena}", "-framerate", "30", "-i", a]
         total = n * segundos_por_cena - (n - 1) * transicao
-        entradas += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
+        trilha = os.path.join(PASTA, "midia", "trilha.m4a")
+        if os.path.exists(trilha):  # trilha própria, sem direitos autorais, em loop
+            entradas += ["-stream_loop", "-1", "-i", trilha]
+        else:
+            entradas += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
 
         filtros, anterior = [], "[0:v]"
         for i in range(1, n):
@@ -124,10 +127,12 @@ def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
                            f"offset={deslocamento:.2f}{saida_lbl}")
             anterior = saida_lbl
         filtros.append(f"{anterior}format=yuv420p[vout]")
+        filtros.append(f"[{n}:a]atrim=0:{total:.2f},afade=t=in:d=0.3,"
+                       f"afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2,volume=0.85[aout]")
 
         cmd = [ffmpeg_exe(), "-y", "-loglevel", "error", *entradas,
                "-filter_complex", ";".join(filtros),
-               "-map", "[vout]", "-map", f"{n}:a",
+               "-map", "[vout]", "-map", "[aout]",
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
                "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", saida]
         subprocess.run(cmd, check=True)
