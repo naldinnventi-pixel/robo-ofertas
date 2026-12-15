@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: "53 14 * * *"   # 11:53 em Brasília -> vídeo das ofertas
     - cron: "47 16 * * *"   # 13:47 em Brasília -> post da Rattech
-    - cron: "41 0 * * *"    # 21:41 em Brasília -> resumo do dia no seu privado
+    - cron: "41 0 * * *"    # 21:41 (Brasília): resumo do dia
   workflow_dispatch:
     inputs:
       qual:

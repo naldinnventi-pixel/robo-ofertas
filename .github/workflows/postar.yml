@@ -4,7 +4,7 @@ name: Postar oferta
 
 on:
   schedule:
-    - cron: "*/15 11-23,0 * * *"   # a cada 15 min, das 8h às 22h (horário de Brasília)
+    - cron: "*/15 11-23,0 * * *"   # a cada 15 min, das 8h às 22h (Brasília)
   workflow_dispatch:          # botão "Run workflow" para postar na hora
 
 permissions:
