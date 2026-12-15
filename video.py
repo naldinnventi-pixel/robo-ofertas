@@ -7,6 +7,7 @@ suave pelo ffmpeg. Usado por rattech_diario.py e ofertas_diario.py.
 
 import io
 import os
+import shutil
 import subprocess
 import tempfile
 import urllib.request
@@ -16,6 +17,15 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1080, 1920
 PASTA = os.path.dirname(os.path.abspath(__file__))
 FONTES = os.path.join(PASTA, "midia", "fontes")
+
+
+def ffmpeg_exe():
+    """Usa o ffmpeg do sistema; se não tiver, usa o que vem no pacote imageio-ffmpeg."""
+    achado = shutil.which("ffmpeg")
+    if achado:
+        return achado
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
 
 
 def fonte(peso, tamanho):
@@ -115,7 +125,7 @@ def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
             anterior = saida_lbl
         filtros.append(f"{anterior}format=yuv420p[vout]")
 
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", *entradas,
+        cmd = [ffmpeg_exe(), "-y", "-loglevel", "error", *entradas,
                "-filter_complex", ";".join(filtros),
                "-map", "[vout]", "-map", f"{n}:a",
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
