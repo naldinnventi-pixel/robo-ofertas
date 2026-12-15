@@ -206,9 +206,14 @@ def ler_pagina_produto(link):
     dados = {}
     titulo = meta("og:title")
     titulo = re.sub(r"\s*[|-]\s*Mercado Livre.*$", "", titulo).strip()
+    preco_no_titulo = re.search(r"\s*-\s*R\$\s*([\d.]+(?:,\d{1,2})?)\s*$", titulo)
+    if preco_no_titulo:  # ex: "Processador Ryzen 7 5700 - R$ 929,69"
+        dados["preco_por"] = preco_no_titulo.group(1)
+        titulo = titulo[:preco_no_titulo.start()].strip()
     if titulo:
         dados["titulo"] = titulo[:120]
     imagem = meta("og:image")
+    imagem = re.sub(r"-[A-Z]\.(webp|jpg)$", r"-O.jpg", imagem)  # versão grande em JPG
     if imagem:
         dados["imagem_url"] = imagem
     preco = meta("product:price:amount") or meta("og:price:amount")
@@ -216,9 +221,9 @@ def ler_pagina_produto(link):
         m = re.search(r'"price"\s*:\s*"?(\d+(?:\.\d+)?)', pagina)
         preco = m.group(1) if m else ""
     m_orig = re.search(r'"original_price"\s*:\s*"?(\d+(?:\.\d+)?)', pagina)
-    if preco:
+    if preco and "preco_por" not in dados:
         dados["preco_por"] = preco
-    if m_orig and preco and float(m_orig.group(1)) > float(preco):
+    if m_orig and dados.get("preco_por") and float(m_orig.group(1)) > (numero(dados["preco_por"]) or 0):
         dados["preco_de"] = m_orig.group(1)
     return dados
 
