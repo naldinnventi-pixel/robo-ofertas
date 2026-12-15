@@ -1,0 +1,68 @@
+# Robô de Ofertas Mercado Livre — grupo com Tópicos
+
+Um grupo só no Telegram, dividido em tópicos (Placas de Vídeo, Processadores, Periféricos...).
+Cada pessoa silencia os tópicos que não quer ver. O robô posta cada oferta no tópico certo.
+
+## Arquivos
+| Arquivo | Para que serve |
+|---|---|
+| `topicos.txt` | Lista de tópicos (`placas = 🎮 Placas de Vídeo`). O robô cria os que faltarem |
+| `ofertas.csv` | Suas ofertas. `categoria` = nome da esquerda do topicos.txt, ou vazia para o robô adivinhar pelo título |
+| `bot.py` | O robô |
+| `estado.json` | Criado sozinho (id do grupo e dos tópicos). Não precisa mexer |
+| `.github/workflows/postar.yml` | Agenda o robô de graça no GitHub (a cada 30 min) |
+
+## Preparar o grupo (nesta ordem)
+1. Telegram → Novo grupo → dê um nome → crie.
+2. No grupo: Editar → ligue **Tópicos**.
+3. Administradores → Adicionar → seu robô, com **Gerenciar tópicos** e **Publicar/Enviar mensagens** ligados.
+4. Mande qualquer mensagem no grupo (ajuda o robô a achar o grupo).
+5. Em Permissões, desligue "Enviar mensagens" para membros se quiser que só o robô poste.
+
+## Ligar no GitHub
+1. Repositório **privado** com estes arquivos (inclusive a pasta `.github`).
+2. *Settings → Secrets and variables → Actions*: crie `TELEGRAM_TOKEN`.
+3. *Actions → Postar oferta → Run workflow*. Na primeira vez ele acha o grupo e cria os tópicos.
+   Se disser que não achou o grupo: mande outra mensagem no grupo e rode de novo em até 24h,
+   ou crie o secret `TELEGRAM_GRUPO` com o id do grupo.
+
+## Busca automática de ofertas (Mercado Livre)
+Quando a fila está curta, o robô pesquisa no ML as palavras de cada tópico (veja `topicos.txt`),
+pega só produtos NOVOS com pelo menos 20% de desconto, monta o seu link e posta. Não repete produto por 7 dias.
+
+Secrets necessários (Settings → Secrets and variables → Actions):
+| Secret | O que colocar |
+|---|---|
+| `ML_LINK_AFILIADO` | UM link de afiliado qualquer gerado no seu painel (ex: https://mercadolivre.com/sec/xxxx) |
+| `ML_APP_ID` e `ML_SECRET` | Do app grátis criado em developers.mercadolivre.com.br (redirect: https://www.google.com) |
+| `ML_CODE` | Só se o log disser "Token ML recusado": código TG-... da autorização (vale ~10 min) |
+
+Ajustes (no arquivo `.github/workflows/postar.yml`): `DESCONTO_MINIMO`, `POR_RODADA`.
+Para desligar a busca: adicione `BUSCA_AUTOMATICA: "0"`.
+⚠️ O `estado.json` guarda o acesso à API do ML: mantenha o repositório PRIVADO.
+
+## Adicionar ofertas pelo celular (jeito fácil)
+Mande no PRIVADO do seu robô (a primeira pessoa que falar com ele vira a dona, então fale com ele logo):
+```
+Placa de Vídeo RTX 4060 8GB
+de 2399,90 por 1899,90
+cupom GAMER10            (opcional)
+categoria placas         (opcional)
+https://mercadolivre.com/sec/SEU-LINK
+```
+Pode mandar com a FOTO do produto (a mensagem vira legenda): o post sai com a foto.
+Na próxima rodada (até 30 min) ele confirma "✅ Na fila" e posta no tópico certo.
+Para travar o dono, crie o secret `TELEGRAM_DONO` com o seu id do Telegram.
+
+Também dá para editar o `ofertas.csv` direto.
+
+## Adivinhar a categoria
+Com a categoria vazia, o título decide: "RTX/RX/GeForce" → Placas de Vídeo, "Ryzen/Core i5" → Processadores,
+"SSD/NVMe" → Armazenamento, "mouse/teclado/headset" → Periféricos, etc. O que não encaixar vai para Achadinhos Gerais.
+
+## No computador
+```
+cp .env.exemplo .env      # preencha o token
+python bot.py --teste     # prévia, sem enviar
+python bot.py --loop 30
+```

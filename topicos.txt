@@ -1,0 +1,23 @@
+# Tópicos do grupo. Formato:  categoria = Nome do tópico (como aparece no Telegram)
+# O robô cria sozinho os tópicos que ainda não existem.
+# Para tirar um tópico, apague a linha (o tópico antigo continua no grupo; feche/apague por lá).
+# Depois do | vêm as palavras que o robô pesquisa no Mercado Livre (separadas por vírgula).
+# Sem | o robô usa palavras padrão. Todos os tópicos têm busca automática.
+# Use o nome da esquerda na coluna "categoria" do ofertas.csv
+# (ou deixe a categoria vazia: o robô tenta adivinhar pelo título).
+
+placas        = 🎮 Placas de Vídeo | placa de video rtx, placa de video rx
+processadores = 🧠 Processadores
+placamae      = 🔌 Placas-mãe
+memoria       = 💾 Memória RAM
+armazenamento = 📀 SSD e Armazenamento
+fontes        = ⚡ Fontes
+perifericos   = 🖱️ Periféricos
+monitores     = 🖥️ Monitores
+consoles      = 🕹️ Consoles e Jogos
+setup         = 🪑 Gabinete, Cadeira e Setup
+notebooks     = 💻 Notebooks
+eletronicos   = 📱 Celulares e Eletrônicos
+casa          = 🏠 Casa e Cozinha
+moda          = 👕 Moda e Acessórios
+geral         = 🛒 Achadinhos Gerais
