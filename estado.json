@@ -1,15 +1,31 @@
 {
-  "grupo": null,
-  "topicos": {},
+  "grupo": -1006051757993,
+  "topicos": {
+    "placas": 5,
+    "processadores": 6,
+    "placamae": 7,
+    "memoria": 8,
+    "armazenamento": 9,
+    "fontes": 10,
+    "perifericos": 11,
+    "monitores": 12,
+    "consoles": 13,
+    "setup": 14,
+    "notebooks": 15,
+    "eletronicos": 16,
+    "casa": 17,
+    "moda": 18,
+    "geral": 19
+  },
   "ml": {
     "rastreio": {
       "matt_word": "samuel10santos06",
       "matt_tool": "96833758"
     },
-    "rodizio": 12
+    "rodizio": 15
   },
   "vistos": {},
-  "ultimo_update": 975740636,
+  "ultimo_update": 975740637,
   "dono": 7463798707,
   "avisou_grupo": true
 }
