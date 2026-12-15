@@ -181,6 +181,48 @@ RE_LINK = re.compile(r"https?://\S+")
 RE_PRECO = r"(\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?|\d+(?:[.,]\d{1,2})?)"
 
 
+def ler_pagina_produto(link):
+    """
+    Abre o link do Mercado Livre e lê nome, foto e preços da própria página
+    (as mesmas informações que aparecem na prévia do link). Devolve {} se não conseguir.
+    """
+    import html as _html
+    req = urllib.request.Request(link, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+        "Accept-Language": "pt-BR,pt;q=0.9"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            pagina = r.read(2_000_000).decode("utf-8", "ignore")
+    except Exception as e:
+        print("Não consegui abrir o link para ler os dados:", e)
+        return {}
+
+    def meta(prop):
+        m = (re.search(r'<meta[^>]+(?:property|name)="%s"[^>]+content="([^"]*)"' % re.escape(prop), pagina)
+             or re.search(r'<meta[^>]+content="([^"]*)"[^>]+(?:property|name)="%s"' % re.escape(prop), pagina))
+        return _html.unescape(m.group(1)).strip() if m else ""
+
+    dados = {}
+    titulo = meta("og:title")
+    titulo = re.sub(r"\s*[|-]\s*Mercado Livre.*$", "", titulo).strip()
+    if titulo:
+        dados["titulo"] = titulo[:120]
+    imagem = meta("og:image")
+    if imagem:
+        dados["imagem_url"] = imagem
+    preco = meta("product:price:amount") or meta("og:price:amount")
+    if not preco:
+        m = re.search(r'"price"\s*:\s*"?(\d+(?:\.\d+)?)', pagina)
+        preco = m.group(1) if m else ""
+    m_orig = re.search(r'"original_price"\s*:\s*"?(\d+(?:\.\d+)?)', pagina)
+    if preco:
+        dados["preco_por"] = preco
+    if m_orig and preco and float(m_orig.group(1)) > float(preco):
+        dados["preco_de"] = m_orig.group(1)
+    return dados
+
+
 def ler_mensagem_oferta(texto):
     """
     Transforma a mensagem que você manda para o robô numa oferta. Exemplo:
@@ -258,13 +300,18 @@ def ler_atualizacoes(estado, ofertas, topicos):
         if not o:  # /start, "oi" etc.: responde a ajuda uma vez só por rodada
             if not ajuda_enviada:
                 tg("sendMessage", {"chat_id": dono, "text":
-                   "👋 Robô ligado! Para colocar uma oferta na fila, mande assim:\n\n"
-                   "Nome do produto\nde 199,90 por 129,90\ncupom XYZ (opcional)\nlink de afiliado\n\n"
-                   "Pode mandar com a foto do produto. As ofertas automáticas eu busco sozinho."})
+                   "👋 Robô ligado! Para colocar uma oferta na fila, é só mandar o LINK de afiliado do produto.\n\n"
+                   "Eu leio nome, preço e foto sozinho. Se quiser, pode escrever junto:\n"
+                   "Nome do produto\nde 199,90 por 129,90\ncupom XYZ\nlink"})
                 ajuda_enviada = True
             continue
         if msg.get("photo"):  # foto mandada junto vira a imagem do post
             o["imagem_url"] = msg["photo"][-1]["file_id"]
+        # só o link? o robô completa nome, preço e foto lendo a página do produto
+        if o["titulo"] == "Oferta Mercado Livre" or not o["preco_por"] or not o["imagem_url"]:
+            for k, v in ler_pagina_produto(o["link_afiliado"]).items():
+                if not o.get(k) or (k == "titulo" and o["titulo"] == "Oferta Mercado Livre"):
+                    o[k] = v
         ofertas.append(o)
         novas += 1
         cat = categoria_de(o, topicos)
