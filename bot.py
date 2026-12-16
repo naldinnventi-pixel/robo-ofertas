@@ -537,7 +537,13 @@ def rodada(teste=False):
         return
     for o, cat in escolhidas:
         try:
-            enviar(o, estado["grupo"], estado["topicos"][cat])
+            r = enviar(o, estado["grupo"], estado["topicos"][cat]) or {}
+            if r.get("message_id"):  # guarda o id pra poder apagar/mover depois
+                ids = estado.setdefault("mensagens", {})
+                ids[o.get("titulo", "")[:80]] = r["message_id"]
+                if len(ids) > 300:
+                    for k in list(ids)[:len(ids) - 300]:
+                        ids.pop(k)
             o["enviado_em"] = datetime.now(FUSO).strftime("%Y-%m-%d %H:%M")
             print(f"[{topicos[cat]}] enviado: {o.get('titulo')}")
         except Exception as e:
