@@ -50,7 +50,7 @@ PALAVRAS = {
     "placamae": r"\b(placa[- ]m[aã]e|b450|b550|b650|a520|x570|b760|h610|z790|lga ?1700|am5\b|am4\b)",
     "memoria": r"\b(mem[oó]ria ram|ddr4|ddr5|\d+ ?gb ram)",
     "armazenamento": r"\b(ssd|nvme|hd externo|hd interno|m\.2)",
-    "fontes": r"\b(fonte (atx|gamer|\d+w)|\d{3,4} ?w 80 plus|80 plus)",
+    "fontes": r"(^fonte\b(?!.*(carregador|celular|notebook))|\bfonte (atx|gamer|modular|\d+ ?w)|80 ?(plus|\+)|\bpsu\b)",
     "perifericos": r"\b(mouse|teclado|headset|mousepad|microfone|webcam|controle)",
     "monitores": r"\b(monitor|\d{3} ?hz)",
     "consoles": r"\b(playstation|ps5|ps4|xbox|nintendo|switch|jogo .*(ps5|xbox|switch))",
