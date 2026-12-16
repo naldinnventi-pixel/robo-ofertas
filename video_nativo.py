@@ -13,7 +13,7 @@ PASTA = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1920
 FPS = 30
 
-GANCHOS = ["gente olha o preço\ndisso no mercado livre", "achei umas ofertas\nabsurdas hoje",
+GANCHOS = ["gente olha o preço\ndisso aqui", "achei umas ofertas\nabsurdas hoje",
            "não acreditei\nnesse preço", "se liga nesses\nachados de hoje"]
 REACOES = ["tá de graça", "corre que acaba", "menor preço que já vi", "isso tá muito barato",
            "pode confiar", "achado do dia", "preço de black friday"]
@@ -177,9 +177,11 @@ def main():
     montar(planos, saida)
     itens = "\n".join(f"🔥 {nome_curto(o['titulo'])} — {bot.reais(bot.numero(o['preco_por']))} ({od.desconto(o)}% OFF)"
                       for o in ofertas)
-    legenda = (f"achados de hoje no mercado livre 👇\n\n{itens}\n\n📲 links no grupo do telegram (link na bio)\n"
+    lojas = sorted({(bot.loja_de(o.get("link_afiliado")) or ("", "Mercado Livre"))[1].lower() for o in ofertas})
+    onde = " e ".join(lojas) if len(lojas) <= 2 else ", ".join(lojas[:-1]) + " e " + lojas[-1]
+    legenda = (f"achados de hoje no {onde} 👇\n\n{itens}\n\n📲 links no grupo do telegram (link na bio)\n"
                "preços podem mudar. links de afiliado.\n\n"
-               "#rattechpromos #ofertas #mercadolivre #achadinhos #promoção #setupgamer")
+               "#rattechpromos #ofertas #achadinhos #promoção #setupgamer " + " ".join("#" + l.replace(" ", "").replace("!", "") for l in lojas))
     open(os.path.join(PASTA, "midia", "nativo_legenda.txt"), "w", encoding="utf-8").write(legenda)
     print(legenda)
     video.guardar_no_repo(["midia/nativo.mp4", "midia/nativo_legenda.txt"], "vídeo das ofertas de hoje")

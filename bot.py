@@ -179,7 +179,8 @@ def montar_mensagem(o):
     cupom = (o.get("cupom") or "").strip()
     if cupom:
         linhas.append(f"🎟️ Cupom: <code>{html.escape(cupom)}</code>")
-    linhas += ["", "🟡 Mercado Livre", f"👉 {html.escape(o['link_afiliado'].strip())}",
+    loja = loja_de(o.get("link_afiliado")) or ("ml", "Mercado Livre", "🟡")
+    linhas += ["", f"{loja[2]} {loja[1]}", f"👉 {html.escape(o['link_afiliado'].strip())}",
                "", "<i>Link de afiliado · preço pode mudar a qualquer momento</i>"]
     return "\n".join(linhas)
 
@@ -195,6 +196,24 @@ def tg(metodo, dados=None):
 
 
 RE_LINK = re.compile(r"https?://\S+")
+
+# lojas aceitas (o dono pediu: Mercado Livre, Shopee, Amazon e KaBuM!)
+LOJAS = [
+    ("shopee", "Shopee", "🟠", r"(^|\.)(shopee\.com\.br|shope\.ee)$"),
+    ("amazon", "Amazon", "📦", r"(^|\.)(amazon\.com\.br|amzn\.to|a\.co|amzn\.com)$"),
+    ("kabum", "KaBuM!", "🔶", r"(^|\.)(kabum\.com\.br|tidd\.ly|awin1\.com)$"),
+    ("ml", "Mercado Livre", "🟡", r"(^|\.)(meli\.la|mercadolivre\.com(\.br)?|mercadolibre\.com|mlstatic\.com)$"),
+]
+
+
+def loja_de(link):
+    """Devolve (código, nome, emoji) da loja do link, ou None se não for uma loja aceita."""
+    m = re.match(r"https?://([^/?#]+)", (link or "").strip().lower())
+    host = m.group(1) if m else ""
+    for cod, nome, emoji, padrao in LOJAS:
+        if re.search(padrao, host):
+            return cod, nome, emoji
+    return None
 RE_PRECO = r"(\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?|\d+(?:[.,]\d{1,2})?)"
 
 
@@ -222,7 +241,9 @@ def ler_pagina_produto(link):
 
     dados = {}
     titulo = meta("og:title")
-    titulo = re.sub(r"\s*[|-]\s*Mercado Livre.*$", "", titulo).strip()
+    titulo = re.sub(r"\s*[|-]\s*(Mercado Livre|Amazon\.com\.br|Amazon|KaBuM!?|Shopee Brasil|Shopee).*$", "", titulo,
+                    flags=re.I).strip()
+    titulo = re.sub(r"^(Amazon\.com\.br\s*:\s*)", "", titulo).strip()
     preco_no_titulo = re.search(r"\s*-\s*R\$\s*([\d.]+(?:,\d{1,2})?)\s*$", titulo)
     if preco_no_titulo:  # ex: "Processador Ryzen 7 5700 - R$ 929,69"
         dados["preco_por"] = preco_no_titulo.group(1)
@@ -287,7 +308,7 @@ def ler_mensagem_oferta(texto):
         elif not o["titulo"]:
             o["titulo"] = l
     if not o["titulo"]:
-        o["titulo"] = "Oferta Mercado Livre"
+        o["titulo"] = "Oferta " + (loja_de(o["link_afiliado"]) or ("", "Mercado Livre"))[1]
     return o
 
 
@@ -341,13 +362,24 @@ def ler_atualizacoes(estado, ofertas, topicos):
             o = ler_mensagem_oferta(pedaco)
             if not o:
                 continue
+            if not loja_de(o["link_afiliado"]):
+                resposta.append(f"🚫 Link de loja que eu não posto (só Mercado Livre, Shopee, Amazon e KaBuM!): "
+                                f"{o['link_afiliado'][:60]}")
+                continue
+            padrao = o["titulo"].startswith("Oferta ") and o["titulo"][7:] in [l[1] for l in LOJAS]
             if msg.get("photo") and len(pedacos) == 1:  # foto mandada junto vira a imagem do post
                 o["imagem_url"] = msg["photo"][-1]["file_id"]
             # só o link? o robô completa nome, preço e foto lendo a página do produto
-            if o["titulo"] == "Oferta Mercado Livre" or not o["preco_por"] or not o["imagem_url"]:
+            if padrao or not o["preco_por"] or not o["imagem_url"]:
                 for k, v in ler_pagina_produto(o["link_afiliado"]).items():
-                    if not o.get(k) or (k == "titulo" and o["titulo"] == "Oferta Mercado Livre"):
+                    if not o.get(k) or (k == "titulo" and padrao):
                         o[k] = v
+                padrao = padrao and o["titulo"].startswith("Oferta ")
+            if not o["preco_por"] or padrao:
+                loja = loja_de(o["link_afiliado"])[1]
+                resposta.append(f"✍️ Não consegui ler o nome/preço na {loja}. Mande assim:\n"
+                                f"Nome do produto\nde R$ 199 por R$ 89\n{o['link_afiliado'][:80]}")
+                continue
             if any(x["link_afiliado"] == o["link_afiliado"] for x in ofertas):
                 resposta.append(f"🔁 Já estava na fila: {o['titulo'][:60]}")
                 continue
@@ -355,7 +387,7 @@ def ler_atualizacoes(estado, ofertas, topicos):
             de, por = numero(o.get("preco_de")), numero(o.get("preco_por"))
             desc = round((1 - por / de) * 100) if de and por and de > por else 0
             minimo = int(os.environ.get("DESCONTO_MINIMO_MANUAL", 15))
-            if desc < minimo and not forcar and o["titulo"] != "Oferta Mercado Livre":
+            if desc < minimo and not forcar:
                 resposta.append(f"⏭️ Pulei ({desc}% de desconto, fraco): {o['titulo'][:60]}")
                 continue
             ofertas.append(o)
@@ -365,7 +397,7 @@ def ler_atualizacoes(estado, ofertas, topicos):
         if not resposta:  # /start, "oi" etc.: responde a ajuda uma vez só por rodada
             if not ajuda_enviada:
                 tg("sendMessage", {"chat_id": dono, "text":
-                   "👋 Robô ligado! Mande os LINKS de afiliado dos produtos (pode ser vários numa mensagem, "
+                   "👋 Robô ligado! Mande os LINKS de afiliado (Mercado Livre, Shopee, Amazon ou KaBuM!) (pode ser vários numa mensagem, "
                    "um por linha). Eu leio nome, preço e foto e só coloco na fila as promoções com desconto bom.\n\n"
                    "Quer postar uma oferta mesmo com desconto pequeno? Escreva postar junto com o link."})
                 ajuda_enviada = True
