@@ -451,6 +451,17 @@ def escolher(ofertas, topicos, quantidade):
             usados.add(cat)
             if len(escolhidas) >= quantidade:
                 break
+    if len(escolhidas) < quantidade:  # se a fila só tiver um tópico, completa com ele mesmo
+        for o in ofertas:
+            if len(escolhidas) >= quantidade:
+                break
+            if (o.get("enviado_em") or "").strip() or not (o.get("link_afiliado") or "").strip():
+                continue
+            if any(o is e for e, _ in escolhidas):
+                continue
+            cat = categoria_de(o, topicos)
+            if cat in topicos:
+                escolhidas.append((o, cat))
     return escolhidas
 
 
@@ -460,7 +471,7 @@ def busca_automatica(estado, ofertas, buscas):
         return
     import ml_busca
     pendentes = sum(1 for o in ofertas if not (o.get("enviado_em") or "").strip())
-    if pendentes >= int(os.environ.get("POR_RODADA", 2)) * 3:
+    if pendentes >= por_rodada() * 3:
         return
     # não repete o mesmo produto por 7 dias
     agora = time.time()
@@ -485,6 +496,11 @@ def busca_automatica(estado, ofertas, buscas):
     salvar_estado(estado)
 
 
+def por_rodada():
+    """Quantas ofertas por rodada. O postar.yml manda 1, mas o dono pediu 2 (16/12); POR_RODADA_MIN muda isso."""
+    return max(int(os.environ.get("POR_RODADA", 2)), int(os.environ.get("POR_RODADA_MIN", 2)))
+
+
 def rodada(teste=False):
     topicos, buscas = ler_topicos(com_busca=True)
     if not topicos:
@@ -496,7 +512,7 @@ def rodada(teste=False):
             salvar_ofertas(ofertas)
         salvar_estado(estado)
         busca_automatica(estado, ofertas, buscas)
-    escolhidas = escolher(ofertas, topicos, int(os.environ.get("POR_RODADA", 2)))
+    escolhidas = escolher(ofertas, topicos, por_rodada())
 
     sem_topico = [o.get("titulo") for o in ofertas
                   if not (o.get("enviado_em") or "").strip() and categoria_de(o, topicos) not in topicos]
