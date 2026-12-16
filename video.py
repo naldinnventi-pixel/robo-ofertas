@@ -136,6 +136,17 @@ def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
                "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", saida]
         r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode != 0:  # o ffmpeg às vezes cai (código -11) no runner: tenta de novo, depois sem transição
+            print("ffmpeg falhou (", r.returncode, "), tentando de novo")
+            r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode != 0:
+            simples = [f"[{i}:v]" for i in range(n)]
+            filtros2 = [f"{''.join(simples)}concat=n={n}:v=1:a=0,format=yuv420p[vout]", filtros[-1].replace(
+                f"atrim=0:{total:.2f}", f"atrim=0:{n * segundos_por_cena:.2f}")]
+            cmd2 = cmd[:cmd.index("-filter_complex") + 1] + [";".join(filtros2)] + cmd[cmd.index("-filter_complex") + 2:]
+            cmd2[cmd2.index("-preset") + 1] = "ultrafast"
+            print("usando versão sem transição")
+            r = subprocess.run(cmd2, capture_output=True, text=True)
         if r.returncode != 0:
             print("ffmpeg falhou, código", r.returncode, "\n", r.stderr[-3000:], r.stdout[-1000:])
             r.check_returncode()
