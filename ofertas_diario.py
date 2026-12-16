@@ -140,6 +140,9 @@ def gerar(escolhidas, saida):
 
 
 def main():
+    if os.environ.get("VIDEO_ESTILO", "nativo") == "nativo":  # estilo "feito no celular", aprovado em 16/12
+        import video_nativo
+        return video_nativo.main()
     bot.carregar_env()
     teste = "--teste" in sys.argv
     escolhidas = escolher_ofertas(bot.ler_ofertas())
