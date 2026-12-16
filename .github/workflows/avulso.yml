@@ -5,7 +5,7 @@ on:
       tarefa:
         description: "O que rodar"
         type: choice
-        options: [boas_vindas, resumo, renomear_grupo]
+        options: [boas_vindas, resumo, renomear_grupo, foto_grupo]
 permissions:
   contents: write
 concurrency:
