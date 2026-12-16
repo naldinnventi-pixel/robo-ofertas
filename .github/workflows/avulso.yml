@@ -5,7 +5,7 @@ on:
       tarefa:
         description: "O que rodar"
         type: choice
-        options: [boas_vindas, resumo, renomear_grupo, foto_grupo]
+        options: [boas_vindas, resumo, renomear_grupo, foto_grupo, video_estreia]
 permissions:
   contents: write
 concurrency:
@@ -19,6 +19,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - run: pip install "pillow==11.*" imageio-ffmpeg
       - name: Rodar
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -30,6 +31,7 @@ jobs:
           git config user.name "robo-ofertas"
           git config user.email "robo@users.noreply.github.com"
           if [ -f estado.json ]; then git add estado.json; fi
+          if [ -f midia/estreia.mp4 ]; then git add -f midia/estreia.mp4 midia/estreia_legenda.txt; fi
           git diff --cached --quiet || git commit -m "tarefa avulsa"
           git pull --rebase -q || true
           git push
