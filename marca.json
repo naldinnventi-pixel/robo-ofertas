@@ -1,12 +1,16 @@
 {
   "achadinhos": {
-    "nome": "Achadinhos Tecno",
+    "nome": "Rattech Promos",
     "grupo_link": "t.me/+318YQYZLKxIxZTcx",
     "instagram": "@rattechpromos",
-    "cor_fundo": "#120E22",
-    "cor_destaque": "#39FF88",
+    "cor_fundo": "#0B1220",
+    "cor_destaque": "#22D3EE",
     "cor_texto": "#FFFFFF",
-    "hashtags": "#achadinhos #promoção #ofertas #mercadolivre #gamer #setupgamer #pcgamer #desconto"
+    "hashtags": "#rattechpromos #rattech #promoção #ofertas #mercadolivre #gamer #setupgamer #pcgamer #achadinhos",
+    "cabecalho": [
+      "RATTECH",
+      "PROMOS"
+    ]
   },
   "rattech": {
     "nome": "RATTECH",

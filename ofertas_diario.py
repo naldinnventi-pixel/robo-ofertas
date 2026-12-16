@@ -1,5 +1,5 @@
 """
-Vídeo diário das promoções (Achadinhos Tecno): junta as melhores ofertas postadas nas
+Vídeo diário das promoções (Rattech Promos): junta as melhores ofertas postadas nas
 últimas 24h (maior desconto primeiro), gera um vídeo vertical e:
   - manda no seu privado do Telegram, pronto para compartilhar no TikTok
   - publica no Instagram como Reels (se a API da Meta estiver configurada)
@@ -50,8 +50,9 @@ def base(n, total):
         x0 = 80 + i * (largura + 12)
         d.rounded_rectangle([x0, 60, x0 + largura, 68], 4, fill=destaque if i <= n else v.cor("#FFFFFF", 50))
     f = v.fonte("black", 50)
-    d.text((80, 110), "ACHADINHOS", font=f, fill=v.cor(MARCA["cor_texto"]))
-    d.text((80 + d.textlength("ACHADINHOS ", font=f), 110), "TECNO", font=f, fill=destaque)
+    p1, p2 = MARCA.get("cabecalho", ["RATTECH", "PROMOS"])
+    d.text((80, 110), p1, font=f, fill=v.cor(MARCA["cor_texto"]))
+    d.text((80 + d.textlength(p1 + " ", font=f), 110), p2, font=f, fill=destaque)
     return img, d
 
 
@@ -66,7 +67,7 @@ def cena_intro(qtd, total):
     d.text((80, 730), "OFERTAS", font=f, fill=branco)
     d.text((80, 900), "DO DIA", font=f, fill=destaque)
     fm = v.fonte("semi", 54)
-    d.text((80, 1110), f"{qtd} achados com desconto", font=fm, fill=v.cor("#FFFFFF", 200))
+    d.text((80, 1110), (f"{qtd} achados com desconto" if qtd > 1 else "1 achado com desconto"), font=fm, fill=v.cor("#FFFFFF", 200))
     d.text((80, 1180), "no Mercado Livre", font=fm, fill=v.cor("#FFFFFF", 200))
     return img
 
@@ -133,7 +134,7 @@ def gerar(escolhidas, saida):
     v.montar_video(cenas, saida, segundos_por_cena=3.0)
     itens = "\n".join(f"🔥 {o['titulo'][:70]} — {bot.reais(bot.numero(o['preco_por']))}"
                       + (f" (-{desconto(o)}%)" if desconto(o) else "") for o in escolhidas)
-    return (f"Ofertas do dia no Mercado Livre 👇\n\n{itens}\n\n"
+    return (f"Ofertas do dia no Mercado Livre por {MARCA['instagram']} 👇\n\n{itens}\n\n"
             f"📲 Os links estão no nosso grupo do Telegram (link na bio).\n"
             f"Preços podem mudar a qualquer momento. Links de afiliado.\n\n{MARCA['hashtags']}")
 
@@ -163,9 +164,9 @@ def main():
         except Exception as e:
             print("Instagram falhou:", e)
             if dono:
-                publicar.enviar_texto_telegram(f"⚠️ Não consegui postar no Instagram dos Achadinhos: {e}"[:3500], dono)
+                publicar.enviar_texto_telegram(f"⚠️ Não consegui postar no Instagram @rattechpromos: {e}"[:3500], dono)
     if dono:
-        aviso = "✅ Já postei no Instagram.\n" if no_ig else "📌 Poste no Instagram e no TikTok.\n"
+        aviso = "✅ Já postei no Instagram @rattechpromos.\n" if no_ig else "📌 Poste no Instagram e no TikTok.\n"
         publicar.enviar_video_telegram(
             saida, f"🎬 VÍDEO DAS OFERTAS DE HOJE\n{aviso}Toque no vídeo › Compartilhar › TikTok "
                    f"(escolha uma música em alta lá). Legenda na próxima mensagem 👇", dono)
