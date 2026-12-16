@@ -6,7 +6,7 @@ Rode pelo GitHub: Actions › Tarefas avulsas › Run workflow › boas_vindas
 
 import bot
 
-TEXTO = """👋 <b>Bem-vindo(a) ao Achadinhos Gamer!</b>
+TEXTO = """👋 <b>Bem-vindo(a) ao Rattech Promos!</b>
 
 Aqui você recebe as melhores ofertas do Mercado Livre, com desconto de verdade 🔥
 

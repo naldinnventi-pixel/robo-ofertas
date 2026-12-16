@@ -121,7 +121,7 @@ def cena_final(total):
     txt = "Entre no grupo grátis"
     d.text(((v.W - d.textlength(txt, font=fm)) / 2, 1088), txt, font=fm, fill=v.cor(MARCA["cor_fundo"]))
     fs = v.fonte("semi", 50)
-    for i, linha in enumerate(["Link na bio", "Telegram · Achadinhos Gamer"]):
+    for i, linha in enumerate(["Link na bio", "Telegram · Rattech Promos"]):
         d.text(((v.W - d.textlength(linha, font=fs)) / 2, 1250 + i * 70), linha, font=fs, fill=v.cor("#FFFFFF", 200))
     return img
 
