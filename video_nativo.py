@@ -182,6 +182,7 @@ def main():
                "#rattechpromos #ofertas #mercadolivre #achadinhos #promoção #setupgamer")
     open(os.path.join(PASTA, "midia", "nativo_legenda.txt"), "w", encoding="utf-8").write(legenda)
     print(legenda)
+    video.guardar_no_repo(["midia/nativo.mp4", "midia/nativo_legenda.txt"], "vídeo das ofertas de hoje")
     dono = os.environ.get("TELEGRAM_DONO") or bot.ler_estado().get("dono")
     if dono:
         import publicar
