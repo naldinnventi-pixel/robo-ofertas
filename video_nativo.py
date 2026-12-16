@@ -61,6 +61,12 @@ def nome_curto(titulo):
     siglas = re.compile(r"^(fhd|uhd|qhd|hd|rgb|ssd|hdd|usb|led|rtx|gtx|rx|amd|ddr\d|nvme|ips|va|tws|hdmi|pc|tv|"
                         r"\d+(gb|tb|mb|w)|m\.2)$", re.I)
     def ajeita(i, p):
+        acentos = {"video": "Vídeo", "memoria": "Memória", "ram": "RAM", "teclado": "Teclado", "audio": "Áudio",
+                   "fone": "Fone", "sem": "sem", "mae": "Mãe", "mãe": "Mãe", "camera": "Câmera", "relogio": "Relógio",
+                   "eletrico": "Elétrico", "eletrica": "Elétrica", "tenis": "Tênis", "cafe": "Café", "pó": "Pó"}
+        if p.lower() in acentos:
+            r = acentos[p.lower()]
+            return r if (i == 0 or r.isupper() or r in ("RAM",)) else (r.lower() if r == "sem" else r)
         if siglas.match(p):
             return p.upper()
         if re.match(r"^\d+hz$", p, re.I):
