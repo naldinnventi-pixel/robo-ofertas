@@ -409,14 +409,12 @@ def enviar(o, grupo, topico):
     texto = montar_mensagem(o)
     base = {"chat_id": grupo, "message_thread_id": topico, "parse_mode": "HTML"}
     foto = (o.get("imagem_url") or "").strip()
-    if foto and len(texto) <= 1024 and os.environ.get("ARTE", "1") == "1":
+    if foto and os.environ.get("FOTO_REAL", "1") == "1":
         try:
-            import arte
-            jpg = arte.vitrine(o, categoria_de(o, list(arte.TEMAS)) or "geral")
-            if jpg:
-                return tg_foto({**base, "caption": texto}, jpg)
+            import foto_real
+            foto = foto_real.melhor_foto(o) or foto
         except Exception as e:
-            print("Arte falhou, usando a foto original:", e)
+            print("Não achei foto com cenário:", e)
     if foto and len(texto) <= 1024:
         try:
             return tg("sendPhoto", {**base, "photo": foto, "caption": texto})
