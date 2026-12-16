@@ -488,6 +488,9 @@ def main():
             time.sleep(minutos * 60)
     else:
         rodada(teste=teste)
+        if not teste:
+            import whatsapp
+            whatsapp.talvez_enviar()
 
 
 if __name__ == "__main__":
