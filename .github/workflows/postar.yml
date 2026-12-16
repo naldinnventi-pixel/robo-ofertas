@@ -1,4 +1,4 @@
-# A cada 30 minutos posta ofertas nos tópicos do grupo, de graça, usando o GitHub Actions.
+# A cada 30 minutos posta ofertas nos tópicos do grupo, de graça, usando o GitHub Actions. (agendamento salvo pela dona)
 # O horário silencioso (HORARIO_INICIO / HORARIO_FIM) é respeitado pelo bot.py.
 name: Postar oferta
 
