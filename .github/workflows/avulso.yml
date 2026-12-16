@@ -5,7 +5,7 @@ on:
       tarefa:
         description: "O que rodar"
         type: choice
-        options: [boas_vindas, resumo, renomear_grupo, foto_grupo, video_estreia, postar_agora, foto_bot]
+        options: [boas_vindas, resumo, renomear_grupo, foto_grupo, video_estreia, postar_agora, foto_bot, exemplo_arte]
 permissions:
   contents: write
 concurrency:
@@ -32,6 +32,7 @@ jobs:
           git config user.email "robo@users.noreply.github.com"
           if [ -f estado.json ]; then git add estado.json; fi
           git add ofertas.csv
+          if [ -d midia/exemplos ]; then git add -f midia/exemplos; fi
           if [ -f midia/estreia.mp4 ]; then git add -f midia/estreia.mp4 midia/estreia_legenda.txt; fi
           git diff --cached --quiet || git commit -m "tarefa avulsa"
           git pull --rebase -q || true

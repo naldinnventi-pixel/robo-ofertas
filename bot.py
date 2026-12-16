@@ -386,10 +386,33 @@ def preparar(estado, topicos):
     return True
 
 
+def tg_foto(dados, jpg):
+    import uuid
+    lim = "----r" + uuid.uuid4().hex
+    corpo = b"".join(f"--{lim}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode() for k, v in dados.items())
+    corpo += f"--{lim}\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"oferta.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n".encode()
+    corpo += jpg + f"\r\n--{lim}--\r\n".encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendPhoto", data=corpo,
+                                 headers={"Content-Type": f"multipart/form-data; boundary={lim}"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        resp = json.load(r)
+    if not resp.get("ok"):
+        raise RuntimeError(resp)
+    return resp["result"]
+
+
 def enviar(o, grupo, topico):
     texto = montar_mensagem(o)
     base = {"chat_id": grupo, "message_thread_id": topico, "parse_mode": "HTML"}
     foto = (o.get("imagem_url") or "").strip()
+    if foto and len(texto) <= 1024 and os.environ.get("ARTE", "1") == "1":
+        try:
+            import arte
+            jpg = arte.vitrine(o, categoria_de(o, list(arte.TEMAS)) or "geral")
+            if jpg:
+                return tg_foto({**base, "caption": texto}, jpg)
+        except Exception as e:
+            print("Arte falhou, usando a foto original:", e)
     if foto and len(texto) <= 1024:
         try:
             return tg("sendPhoto", {**base, "photo": foto, "caption": texto})
