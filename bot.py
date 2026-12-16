@@ -549,6 +549,7 @@ def rodada(teste=False):
         except Exception as e:
             print(f"[{topicos[cat]}] ERRO: {e}")
     salvar_ofertas(ofertas)
+    salvar_estado(estado)
 
 
 def main():
