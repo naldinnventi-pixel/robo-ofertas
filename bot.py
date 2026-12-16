@@ -140,6 +140,8 @@ def numero(v):
     v = str(v).replace("R$", "").strip()
     if "," in v:
         v = v.replace(".", "").replace(",", ".")
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+", v):  # "1.198" = mil cento e noventa e oito
+        v = v.replace(".", "")
     try:
         return float(v)
     except ValueError:
