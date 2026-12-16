@@ -130,13 +130,13 @@ def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
         filtros.append(f"[{n}:a]atrim=0:{total:.2f},afade=t=in:d=0.3,"
                        f"afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2,volume=0.85[aout]")
 
-        cmd = [ffmpeg_exe(), "-y", "-loglevel", "error", *entradas,
+        cmd = [ffmpeg_exe(), "-y", "-loglevel", "warning", *entradas,
                "-filter_complex", ";".join(filtros),
                "-map", "[vout]", "-map", "[aout]",
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
                "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", saida]
         r = subprocess.run(cmd, capture_output=True, text=True)
         if r.returncode != 0:
-            print("ffmpeg falhou:\n", r.stderr[-3000:])
+            print("ffmpeg falhou, código", r.returncode, "\n", r.stderr[-3000:], r.stdout[-1000:])
             r.check_returncode()
     return saida
