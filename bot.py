@@ -128,6 +128,13 @@ def categoria_de(o, topicos):
     if cat:
         return cat
     titulo = (o.get("titulo") or "").lower()
+    # o tipo do produto quase sempre está nas primeiras palavras ("Notebook ... Ryzen 5", "SSD ... para PC Notebook")
+    inicio = " ".join(titulo.split()[:2])
+    if "notebooks" in topicos and re.match(r"(notebook|laptop|chromebook|macbook|ultrabook)", inicio):
+        return "notebooks"
+    for c, padrao in PALAVRAS.items():
+        if c in topicos and re.search(padrao, inicio):
+            return c
     # eletrodomésticos vão pra casa (senão "controle", "LED" etc. jogam em periféricos/eletrônicos)
     if "casa" in topicos and re.search(r"(fog[ãa]o|cooktop|fogareiro|aspirador|air ?fryer|panela|liquidificador|"
                                        r"cafeteira|micro-?ondas|geladeira|ventilador|ferro de passar|batedeira|sanduicheira)", titulo):

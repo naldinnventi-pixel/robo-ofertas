@@ -1,16 +1,10 @@
-"""Apaga o post do PC com a arte antiga (id 39) e reposta no tópico de setup com foto real."""
+"""Reposta no tópico certo ofertas que caíram no tópico errado (hoje: notebooks que foram para processadores)."""
 import csv, os
 import bot
 
 bot.carregar_env()
 est = bot.ler_estado()
-try:
-    bot.tg("deleteMessage", {"chat_id": est["grupo"], "message_id": 39})
-except Exception as e:
-    print("não apaguei:", e)
 for o in csv.DictReader(open(os.path.join(bot.PASTA, "ofertas.csv"), encoding="utf-8")):
-    if o["titulo"].lower().startswith("pc computador slim"):
-        import foto_real
-        print("galeria:", foto_real.galeria(o["link_afiliado"]))
-        print(bot.enviar(o, est["grupo"], est["topicos"]["setup"]).get("message_id"))
-        break
+    if o["titulo"].lower().startswith("notebook") and o.get("enviado_em", "").startswith("2026-12-16"):
+        r = bot.enviar(o, est["grupo"], est["topicos"]["notebooks"])
+        print("reenviado:", o["titulo"][:50], r.get("message_id"))
