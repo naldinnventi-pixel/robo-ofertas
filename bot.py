@@ -128,6 +128,10 @@ def categoria_de(o, topicos):
     if cat:
         return cat
     titulo = (o.get("titulo") or "").lower()
+    # computador completo vai pra setup (senão cai em SSD/memória por causa da ficha técnica)
+    if "setup" in topicos and re.search(r"\b(pc|computador|cpu gamer|kit gamer|desktop)\b", titulo) \
+            and not re.search(r"\bnotebook\b", titulo):
+        return "setup"
     for c, padrao in PALAVRAS.items():
         if c in topicos and re.search(padrao, titulo):
             return c

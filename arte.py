@@ -65,8 +65,8 @@ def recortar(img):
     marca = (255, 0, 255)
     pontos = [(x, y) for x in range(0, w, 8) for y in (0, h - 1)] + [(x, y) for y in range(0, h, 8) for x in (0, w - 1)]
     for p in pontos:
-        if min(img.getpixel(p)) > 225 and img.getpixel(p) != marca:
-            ImageDraw.floodfill(img, p, marca, thresh=28)
+        if min(img.getpixel(p)) > 240 and img.getpixel(p) != marca:
+            ImageDraw.floodfill(img, p, marca, thresh=12)
     r, g, b = img.split()
     fundo = ImageChops.multiply(
         r.point(lambda v: 255 if v == 255 else 0),
