@@ -135,5 +135,8 @@ def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
                "-map", "[vout]", "-map", "[aout]",
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
                "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", saida]
-        subprocess.run(cmd, check=True)
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode != 0:
+            print("ffmpeg falhou:\n", r.stderr[-3000:])
+            r.check_returncode()
     return saida
