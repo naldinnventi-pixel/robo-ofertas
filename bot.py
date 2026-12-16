@@ -378,7 +378,7 @@ def ler_atualizacoes(estado, ofertas, topicos):
             if not o["preco_por"] or padrao:
                 loja = loja_de(o["link_afiliado"])[1]
                 resposta.append(f"✍️ Não consegui ler o nome/preço na {loja}. Mande assim:\n"
-                                f"Nome do produto\nde R$ 199 por R$ 89\n{o['link_afiliado'][:80]}")
+                                f"Nome do produto\npor R$ 89\n{o['link_afiliado'][:80]}\n\n(o \"de R$ ...\" é opcional, mas mostra o desconto)")
                 continue
             if any(x["link_afiliado"] == o["link_afiliado"] for x in ofertas):
                 resposta.append(f"🔁 Já estava na fila: {o['titulo'][:60]}")
@@ -387,7 +387,9 @@ def ler_atualizacoes(estado, ofertas, topicos):
             de, por = numero(o.get("preco_de")), numero(o.get("preco_por"))
             desc = round((1 - por / de) * 100) if de and por and de > por else 0
             minimo = int(os.environ.get("DESCONTO_MINIMO_MANUAL", 15))
-            if desc < minimo and not forcar:
+            # nas outras lojas o preço "de" vem de você; sem ele, confia na sua escolha
+            sem_de_fora_do_ml = not de and loja_de(o["link_afiliado"])[0] != "ml"
+            if desc < minimo and not forcar and not sem_de_fora_do_ml:
                 resposta.append(f"⏭️ Pulei ({desc}% de desconto, fraco): {o['titulo'][:60]}")
                 continue
             ofertas.append(o)
