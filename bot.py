@@ -497,8 +497,8 @@ def busca_automatica(estado, ofertas, buscas):
 
 
 def por_rodada():
-    """Quantas ofertas por rodada. O postar.yml manda 1, mas o dono pediu 2 (16/12); POR_RODADA_MIN muda isso."""
-    return max(int(os.environ.get("POR_RODADA", 2)), int(os.environ.get("POR_RODADA_MIN", 2)))
+    """Quantas ofertas por rodada. O postar.yml manda 1, mas o dono pediu 3 (16/12); POR_RODADA_MIN muda isso."""
+    return max(int(os.environ.get("POR_RODADA", 2)), int(os.environ.get("POR_RODADA_MIN", 3)))
 
 
 def rodada(teste=False):
