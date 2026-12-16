@@ -313,27 +313,51 @@ def ler_atualizacoes(estado, ofertas, topicos):
         if remetente != dono:
             continue
         texto = msg.get("text") or msg.get("caption") or ""
-        o = ler_mensagem_oferta(texto)
-        if not o:  # /start, "oi" etc.: responde a ajuda uma vez só por rodada
+        links = RE_LINK.findall(texto)
+        sem_links = [l for l in texto.splitlines() if l.strip() and not RE_LINK.search(l)]
+        forcar = "postar" in texto.lower()
+        # vários links de uma vez (sem nome/preço escrito) = uma oferta por link
+        if len(links) > 1 and all(l.strip().lower() in ("postar",) for l in sem_links):
+            pedacos = links
+        else:
+            pedacos = [texto]
+        resposta = []
+        for pedaco in pedacos:
+            o = ler_mensagem_oferta(pedaco)
+            if not o:
+                continue
+            if msg.get("photo") and len(pedacos) == 1:  # foto mandada junto vira a imagem do post
+                o["imagem_url"] = msg["photo"][-1]["file_id"]
+            # só o link? o robô completa nome, preço e foto lendo a página do produto
+            if o["titulo"] == "Oferta Mercado Livre" or not o["preco_por"] or not o["imagem_url"]:
+                for k, v in ler_pagina_produto(o["link_afiliado"]).items():
+                    if not o.get(k) or (k == "titulo" and o["titulo"] == "Oferta Mercado Livre"):
+                        o[k] = v
+            if any(x["link_afiliado"] == o["link_afiliado"] for x in ofertas):
+                resposta.append(f"🔁 Já estava na fila: {o['titulo'][:60]}")
+                continue
+            # filtro de qualidade: só entram ofertas com desconto bom (ou se você escrever "postar")
+            de, por = numero(o.get("preco_de")), numero(o.get("preco_por"))
+            desc = round((1 - por / de) * 100) if de and por and de > por else 0
+            minimo = int(os.environ.get("DESCONTO_MINIMO_MANUAL", 15))
+            if desc < minimo and not forcar and o["titulo"] != "Oferta Mercado Livre":
+                resposta.append(f"⏭️ Pulei ({desc}% de desconto, fraco): {o['titulo'][:60]}")
+                continue
+            ofertas.append(o)
+            novas += 1
+            cat = categoria_de(o, topicos)
+            resposta.append(f"✅ Na fila ({desc}% off) → {topicos.get(cat, 'sem tópico')}: {o['titulo'][:60]}")
+        if not resposta:  # /start, "oi" etc.: responde a ajuda uma vez só por rodada
             if not ajuda_enviada:
                 tg("sendMessage", {"chat_id": dono, "text":
-                   "👋 Robô ligado! Para colocar uma oferta na fila, é só mandar o LINK de afiliado do produto.\n\n"
-                   "Eu leio nome, preço e foto sozinho. Se quiser, pode escrever junto:\n"
-                   "Nome do produto\nde 199,90 por 129,90\ncupom XYZ\nlink"})
+                   "👋 Robô ligado! Mande os LINKS de afiliado dos produtos (pode ser vários numa mensagem, "
+                   "um por linha). Eu leio nome, preço e foto e só coloco na fila as promoções com desconto bom.\n\n"
+                   "Quer postar uma oferta mesmo com desconto pequeno? Escreva postar junto com o link."})
                 ajuda_enviada = True
             continue
-        if msg.get("photo"):  # foto mandada junto vira a imagem do post
-            o["imagem_url"] = msg["photo"][-1]["file_id"]
-        # só o link? o robô completa nome, preço e foto lendo a página do produto
-        if o["titulo"] == "Oferta Mercado Livre" or not o["preco_por"] or not o["imagem_url"]:
-            for k, v in ler_pagina_produto(o["link_afiliado"]).items():
-                if not o.get(k) or (k == "titulo" and o["titulo"] == "Oferta Mercado Livre"):
-                    o[k] = v
-        ofertas.append(o)
-        novas += 1
-        cat = categoria_de(o, topicos)
-        tg("sendMessage", {"chat_id": dono, "text":
-           f"✅ Na fila: {o['titulo']}\nTópico: {topicos.get(cat, 'SEM TÓPICO, mande de novo com: categoria nome')}"})
+        if any(r.startswith("⏭️") for r in resposta):
+            resposta.append("\nPara postar uma das puladas mesmo assim, mande o link de novo com a palavra postar.")
+        tg("sendMessage", {"chat_id": dono, "text": "\n".join(resposta)[:4000]})
     if novas:
         print(f"{novas} ofertas novas recebidas pelo privado")
     return novas
