@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 32
+    "vitrine_idx": 34
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -72,9 +72,11 @@
     "MLB4150874089": 1797517830.2197132,
     "MLB3392832923": 1797517830.2197132,
     "MLB5937120354": 1797519629.176727,
-    "MLB8076994146": 1797519629.176727
+    "MLB8076994146": 1797519629.176727,
+    "MLB7949496864": 1797521431.609172,
+    "MLB4695365173": 1797521431.609172
   },
-  "ultimo_update": 975740724,
+  "ultimo_update": 975740725,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -139,7 +141,9 @@
     "Hd Ssd Patriot Burst Pbu240gs25ssdr Pe000542 240gb Preto Cinza": 128,
     "SSD240GB Adata 2.5 SU650 ASU650SS-240GT-R 240GB preto": 129,
     "Monitor Viewpro MWV21 LED de 21.5\\": 131,
-    "LG UltraGear Monitor Gamer 25\\": 132
+    "LG UltraGear Monitor Gamer 25\\": 132,
+    "Monitor de jogos Gawfolk Curved de 27 polegadas 165 Hz, monitor de PC de 144 Hz": 133,
+    "Processador Amd Ryzen 5 Pro 2400g Am4 4 Núcleos 8 Threads": 134
   },
   "assinantes": {},
   "em_divulga": [
