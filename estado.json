@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 30
+    "vitrine_idx": 34
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -141,14 +141,20 @@
     "shp_58208872077": 1797539430.6279309,
     "shp_58220132865": 1797539430.6279309,
     "shp_23898664618": 1797539430.6279309,
-    "shp_50166133574": 1797539430.6279309
+    "shp_50166133574": 1797539430.6279309,
+    "MLB7760331538": 1797541228.486336,
+    "MLB5192189249": 1797541228.486336,
+    "shp_58260551291": 1797541228.486336,
+    "shp_23797428924": 1797541228.486336,
+    "shp_21897745730": 1797541228.486336,
+    "shp_55612058194": 1797541228.486336
   },
   "ultimo_update": 975740726,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
-  "whatsapp_vaga": "2026-12-17 12",
-  "whatsapp_ultimo": "2026-12-17T12:00:34.540655-03:00",
+  "whatsapp_vaga": "2026-12-17 18",
+  "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
     "Fonte Gamer Rise Mode Elektra 650w Full Modular Selo Teclab Preto": 64,
     "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6": 90,
@@ -268,7 +274,13 @@
     "Hub USB-C HD 4K RJ45 USB 3.0 SD TF PD 100W Adaptador Notebook MacBook Celular": 190,
     "Webcam Camera Full Hd Zoom 1080p 360 Graus Videoconferencia Streamcam Web Cam En": 191,
     "Hd Ssd Interno 120gb 2,5 Sata3 6gb/s Para Computador Pc Notebook Velocidade De L": 192,
-    "mochila grande unissex resistente impermeável notebook alta capacidade com compa": 193
+    "mochila grande unissex resistente impermeável notebook alta capacidade com compa": 193,
+    "Alaxe Caixa De Som Inteligente Led Bluetooth Comando De Voz Preto": 194,
+    "HUB 3.0 De Porta USB Tipo C 8 Em 1 RJ45 Adaptador HDMI Para Laptop Adequado Lapt": 195,
+    "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto": 196,
+    "SSD SATA III 2.5'' 240Gb Leitura 500mb/s Para Notebook E Pc Go! Memory G-240": 197,
+    "OPL Pendrive 32 ou 64gb + Memory Card GAMEFLIX | Compatível PS2 Slim e Fat": 198,
+    "Teclado e mouse sem fio—Compatível com tablet，Notebook e celular, Recarregável e": 199
   },
   "assinantes": {},
   "em_divulga": [
@@ -293,6 +305,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 22
+    "busca_idx": 25
   }
 }
