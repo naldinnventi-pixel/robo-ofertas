@@ -511,12 +511,14 @@ def busca_automatica(estado, ofertas, buscas):
     agora = time.time()
     vistos = {k: v for k, v in estado.get("vistos", {}).items() if agora - v < 7 * 86400}
     conhecidos = set(vistos) | {o.get("ml_id") for o in ofertas if o.get("ml_id")}
+    novas = []
     try:
-        novas = ml_busca.buscar_ofertas(
-            estado, buscas, conhecidos,
-            desconto_min=int(os.environ.get("DESCONTO_MINIMO", 20)),
-            por_topico=int(os.environ.get("OFERTAS_POR_TOPICO", 3)),
-            topicos_por_rodada=int(os.environ.get("TOPICOS_POR_BUSCA", 3)))
+        if os.environ.get("ML_BUSCA_API", "0") == "1":  # a busca da API do ML responde 403 para apps; desligada
+            novas = ml_busca.buscar_ofertas(
+                estado, buscas, conhecidos,
+                desconto_min=int(os.environ.get("DESCONTO_MINIMO", 20)),
+                por_topico=int(os.environ.get("OFERTAS_POR_TOPICO", 3)),
+                topicos_por_rodada=int(os.environ.get("TOPICOS_POR_BUSCA", 3)))
     except Exception as e:
         print("Busca automática falhou:", e)
         novas = []
