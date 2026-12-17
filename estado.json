@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 42
+    "vitrine_idx": 6
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -235,7 +235,13 @@
     "shp_58206129432": 1797550245.5025685,
     "shp_20399896346": 1797550245.5025685,
     "shp_23298776429": 1797550245.5025685,
-    "shp_18240198975": 1797550245.5025685
+    "shp_18240198975": 1797550245.5025685,
+    "MLB7432644446": 1797551439.9085011,
+    "MLB6720583776": 1797551439.9085011,
+    "shp_58270107598": 1797551439.9085011,
+    "shp_23694425028": 1797551439.9085011,
+    "shp_22993575936": 1797551439.9085011,
+    "shp_52069294000": 1797551439.9085011
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -452,7 +458,12 @@
     "Kit 100 Forma de airfryer descartavel antiaderente de papel cozinha quadrado fri": 299,
     "Smart TV LED 43\" Tronos FHD – Wi-Fi, Bluetooth e Experiência Inteligente - Andro": 300,
     "Teclado magnético gamer Tavaro MG68 preto, português brasileiro ABNT2 com Ç, USB": 301,
-    "OPL Pendrive 64gb + Memory Card GAMEFLIX | Compatível com PS2 Fat e Slim": 302
+    "OPL Pendrive 64gb + Memory Card GAMEFLIX | Compatível com PS2 Fat e Slim": 302,
+    "1200Mbps Repetidor Wifi Sem Fio 2.4G Amplificador De Sinal Extensor Roteador Boo": 303,
+    "Borrifador Spray de Azeite 220ml em Vidro Óleo Vinagre Shoyu Pulverizador Air Fr": 304,
+    "Fone de Ouvido para Capacete DUOSEG Y10 Bluetooth 5.3 com Microfone e Redução de": 305,
+    "Placa de vídeo Geforce Rtx3060 Gaming Oc 8gb Gdr6 Nnet Nx": 306,
+    "Pen Drive Tipo c/Micro OTG De Alta Velocidade 64GB 128GB 256GB 2TB USB 2.0 512GB": 307
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -476,7 +487,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 27
+    "busca_idx": 30
   },
   "tiktok": {
     "usados": {
@@ -498,5 +509,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "N/eQBonzZXcPURjjSKvyeGFwkER9oaCMaPLFsIYvOC8IwJsosOz0n9bM00v7Qmk32pQvwkpD0LUgETPcyZcQ0z0TdKy91o6dBOFg9SjXAv0p0uwAQNhzS1MZkjBmu6TikqzzI1l5i5Ik9wddHyoPA78E3J8vF1BcsvN0/MkgOo5dE+v+Di/+NlbxAg2mTqQ4DuCtfRDMebQ0bN69Cyol4O64qomOl4Xl/r1jcody1PhbCCZVIqd1UtcknyTsW5/Dv2PPSZK7mdc+pmbCajuOicXS1SiruvKDmUpCKdgxgFS20qyKZseH6cjvhzqp7jrk0b+nwPA6ytLoeG8DelbKouuDYcGiU/VwbPgp2EWjdSAr9MLmurjJGDHUL/dLSEMVenXdER8yDwPA7fICQYgXk12kBwHs2FDOzoRrSaffCuKkTI2R6ms5/aQIaYR8GS+VpJsETTsZ0OhfSQOEMqaDEyDTV4HKowkCvbVmFot7id3e41K2wXk/0Qbm3owUynXuAwoo5DlgifiGDIj9K6r++/036HvO"
+  "cofre": "Dg2Gg7D04afvFhpt8oxMwxCMk//hvamEv+StqHYy7zht7c+Jt8ygwIFDZaF5zgUnDv+riyn3d0MfoK/iwTzoY0ci1RhOt/yneZ4D8NZEzsfUgAE9YMeWpgiN7LIziU/ExJ4CgKOJ0xczvDHjKY7fBh7mgNT4LmmzCP8jrq+MtYALuJn4f4WFf6eGbEBxUuGPLweonTlOP/mfFP7j6FmAIyH+GyJ7JjvJZp91ac5JgyRNw060iHpyllFQ+KfHIqqG7A43AcOaZ39ww3vviXZ+qSrCErgycOubqRGPLnzRyDUpCvmq7AoO5J1ul9qlSkHeZQgsnTNdN8lQIA5NLKv4r4imciW+Y6kw6auB/dTCJ8SuFi01adqYsxuEA6VjjVjIF9EZkOa6WQ5w101Agx36hzR8+rtGRqc2732094+EQ13VGM9q1NT9iMGrPi7VT2jLjK4JAtpQDKJN1ZZ1WJdNzNkcdGahYzAR23AMmzt3283f3kx8BfIQ/5QrSzWfxi5Pa+DmW1HrklPG3q4iCoboSQhmt7Z3"
 }
