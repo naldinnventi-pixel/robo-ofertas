@@ -204,3 +204,78 @@ def buscar_ofertas(estado, topicos_busca, ja_conhecidos, desconto_min=20, por_to
                 break
         print(f"[busca {cat}] {pegos} ofertas novas (de {len(candidatos)} com desconto)")
     return novas
+
+
+# ---------------------------------------------------------------------------
+# Busca pela "vitrine de afiliado": a busca da API do ML é bloqueada para apps (403),
+# mas a página que abre quando alguém clica num link meli.la mostra ~30 produtos
+# parecidos, com preço antigo, preço atual e desconto. O robô usa os links que você
+# já mandou como "sementes" e garimpa as ofertas boas dessas vitrines.
+# ---------------------------------------------------------------------------
+def _cartoes(pagina):
+    """Extrai os produtos da vitrine: id, título, url, foto, preço de/por e desconto."""
+    produtos = []
+    for bloco in pagina.split('"unique_id":"')[1:]:
+        bloco = bloco[:6000]
+        m_id = re.search(r'"metadata":\{"id":"(MLB\d+)"', bloco)
+        m_url = re.search(r'"url":"(www\.mercadoli[^"]+)"', bloco)
+        m_tit = re.search(r'"type":"title","id":"title","title":\{"text":"([^"]+)"', bloco)
+        m_foto = re.search(r'"pictures":\[\{"id":"([^"]+)"', bloco)
+        m_preco = re.search(r'"previous_price":\{"value":([\d.]+)[^{}]*\},"current_price":\{"value":([\d.]+)', bloco)
+        if not (m_id and m_url and m_tit and m_preco):
+            continue
+        url = "https://" + m_url.group(1).replace("\\u002F", "/").replace("\\/", "/")
+        try:
+            titulo = json.loads('"' + m_tit.group(1) + '"')
+        except ValueError:
+            titulo = m_tit.group(1)
+        de, por = float(m_preco.group(1)), float(m_preco.group(2))
+        produtos.append({
+            "ml_id": m_id.group(1), "titulo": titulo[:120], "permalink": url, "preco_de": de, "preco_por": por,
+            "imagem_url": f"https://http2.mlstatic.com/D_NQ_NP_{m_foto.group(1)}-O.jpg" if m_foto else "",
+            "desconto": round((1 - por / de) * 100) if de > por > 0 else 0})
+    return produtos
+
+
+def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6, sementes_por_rodada=2):
+    rastreio = codigos_afiliado(estado) or {"matt_word": "samuel10santos06", "matt_tool": "96833758"}
+    sementes = []
+    for o in reversed(ofertas):  # links mais recentes primeiro
+        link = (o.get("link_afiliado") or "").strip()
+        if re.search(r"https?://(meli\.la|mercadolivre\.com/sec)/", link) and link not in sementes:
+            sementes.append(link)
+    if not sementes:
+        print("[vitrine] sem links do ML para usar de semente")
+        return []
+    sementes = sementes[:40]
+    ml = estado.setdefault("ml", {})
+    inicio = ml.get("vitrine_idx", 0) % len(sementes)
+    escolhidas = [sementes[(inicio + i) % len(sementes)] for i in range(min(sementes_por_rodada, len(sementes)))]
+    ml["vitrine_idx"] = inicio + len(escolhidas)
+    achados, vistos_agora = [], set()
+    for semente in escolhidas:
+        try:
+            req = urllib.request.Request(semente, headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                              "Chrome/131.0 Safari/537.36", "Accept-Language": "pt-BR,pt;q=0.9", "Accept": "text/html"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                pagina = r.read(6_000_000).decode("utf-8", "ignore")
+        except Exception as e:
+            print("[vitrine] falhou:", semente, e)
+            continue
+        cartoes = _cartoes(pagina)
+        bons = [c for c in cartoes if c["desconto"] >= desconto_min and c["ml_id"] not in ja_conhecidos
+                and c["ml_id"] not in vistos_agora and not re.search(r"gift ?card|cart[ãa]o presente", c["titulo"], re.I)]
+        print(f"[vitrine] {semente}: {len(cartoes)} produtos, {len(bons)} com {desconto_min}%+ de desconto e novos")
+        for c in bons:
+            vistos_agora.add(c["ml_id"])
+            achados.append(c)
+    achados.sort(key=lambda c: c["desconto"], reverse=True)
+    novas = []
+    for c in achados[:maximo]:
+        novas.append({
+            "categoria": "", "titulo": c["titulo"], "preco_de": f"{c['preco_de']:.2f}".replace(".", ","),
+            "preco_por": f"{c['preco_por']:.2f}".replace(".", ","), "cupom": "",
+            "link_afiliado": link_afiliado(c["permalink"], rastreio), "imagem_url": c["imagem_url"],
+            "enviado_em": "", "ml_id": c["ml_id"]})
+    return novas
