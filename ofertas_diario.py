@@ -148,6 +148,11 @@ def main():
             video_divulga.main()
         except Exception as e:
             print("Vídeos de divulgação falharam:", e)
+        try:  # + vídeo de um serviço da Rattech (rodízio)
+            import video_servicos
+            video_servicos.main()
+        except Exception as e:
+            print("Vídeo de serviço da Rattech falhou:", e)
         return
     bot.carregar_env()
     teste = "--teste" in sys.argv
