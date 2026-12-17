@@ -78,12 +78,12 @@ def interpretar(texto):
             segunda = l2.find(inicio, len(inicio))
             if len(palavras) >= 6 and segunda > 0:  # duas colunas grudadas pelo OCR: fica com a primeira
                 l2 = l2[:segunda].strip()
-            candidatos.append(l2)
+            candidatos.append((l2, l2 != l))  # (texto, veio de "Edição:/Modelo:" -> mais confiável)
     def nota(l):  # quantas palavras "de verdade" a linha tem (o OCR inventa lixo nas fotos)
         boas = [p for p in l.split() if len(p) >= 3 and sum(c.isalpha() for c in p) >= len(p) - 1]
         return len(boas) - 2 * len(re.findall(r"[|:;“”\"'_=]", l))
     if candidatos:
-        melhor = max(candidatos, key=nota)
+        melhor, _ = max(candidatos, key=lambda c: nota(c[0]) + (3 if c[1] else 0))
         if nota(melhor) >= 3:
             dados["titulo"] = re.sub(r"\s+", " ", melhor)[:110]
     return dados
