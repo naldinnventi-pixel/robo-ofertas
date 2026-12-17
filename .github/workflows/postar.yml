@@ -23,6 +23,9 @@ jobs:
       - name: Enviar ofertas
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REDIRECT: ${{ secrets.TIKTOK_REDIRECT }}
           TELEGRAM_GRUPO: ${{ secrets.TELEGRAM_GRUPO }}
           TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
           ML_LINK_AFILIADO: ${{ secrets.ML_LINK_AFILIADO }}
@@ -31,17 +34,38 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           ML_CODE: ${{ secrets.ML_CODE }}
+          BUSCA_ML: ${{ vars.BUSCA_ML || '1' }}          # bot do Mercado Livre (0 desliga)
+          BUSCA_SHOPEE: ${{ vars.BUSCA_SHOPEE || '1' }}  # bot da Shopee (0 desliga)
           POR_RODADA: "6"
           DESCONTO_MINIMO: "20"
           HORARIO_INICIO: "0"
           HORARIO_FIM: "24"
         run: python bot.py
+      - name: Bot do TikTok (só nos horários de vídeo)
+        continue-on-error: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REDIRECT: ${{ secrets.TIKTOK_REDIRECT }}
+          TIKTOK_MODO: ${{ vars.TIKTOK_MODO || 'rascunho' }}
+          TIKTOK_HORARIOS: ${{ vars.TIKTOK_HORARIOS || '7,12,19,21' }}
+        run: |
+          if python tiktok_bot.py --precisa; then
+            pip install -q "pillow==11.*" imageio-ffmpeg
+            python tiktok_bot.py --agenda
+          else
+            echo "Fora do horário de vídeo do TikTok."
+          fi
       - name: Salvar planilha atualizada
         if: always()   # salva a fila mesmo se o envio der erro
         run: |
           git config user.name "robo-ofertas"
           git config user.email "robo@users.noreply.github.com"
-          git add ofertas.csv
+          git add ofertas.csv midia/trilhas/ultimas.txt
           if [ -f estado.json ]; then git add estado.json; fi
           git diff --cached --quiet || git commit -m "oferta enviada"
           git pull --rebase -q || true

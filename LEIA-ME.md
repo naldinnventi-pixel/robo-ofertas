@@ -66,3 +66,25 @@ cp .env.exemplo .env      # preencha o token
 python bot.py --teste     # prévia, sem enviar
 python bot.py --loop 30
 ```
+
+## Os 3 bots
+| Bot | O que faz | Liga/desliga |
+|---|---|---|
+| Mercado Livre | Garimpa as vitrines de afiliado e posta no grupo | variável `BUSCA_ML` (0 desliga) |
+| Shopee | Busca pela API oficial de afiliados e posta no grupo | variável `BUSCA_SHOPEE` (0 desliga) |
+| TikTok (`tiktok_bot.py`) | Escolhe o produto com mais chance de dar comissão, faz o vídeo de achadinho, escreve a legenda e manda pro TikTok. Lê as visualizações e passa a preferir as categorias e ganchos que mais dão certo | horários na variável `TIKTOK_HORARIOS` (padrão `7,12,19,21`) |
+
+Os três rodam dentro do mesmo "Postar oferta" (o cron-job.org já dispara a cada 30 min), pra gastar menos minutos.
+Variáveis ficam em *Settings → Secrets and variables → Actions → aba Variables*.
+
+### Conectar o TikTok (uma vez só)
+1. Crie um app em developers.tiktok.com (produtos: Login Kit + Content Posting API; escopos user.info.basic,
+   video.upload, video.publish, video.list; Redirect URI `https://www.google.com/`).
+2. Secrets: `TIKTOK_CLIENT_KEY` e `TIKTOK_CLIENT_SECRET`.
+3. Mande `/tiktok` no privado do robô no Telegram, siga o link e mande de volta o endereço da página do Google.
+- Modo `rascunho` (padrão): o vídeo cai na caixa de entrada do TikTok; você toca em Publicar (e pode marcar o produto do TikTok Shop).
+- Modo `direto` (variável `TIKTOK_MODO=direto`): posta sozinho. Público só depois que o TikTok aprovar o app.
+
+### Tokens e repositório público
+Os tokens (ML, TikTok) ficam CIFRADOS no `estado.json` (chave derivada do `TELEGRAM_TOKEN`, ver `cofre.py`).
+Por isso o repositório pode ser público: no GitHub, repositório público tem minutos de Actions grátis e sem limite.

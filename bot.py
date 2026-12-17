@@ -99,13 +99,15 @@ def ler_topicos(com_busca=False):
 
 
 def ler_estado():
+    import cofre
     if os.path.exists(ARQ_ESTADO):
-        return json.load(open(ARQ_ESTADO, encoding="utf-8"))
+        return cofre.abrir(json.load(open(ARQ_ESTADO, encoding="utf-8")))
     return {"grupo": None, "topicos": {}}
 
 
 def salvar_estado(e):
-    json.dump(e, open(ARQ_ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    import cofre  # tokens (ML, TikTok) vão cifrados: o repositório pode ficar público sem vazar nada
+    json.dump(cofre.fechar(e), open(ARQ_ESTADO, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
 
 def ler_ofertas():
@@ -384,6 +386,10 @@ def ler_atualizacoes(estado, ofertas, topicos):
             assinantes.mensagem(msg, estado, topicos)
             continue
         texto = msg.get("text") or msg.get("caption") or ""
+        if texto.strip().lower().startswith("/tiktok") or "state=rattech" in texto:  # conectar a conta do TikTok
+            import tiktok_api
+            tg("sendMessage", {"chat_id": dono, "text": tiktok_api.comando_telegram(texto, estado)[:4000]})
+            continue
         if texto.strip().lower() in ("/alertas", "alertas", "/parar"):  # o dono também pode testar os alertas
             assinantes.mensagem(msg, estado, topicos)
             continue
@@ -568,7 +574,9 @@ def busca_automatica(estado, ofertas, buscas):
     conhecidos = set(vistos) | {o.get("ml_id") for o in ofertas if o.get("ml_id")}
     novas = []
     try:
-        if os.environ.get("ML_BUSCA_API", "0") == "1":  # a busca da API do ML responde 403 para apps; desligada
+        if os.environ.get("BUSCA_ML", "1") == "0":  # bot do Mercado Livre desligado
+            pass
+        elif os.environ.get("ML_BUSCA_API", "0") == "1":  # a busca da API do ML responde 403 para apps; desligada
             novas = ml_busca.buscar_ofertas(
                 estado, buscas, conhecidos,
                 desconto_min=int(os.environ.get("DESCONTO_MINIMO", 20)),
@@ -577,7 +585,7 @@ def busca_automatica(estado, ofertas, buscas):
     except Exception as e:
         print("Busca automática falhou:", e)
         novas = []
-    if not novas:  # a busca da API está bloqueada: garimpa nas vitrines de afiliado
+    if not novas and os.environ.get("BUSCA_ML", "1") != "0":  # a busca da API está bloqueada: garimpa nas vitrines
         try:
             novas = ml_busca.buscar_por_vitrine(
                 estado, ofertas, conhecidos, desconto_min=int(os.environ.get("DESCONTO_MINIMO_VITRINE", 20)),
@@ -587,7 +595,7 @@ def busca_automatica(estado, ofertas, buscas):
             novas = []
     try:  # Shopee pela API oficial de afiliados (só roda se os secrets existirem)
         import shopee_api
-        if shopee_api.configurada():
+        if shopee_api.configurada() and os.environ.get("BUSCA_SHOPEE", "1") != "0":
             novas += shopee_api.buscar(estado, ofertas + novas, conhecidos,
                                        desconto_min=int(os.environ.get("DESCONTO_MINIMO_SHOPEE", 20)),
                                        maximo=int(os.environ.get("OFERTAS_SHOPEE_POR_BUSCA", 4)))

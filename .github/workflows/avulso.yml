@@ -5,7 +5,7 @@ on:
       tarefa:
         description: "O que rodar"
         type: choice
-        options: [boas_vindas, resumo, renomear_grupo, foto_grupo, video_estreia, postar_agora, foto_bot, exemplo_arte, repostar_pc, video_nativo, video_divulga, whatsapp_agora, video_servicos, shopee_api]
+        options: [boas_vindas, resumo, renomear_grupo, foto_grupo, video_estreia, postar_agora, foto_bot, exemplo_arte, repostar_pc, video_nativo, video_divulga, whatsapp_agora, video_servicos, shopee_api, tiktok_bot]
 permissions:
   contents: write
 concurrency:
@@ -29,6 +29,10 @@ jobs:
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           ML_LINK_AFILIADO: ${{ secrets.ML_LINK_AFILIADO }}
           TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REDIRECT: ${{ secrets.TIKTOK_REDIRECT }}
+          TIKTOK_MODO: ${{ vars.TIKTOK_MODO || 'rascunho' }}
         run: python ${{ inputs.tarefa }}.py
       - name: Salvar estado
         if: always()
