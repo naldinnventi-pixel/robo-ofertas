@@ -142,7 +142,13 @@ def gerar(escolhidas, saida):
 def main():
     if os.environ.get("VIDEO_ESTILO", "nativo") == "nativo":  # estilo "feito no celular", aprovado em 16/12
         import video_nativo
-        return video_nativo.main()
+        video_nativo.main()
+        try:  # + 3 vídeos de divulgação do grupo (pedido de 17/12)
+            import video_divulga
+            video_divulga.main()
+        except Exception as e:
+            print("Vídeos de divulgação falharam:", e)
+        return
     bot.carregar_env()
     teste = "--teste" in sys.argv
     escolhidas = escolher_ofertas(bot.ler_ofertas())
