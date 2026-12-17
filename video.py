@@ -161,7 +161,7 @@ def guardar_no_repo(arquivos, msg):
         subprocess.run(["git", "config", "user.email", "robo@users.noreply.github.com"], check=False)
         subprocess.run(["git", "add", "-f", *arquivos], check=True)
         subprocess.run(["git", "commit", "-q", "-m", msg], check=False)
-        subprocess.run(["git", "pull", "--rebase", "-q"], check=False)
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "-q"], check=False)
         subprocess.run(["git", "push", "-q"], check=False)
     except Exception as e:
         print("Não salvei no repositório:", e)

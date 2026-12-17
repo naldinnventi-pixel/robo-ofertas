@@ -51,8 +51,8 @@ def cartaz(ofertas, caminho):
             d.text((x0 + 76, y0 + 37), f"-{pct}%", font=video.fonte("black", 32), fill=(255, 255, 255), anchor="mm")
         nome = vn.nome_curto(o["titulo"])
         fn = video.fonte("extra", 28)
-        while d.textlength(nome, font=fn) > cw - 30 and len(nome) > 8:
-            nome = nome[:-2]
+        while d.textlength(nome, font=fn) > cw - 30 and " " in nome:
+            nome = nome.rsplit(" ", 1)[0]  # corta na palavra, não no meio
         d.text((x0 + 15, y0 + ch - 132), nome, font=fn, fill=(20, 20, 20))
         de, por = bot.numero(o.get("preco_de")), bot.numero(o.get("preco_por"))
         if de and de > por:
@@ -162,7 +162,11 @@ def main():
         video.guardar_no_repo(["midia/whatsapp_cartaz.jpg"], "cartaz do WhatsApp")
     except Exception as e:
         print("Cartaz do WhatsApp falhou:", e)
-    publicar.enviar_texto_telegram(texto[:4000], dono)
+    # texto num bloco de código: no Telegram do celular aparece o botão "Copiar" fixo no bloco
+    import html as _html
+    bot.tg("sendMessage", {"chat_id": dono, "parse_mode": "HTML",
+                           "text": "<pre>" + _html.escape(texto[:3900]) + "</pre>",
+                           "link_preview_options": {"is_disabled": True}})
     estado["whatsapp_ultimo"] = agora.isoformat()
     bot.salvar_estado(estado)
     print(f"Pacote enviado com {len(escolhidas)} ofertas.")
