@@ -215,9 +215,10 @@ def link_amazon_com_tag(link):
     """Qualquer link da Amazon (até o do app, sem ser de afiliado) vira link de afiliado com a sua tag."""
     try:
         if re.match(r"https?://(amzn\.to|a\.co|amzn\.com|link\.amazon)/", link):  # link curto: descobre o endereço completo
-            req = urllib.request.Request(link, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+            req = urllib.request.Request(link, headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36"})
             try:
-                with urllib.request.urlopen(req, timeout=20) as r:
+                with urllib.request.urlopen(req, timeout=20) as r:  # GET: segue todos os redirecionamentos
                     link = r.geturl()
             except urllib.error.HTTPError as e:  # a Amazon às vezes responde erro, mas o endereço final vem junto
                 link = e.geturl() or link
