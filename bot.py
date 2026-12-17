@@ -137,7 +137,7 @@ def categoria_de(o, topicos):
             return c
     # eletrodomésticos vão pra casa (senão "controle", "LED" etc. jogam em periféricos/eletrônicos)
     if "casa" in topicos and re.search(r"(fog[ãa]o|cooktop|fogareiro|aspirador|air ?fryer|panela|liquidificador|"
-                                       r"cafeteira|micro-?ondas|geladeira|ventilador|ferro de passar|batedeira|sanduicheira)", titulo):
+                                       r"cafeteira|micro-?ondas|geladeira|ventilador|ferro de passar|batedeira|sanduicheira|bab[áa] eletr)", titulo):
         return "casa"
     # computador completo vai pra setup (senão cai em SSD/memória por causa da ficha técnica)
     if "setup" in topicos and re.search(r"\b(pc|computador|cpu gamer|kit gamer|desktop)\b", titulo) \
