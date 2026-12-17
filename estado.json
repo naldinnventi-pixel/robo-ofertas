@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 18
+    "vitrine_idx": 22
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -184,9 +184,16 @@
     "shp_23998793385": 1797546775.2591343,
     "shp_21197675483": 1797546775.2591343,
     "shp_23998329987": 1797546775.2591343,
-    "shp_23393395960": 1797546775.2591343
+    "shp_23393395960": 1797546775.2591343,
+    "MLB7900393738": 1797546939.193852,
+    "MLB4156338972": 1797546939.193852,
+    "MLB4604968203": 1797546939.193852,
+    "shp_23096839188": 1797546939.193852,
+    "shp_23594541990": 1797546939.193852,
+    "shp_58212287963": 1797546939.193852,
+    "shp_28990111198": 1797546939.193852
   },
-  "ultimo_update": 975740729,
+  "ultimo_update": 975740730,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -353,7 +360,13 @@
     "Calculadora Colorida Morandi De 12 Dígitos Teclado Mecânico De Ponto Grande Esco": 238,
     "DDR4 Laptop SO-DIMM Para Adaptador De Mesa Conversor De Cartão Conector De Memór": 239,
     "SHBR DDR3 DDR4 DDR5 Portátil SO-DIMM Para Desktop Adaptador Conversor De Cartão ": 240,
-    "Monitor Gamer Philips Evnia 27'' 200hz 0,3ms Ips Full Hd Preto": 241
+    "Monitor Gamer Philips Evnia 27'' 200hz 0,3ms Ips Full Hd Preto": 241,
+    "Luminária Lustre Pendente Abajur de Teto Quarto Sala Decoração Iluminação Decora": 242,
+    "Babá Eletrônica Flybb ABM600 Com Câmera e Tela 3.5\\": 243,
+    "Memória RAM PC DDR4 8GB 2666Mhz Kingston - Kvr32n22s8/8": 244,
+    "Notebook Acer Aspire Go 15 AG15-51P-34KT | Intel Core i3-1215U 12ª Geração • 8GB": 245,
+    "Webcam Câmera Computador Full HD 1080x1920p 2MP USB Plug Play Microfone Embutido": 246,
+    "Thermal Pad Térmico 1/2/3mm Para PS4, PS3, PS2, PS1, XBOX, Processador, Memória ": 247
   },
   "assinantes": {},
   "em_divulga": [
@@ -378,7 +391,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 9
+    "busca_idx": 12
   },
   "tiktok": {
     "usados": {
@@ -398,5 +411,5 @@
       "2026-12-17 19"
     ]
   },
-  "cofre": "NW9cZwMq2mnrRewK6IC16XhvqYHW7CMsKuWp7a6oHMr+T02HAN5A7SNUCW2b6uAEYWDN5dEKKRwrXclCuiCQ/bPNAqrWiHw8BlUnuKyhl4URF/dl8onyvsWrpbP4jg0b+XgKlC9AJNRucJkIj3FS2lEqNmzpGabCbdg="
+  "cofre": "PhuQ5JYvHY3odt2IcJOw6QGo2OGyC3dJmQdfRwJOsdX00Xt1d2c7Q+BHq+EAWQaF7Ktx5yC1+GaXf7rdUvoWl9hFE2bC2CiwZB66nYRIZo2f61r5innkkHyr8KqL6VYkRQI/iRnDMSxExkkT7aH3kaGXvMe/glkIJE8="
 }
