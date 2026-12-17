@@ -138,7 +138,7 @@ def main():
     pasta_midia = os.path.join(PASTA, "midia")
     shutil.copy(saida, os.path.join(pasta_midia, "rattech_hoje.mp4"))
     open(os.path.join(pasta_midia, "rattech_hoje_legenda.txt"), "w", encoding="utf-8").write(legenda)
-    v.guardar_no_repo(["midia/rattech_hoje.mp4", "midia/rattech_hoje_legenda.txt"], "vídeo da Rattech de hoje")
+    v.guardar_no_repo(["midia/rattech_hoje.mp4", "midia/rattech_hoje_legenda.txt", "midia/trilhas/ultimas.txt"], "vídeo da Rattech de hoje")
 
     estado = bot.ler_estado()
     dono = int(os.environ.get("TELEGRAM_DONO") or 0) or estado.get("dono")

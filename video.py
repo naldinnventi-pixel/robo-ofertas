@@ -113,7 +113,7 @@ def montar_video(cenas, saida, segundos_por_cena=3.2, transicao=0.45):
         for a in arquivos:
             entradas += ["-loop", "1", "-t", f"{segundos_por_cena}", "-framerate", "30", "-i", a]
         total = n * segundos_por_cena - (n - 1) * transicao
-        trilha = os.path.join(PASTA, "midia", "trilha.m4a")
+        trilha = proxima_trilha(["lofi", "synthwave", "house", "eletro"])
         if os.path.exists(trilha):  # trilha própria, sem direitos autorais, em loop
             entradas += ["-stream_loop", "-1", "-i", trilha]
         else:
@@ -165,3 +165,22 @@ def guardar_no_repo(arquivos, msg):
         subprocess.run(["git", "push", "-q"], check=False)
     except Exception as e:
         print("Não salvei no repositório:", e)
+
+
+def proxima_trilha(estilos=None):
+    """Escolhe a próxima trilha da pasta midia/trilhas, sem repetir as últimas usadas.
+    O histórico fica em midia/trilhas/ultimas.txt (salvo junto com os vídeos)."""
+    import random
+    pasta = os.path.join(PASTA, "midia", "trilhas")
+    todas = sorted(f[:-4] for f in os.listdir(pasta) if f.endswith(".m4a")) if os.path.isdir(pasta) else []
+    if estilos:
+        todas = [t for t in todas if t in estilos] or todas
+    if not todas:
+        return os.path.join(PASTA, "midia", "trilha.m4a")
+    hist_arq = os.path.join(pasta, "ultimas.txt")
+    hist = open(hist_arq).read().split() if os.path.exists(hist_arq) else []
+    livres = [t for t in todas if t not in hist[-(len(todas) - 1):]] or todas
+    escolha = random.choice(livres)
+    open(hist_arq, "w").write(" ".join((hist + [escolha])[-20:]))
+    print("trilha:", escolha)
+    return os.path.join(pasta, escolha + ".m4a")

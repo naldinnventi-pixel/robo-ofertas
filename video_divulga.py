@@ -53,7 +53,8 @@ def fotos_de(ofertas):
 def tela_texto(linhas, sub=None, fundo=ESCURO, destaque=None):
     img = Image.new("RGB", (W, H), fundo)
     d = ImageDraw.Draw(img)
-    vn.texto_contorno(d, linhas, W // 2, 700, tam=96)
+    tam = 96 if max(len(l) for l in linhas.split("\n")) <= 20 else 80
+    vn.texto_contorno(d, linhas, W // 2, 700, tam=tam)
     if sub:
         vn.caixa_texto(d, sub, W // 2, 1150, tam=58, fundo=destaque or AZUL, cor=ESCURO)
     return img
@@ -155,7 +156,7 @@ def video_alertas(ofertas, fotos, rnd):
         (etiqueta(_chat([("bot", "Pronto! Te aviso quando sair oferta de " + alvo + ".")], alerta=(o, f)),
                   "Chegou no meu privado", y=1700, fundo=(235, 30, 40), cor=(255, 255, 255)), 2.6, 1.04),
         (tela_texto("Você escolhe as categorias\ne o robô te avisa", "Grátis"), 1.8, 1.03),
-        (convite("Mande /start no " + BOT), 2.6, 1.03),
+        (convite("Mande /start no robô do grupo"), 2.6, 1.03),
     ]
     return planos
 
@@ -208,7 +209,7 @@ def main():
             ("top3", video_top3, (ofertas[3:6] if len(ofertas) >= 6 else ofertas[:3]))], start=1):
         idx = [ofertas.index(o) for o in ofs]
         saida = os.path.join(PASTA, "midia", f"divulga_{n}.mp4")
-        vn.montar(func(ofs, [fotos[i] for i in idx], rnd), saida)
+        vn.montar(func(ofs, [fotos[i] for i in idx], rnd), saida)  # cada vídeo com uma trilha diferente
         leg = legendas(tipo, ofs)
         for conta, txt in leg.items():
             caminho = os.path.join(PASTA, "midia", f"divulga_{n}_{conta}.txt")
@@ -218,7 +219,7 @@ def main():
         print(f"vídeo {n} ({tipo}) pronto")
     estado["em_divulga"] = (estado.get("em_divulga", []) + [o.get("link_afiliado") for o in ofertas])[-300:]
     bot.salvar_estado(estado)
-    video.guardar_no_repo(arquivos + ["estado.json"], "vídeos de divulgação de hoje")
+    video.guardar_no_repo(arquivos + ["estado.json", "midia/trilhas/ultimas.txt"], "vídeos de divulgação de hoje")
     dono = os.environ.get("TELEGRAM_DONO") or estado.get("dono")
     if dono:
         import publicar

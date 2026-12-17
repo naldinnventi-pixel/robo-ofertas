@@ -175,7 +175,7 @@ def final():
     return img
 
 
-def montar(planos, saida):
+def montar(planos, saida, estilos=None):
     """planos: lista de (imagem, segundos, zoom_final). Corte seco + zoom lento em cada plano."""
     with tempfile.TemporaryDirectory() as tmp:
         partes = []
@@ -192,7 +192,7 @@ def montar(planos, saida):
         lista = os.path.join(tmp, "lista.txt")
         open(lista, "w").write("".join(f"file '{p}'\n" for p in partes))
         total = sum(s for _, s, _ in planos)
-        trilha = os.path.join(PASTA, "midia", "trilha.m4a")
+        trilha = video.proxima_trilha(estilos)
         subprocess.run([video.ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lista,
                         "-stream_loop", "-1", "-i", trilha, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                         "-af", f"atrim=0:{total:.2f},afade=t=out:st={total-1:.2f}:d=1,volume=0.85",
@@ -241,7 +241,7 @@ def main():
     usados = estado.get("em_videos", []) + [o.get("link_afiliado") for o in ofertas]
     estado["em_videos"] = usados[-400:]
     bot.salvar_estado(estado)
-    video.guardar_no_repo(["midia/nativo.mp4", "midia/nativo_legenda.txt", "estado.json"], "vídeo das ofertas de hoje")
+    video.guardar_no_repo(["midia/nativo.mp4", "midia/nativo_legenda.txt", "estado.json", "midia/trilhas/ultimas.txt"], "vídeo das ofertas de hoje")
     dono = os.environ.get("TELEGRAM_DONO") or bot.ler_estado().get("dono")
     if dono:
         import publicar
