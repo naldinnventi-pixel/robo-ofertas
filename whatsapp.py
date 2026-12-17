@@ -79,8 +79,18 @@ def main():
     if not novas:
         print("Nenhuma oferta nova desde o último pacote.")
         return
-    novas.sort(key=desconto, reverse=True)
-    escolhidas = novas[:MAX_OFERTAS]
+    import video_nativo as vn
+    pc = lambda o: bot.categoria_de(o, vn.TOPICOS_TODOS) in vn.TEMAS_PC
+    novas.sort(key=lambda o: (pc(o), desconto(o)), reverse=True)  # tecnologia primeiro
+    escolhidas, vistos = [], set()
+    for o in novas:  # sem produto repetido
+        chave_t = (o.get("titulo") or "").strip().lower()[:60]
+        if chave_t in vistos:
+            continue
+        vistos.add(chave_t)
+        escolhidas.append(o)
+        if len(escolhidas) >= MAX_OFERTAS:
+            break
 
     texto = ("🛒 *OFERTAS RATTECH PROMOS*\n"
              f"_{agora.strftime('%d/%m')} · preços podem mudar a qualquer momento_\n\n"
