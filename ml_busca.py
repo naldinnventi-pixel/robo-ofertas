@@ -273,7 +273,7 @@ def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6
         cartoes = _cartoes(pagina)
         bons = [c for c in cartoes if c["desconto"] >= desconto_min and c["ml_id"] not in ja_conhecidos
                 and c["ml_id"] not in vistos_agora and not re.search(r"gift ?card|cart[ãa]o presente", c["titulo"], re.I)]
-        print(f"[vitrine] {semente}: {len(cartoes)} produtos, {len(bons)} com {desconto_min}%+ de desconto e novos")
+        print(f"[vitrine] {semente} → {len(cartoes)} produtos, {len(bons)} com {desconto_min}%+ de desconto e novos")
         for c in bons:
             vistos_agora.add(c["ml_id"])
             achados.append(c)
