@@ -356,6 +356,9 @@ def ler_atualizacoes(estado, ofertas, topicos):
             assinantes.mensagem(msg, estado, topicos)
             continue
         texto = msg.get("text") or msg.get("caption") or ""
+        if texto.strip().lower() in ("/alertas", "alertas", "/parar"):  # o dono também pode testar os alertas
+            assinantes.mensagem(msg, estado, topicos)
+            continue
         links = RE_LINK.findall(texto)
         sem_links = [l for l in texto.splitlines() if l.strip() and not RE_LINK.search(l)]
         forcar = "postar" in texto.lower()
