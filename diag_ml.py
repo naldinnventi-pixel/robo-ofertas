@@ -1,20 +1,16 @@
-"""Diagnóstico da API do ML: produto de catálogo, preço e preço antigo."""
+"""Diagnóstico: mais vendidos de uma categoria + preço lido da página do produto."""
 import json, urllib.error
 import bot, ml_busca as m
 tok = m.obter_token(bot.ler_estado())
 B = "https://api.mercadolibre.com"
-for t in ["/products/MLB50196682", "/products/MLB50196682/items", "/highlights/MLB/category/MLB1000",
-          "/products/MLB50196682/items?limit=3"]:
+h = m._get(B + "/highlights/MLB/category/MLB1648", tok)["content"][:6]
+for c in h:
+    pid = c["id"]
     try:
-        r = m._get(B + t, tok)
-        if isinstance(r, dict):
-            print("OK", t, "chaves:", list(r)[:25])
-            bb = r.get("buy_box_winner")
-            if bb: print("   buy_box_winner:", json.dumps(bb)[:600])
-            if "results" in r: print("   results[0]:", json.dumps(r["results"][:1])[:900])
-            if "pictures" in r: print("   pic:", json.dumps(r["pictures"][:1])[:200], "| name:", r.get("name"), "| permalink:", r.get("permalink"))
-            if "content" in r: print("   content:", json.dumps(r["content"][:4])[:400])
-        else:
-            print("OK", t, str(r)[:300])
+        p = m._get(B + f"/products/{pid}", tok) if c["type"] == "PRODUCT" else {}
+        bb = p.get("buy_box_winner") or {}
+        print(c["type"], pid, "|", p.get("name"), "| bb:", bb.get("price"), bb.get("original_price"))
     except urllib.error.HTTPError as e:
-        print("ERR", t, e.code, e.read()[:200])
+        print(c["type"], pid, "api", e.code)
+    url = f"https://www.mercadolivre.com.br/p/{pid}" if c["type"] == "PRODUCT" else f"https://www.mercadolivre.com.br/up/{pid}"
+    print("   página:", bot.ler_pagina_produto(url))
