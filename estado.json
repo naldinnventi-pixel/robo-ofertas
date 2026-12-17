@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 10
+    "vitrine_idx": 12
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -41,9 +41,10 @@
     "MLB5304526595": 1797498982.5730317,
     "MLB7160361446": 1797498982.5730317,
     "MLB5458235563": 1797499084.6512432,
-    "MLB6283539580": 1797499821.829973
+    "MLB6283539580": 1797499821.829973,
+    "MLB7821184928": 1797501627.217187
   },
-  "ultimo_update": 975740723,
+  "ultimo_update": 975740724,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -66,7 +67,7 @@
     "Fone De Ouvido Para Capacete Moto Bluetooth Motoboy Headset Rgb Sem Fio Comunica": 85,
     "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável ": 78,
     "Placa De Video Soyo Amd Radeon Rx580 8gb 256bit Gddr5 Hdmi": 79,
-    "Placa De Vídeo Gigabyte Rtx 5060 Gaming Oc V2, 8gb, Gddr7": 80,
+    "Placa De Vídeo Gigabyte Rtx 5060 Gaming Oc V2, 8gb, Gddr7": 99,
     "Placa de Vídeo XFX RX 9050 Gaming Edition Dual Fan com 8GB GDDR6": 81,
     "Kit 3 Fone De Ouvido Para Capacete Moto Bluetooth Motoboy Headset Rgb Sem Fio Co": 86,
     "Parafusadeira Furadeira de Impacto Profissional 2 Baterias 48v Mandril Mais Resi": 87,
@@ -76,7 +77,9 @@
     "Baba Eletronica Sem Internet 3.5 Monitor Transmissão 300m 127/220v Branco": 93,
     "Placa-mãe Asus Prime B550m-a Amd Am4 Ddr4 90MB14I0-C1BAY0 Cor Preto": 94,
     "Pcyes Projeto Edge placa De Vídeo Rtx 3050 8 Gb Gddr 6": 95,
-    "Câmera Eletrônica Portátil App Babá 360 Visão Noturna 1080p 127/220v Branco": 96
+    "Câmera Eletrônica Portátil App Babá 360 Visão Noturna 1080p 127/220v Branco": 96,
+    "Placa De Video Clanm Amd Radeon Rx560 4gb Gddr5 128bit Hdmi Dvi Dp": 100,
+    "Placa De Video GeForce RTX 5060 8Gb Asus Dual Oc Edition": 101
   },
   "assinantes": {},
   "em_divulga": [
