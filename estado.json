@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 42
+    "vitrine_idx": 6
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -162,9 +162,15 @@
     "MLB3551603209": 1797544828.7550416,
     "shp_22893873080": 1797544828.7550416,
     "shp_22099046331": 1797544828.7550416,
-    "shp_20197726295": 1797544828.7550416
+    "shp_20197726295": 1797544828.7550416,
+    "MLB8102646828": 1797546370.2668412,
+    "MLB4883662099": 1797546370.2668412,
+    "MLB8030142172": 1797546370.2668412,
+    "shp_52905774499": 1797546370.2668412,
+    "shp_22094722395": 1797546370.2668412,
+    "shp_58211510076": 1797546370.2668412
   },
-  "ultimo_update": 975740726,
+  "ultimo_update": 975740727,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -307,7 +313,13 @@
     "Robô De Limpeza Mop Simula Pano E Seca Baixo Ruído Robozinho": 208,
     "Smartphone Motorola Moto g47 5G 128GB, 4GB RAM câmera 50 MP Sony LYTIA 600, Tela": 209,
     "Teclado Aula F75 Mecânico Sem Fio Preto Degradê Abnt2 Preto Degradê Português Br": 210,
-    "Para Xiaomi H50 PRO/OV42GL H50 Robô Aspirador De Pó Acessórios Escova Lateral Pr": 211
+    "Para Xiaomi H50 PRO/OV42GL H50 Robô Aspirador De Pó Acessórios Escova Lateral Pr": 211,
+    "Furadeira Parafusadeira 18v 35n·m 2 Baterias E 24 Peças Amarelo 18v": 212,
+    "Cooktop De Indução 2 Bocas Itatiaia Midi Com Timer E Trava De Segurança Preto": 213,
+    "Fone De Ouvido Para Capacete Intercomunicador Bluetooth Rgb Sem Fio Música Gps C": 214,
+    "Placa De Vídeo Pcyes Rtx 4060 Gddr6 8gb Dual Fan": 215,
+    "Ventilador 100w de Teto Silencioso Potente LED 3 Cores Bulbo 12w Controle Bivolt": 216,
+    "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor ": 217
   },
   "assinantes": {},
   "em_divulga": [
@@ -332,7 +344,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 31
+    "busca_idx": 0
   },
   "tiktok": {
     "usados": {
@@ -352,5 +364,5 @@
       "2026-12-17 19"
     ]
   },
-  "cofre": "CQgoB0Gvz42Xi6u+QD1LSmKGx/InhFlbW8LAmQaQ/pfsJIxTqy6Xw9lUebF62724dUynSQRI/7dRqgWKek27R/esn6iu5RgCAmoPCeblCsGMmrs2DGur8UXgpmImXiYHysHlUEksEFLmlNpw+R/VhisUUuvHMZ9EuG0="
+  "cofre": "wnTr34WF1K9/u9RfypNgbD0TVfHU1bjhGmcYCRPbl5i4TWoyhGtA2Bb3wt78MyqAGl3p/y6NY7kEpmaXH1y5MEz3kkP5Zg1/kRg7DM7AW0Dz/VC/8rUgzQYuHZ6YHhi/WP8ngSBhfERA6jnXUzT3ZWVAaNe76lODei4="
 }
