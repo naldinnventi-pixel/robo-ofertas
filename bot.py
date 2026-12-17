@@ -202,7 +202,7 @@ RE_LINK = re.compile(r"https?://\S+")
 # lojas aceitas (o dono pediu: Mercado Livre, Shopee, Amazon e KaBuM!)
 LOJAS = [
     ("shopee", "Shopee", "🟠", r"(^|\.)(shopee\.com\.br|shope\.ee)$"),
-    ("amazon", "Amazon", "📦", r"(^|\.)(amazon\.com\.br|amzn\.to|a\.co|amzn\.com)$"),
+    ("amazon", "Amazon", "📦", r"(^|\.)(amazon\.com\.br|amzn\.to|a\.co|amzn\.com|link\.amazon)$"),
     ("kabum", "KaBuM!", "🔶", r"(^|\.)(kabum\.com\.br|tidd\.ly|awin1\.com)$"),
     ("ml", "Mercado Livre", "🟡", r"(^|\.)(meli\.la|mercadolivre\.com(\.br)?|mercadolibre\.com|mlstatic\.com)$"),
 ]
@@ -214,7 +214,7 @@ AMAZON_TAG = os.environ.get("AMAZON_TAG", "rattechpromos-20")
 def link_amazon_com_tag(link):
     """Qualquer link da Amazon (até o do app, sem ser de afiliado) vira link de afiliado com a sua tag."""
     try:
-        if re.match(r"https?://(amzn\.to|a\.co|amzn\.com)/", link):  # link curto: descobre o endereço completo
+        if re.match(r"https?://(amzn\.to|a\.co|amzn\.com|link\.amazon)/", link):  # link curto: descobre o endereço completo
             req = urllib.request.Request(link, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
             try:
                 with urllib.request.urlopen(req, timeout=20) as r:
