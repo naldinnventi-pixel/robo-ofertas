@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 22
+    "vitrine_idx": 26
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -123,7 +123,15 @@
     "shp_58262895607": 1797535823.5146503,
     "shp_23399193375": 1797535823.5146503,
     "shp_22997182283": 1797535823.5146503,
-    "shp_22093160276": 1797535823.5146503
+    "shp_22093160276": 1797535823.5146503,
+    "MLB5751245936": 1797537635.7825954,
+    "MLB5604218857": 1797537635.7825954,
+    "MLB8027901976": 1797537635.7825954,
+    "MLB5320715601": 1797537635.7825954,
+    "shp_18999727561": 1797537635.7825954,
+    "shp_23998453267": 1797537635.7825954,
+    "shp_58267862362": 1797537635.7825954,
+    "shp_58269520928": 1797537635.7825954
   },
   "ultimo_update": 975740726,
   "dono": 7463798707,
@@ -238,7 +246,13 @@
     "Processador gamer Intel Core i7-9700K CM8068403874212 de 8 núcleos e 4.9GHz de f": 178,
     "Placa-Mãe ASUS TUF GAMING A520M-PLUS II, AM4, mATX, DDR4": 179,
     "Notebook ASUS Vivobook Go 15, AMD Athlon Silver 10, 4GB RAM, 128GB SSD, Windows ": 180,
-    "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Re": 181
+    "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Re": 181,
+    "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2": 182,
+    "2026 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'águ": 183,
+    "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google ": 184,
+    "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v": 185,
+    "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\\": 186,
+    "Hub USB-C Type-C 8 em 1 USB 3.0 Leitor SD TF Áudio 3.5mm Adaptador para MacBook ": 187
   },
   "assinantes": {},
   "em_divulga": [
@@ -263,6 +277,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 16
+    "busca_idx": 19
   }
 }
