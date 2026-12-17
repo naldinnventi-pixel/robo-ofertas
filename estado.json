@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 14
+    "vitrine_idx": 18
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -108,7 +108,14 @@
     "shp_58208966152": 1797532223.4286854,
     "shp_22098494293": 1797532223.4286854,
     "shp_22298496316": 1797532223.4286854,
-    "shp_46113357967": 1797532223.4286854
+    "shp_46113357967": 1797532223.4286854,
+    "MLB5689602679": 1797534028.1879323,
+    "MLB7617936638": 1797534028.1879323,
+    "MLB8060341492": 1797534028.1879323,
+    "shp_23193576254": 1797534028.1879323,
+    "shp_23098550947": 1797534028.1879323,
+    "shp_58205276619": 1797534028.1879323,
+    "shp_58267928915": 1797534028.1879323
   },
   "ultimo_update": 975740725,
   "dono": 7463798707,
@@ -211,7 +218,13 @@
     "Webcam Full HD 1080p com Microfone Embutido - Widescreen USB, Ideal para Videoco": 165,
     "Cadeira Escritório Giratória Viena Ergonômica Tela Mesh Base Cromada 100kg Confo": 166,
     "Microfone Condensador USB Cardioid Rgb Para Pc Gamer E Gravação": 167,
-    "Suporte Aranha Shock Mount P/ Microfone Condensador Bm800 Cachimbo Aranha": 168
+    "Suporte Aranha Shock Mount P/ Microfone Condensador Bm800 Cachimbo Aranha": 168,
+    "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto": 169,
+    "Notebook Acer Aspire Go 15 AG15-51P-59SM Intel Core I5 120U 8GB RAM 256GB SSD Li": 170,
+    "Placa De Vídeo Nvidia Geforce Palit Rtx5060 8gb Infinity2 Oc": 171,
+    "Luminária Kit 3 Lâmpada Led Spot Sem Fio Controle Remoto Lâmpada Led Sem Fio": 172,
+    "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Androi": 173,
+    "Tripé Selfie Stick Extensível com Controle Remoto Sem Fio para Grupos de Selfies": 174
   },
   "assinantes": {},
   "em_divulga": [
@@ -236,6 +249,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 10
+    "busca_idx": 13
   }
 }
