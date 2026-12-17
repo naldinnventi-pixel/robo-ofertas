@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 20
+    "vitrine_idx": 22
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -52,7 +52,10 @@
     "MLB5915046266": 1797507025.1029494,
     "MLB4484021067": 1797508827.5070903,
     "MLB4468597363": 1797508827.5070903,
-    "MLB3629095859": 1797508827.5070903
+    "MLB3629095859": 1797508827.5070903,
+    "MLB4353829555": 1797510622.715792,
+    "MLB7521273370": 1797510622.715792,
+    "MLB4224160549": 1797510622.715792
   },
   "ultimo_update": 975740724,
   "dono": 7463798707,
@@ -99,7 +102,10 @@
     "Placa de Vídeo XFX AMD Radeon RX 9060 XT Swift Triple Fan OC 16GB GDDR6 128-bit": 108,
     "Fonte Corsair Cx550 - 550w, 80 Plus Bronze Cor Black": 109,
     "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto": 110,
-    "Pichau Nidus fonte 550l 550w 80 Plus Bronze Preto": 111
+    "Pichau Nidus fonte 550l 550w 80 Plus Bronze Preto": 111,
+    "Processador Gamer Intel Core i7-9700 8 Núcleos 4.7GHz com Gráfica Integrada UHD": 112,
+    "Notebook HP 200 G2i 16\\": 113,
+    "Microprocessador De Cpu Intel Core I5-9500 Lga1151 6 Núcleos": 114
   },
   "assinantes": {},
   "em_divulga": [
