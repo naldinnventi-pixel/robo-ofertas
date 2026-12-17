@@ -7,7 +7,8 @@ Se a chave mudar (token do Telegram trocado), os tokens só são gerados de novo
 import base64, copy, hashlib, hmac, json, os
 
 # (seção, campo) que nunca podem ficar em texto aberto
-SENSIVEIS = [("ml", "token"), ("ml", "refresh"), ("tiktok", "access"), ("tiktok", "refresh"), ("tiktok", "open_id")]
+SENSIVEIS = [("ml", "token"), ("ml", "refresh"), ("tiktok", "access"), ("tiktok", "refresh"), ("tiktok", "open_id"),
+             ("assinantes", None), ("dono", None)]  # None = a chave inteira (ids do Telegram de quem assina os alertas)
 
 
 def _chave():
@@ -46,6 +47,9 @@ def abrir(estado):
     if blob and k:
         try:
             for chave, v in decifrar(blob, k).items():
+                if "." not in chave:
+                    estado.setdefault(chave, v)
+                    continue
                 sec, campo = chave.split(".", 1)
                 estado.setdefault(sec, {}).setdefault(campo, v)
         except Exception as e:
@@ -60,6 +64,10 @@ def fechar(estado):
     e = copy.deepcopy(estado)
     segredos = {}
     for sec, campo in SENSIVEIS:
+        if campo is None:
+            if sec in e:
+                segredos[sec] = e.pop(sec)
+            continue
         if isinstance(e.get(sec), dict) and e[sec].get(campo) is not None:
             segredos[f"{sec}.{campo}"] = e[sec].pop(campo)
     k = _chave()
