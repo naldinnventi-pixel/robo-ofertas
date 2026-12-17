@@ -8,13 +8,14 @@ import bot
 
 TEXTO = """👋 <b>Bem-vindo(a) ao Rattech Promos!</b>
 
-Aqui você recebe as melhores ofertas do Mercado Livre, com desconto de verdade 🔥
+Aqui você recebe as melhores ofertas do Mercado Livre, Shopee, Amazon e KaBuM!, com desconto de verdade 🔥
 
 📂 <b>Como funciona</b>
 O grupo é dividido em tópicos: Placas de Vídeo, Processadores, Periféricos, Monitores, Consoles, Celulares, Casa, Moda e mais.
 🔕 Não quer ver algum assunto? Entre no tópico › toque no nome › <b>Silenciar</b>. Fique só com o que te interessa!
 
-✅ Ofertas novas o dia todo, das 8h às 22h
+✅ Ofertas novas 24 horas por dia
+🔔 <b>Quer receber no privado?</b> Abra o @achadinhos_tecno_bot, mande /start e escolha as categorias.
 ⚠️ Preços e estoque mudam rápido: viu, gostou, aproveita!
 ℹ️ Os links são de afiliado: você paga o mesmo preço e ajuda o grupo a continuar.
 

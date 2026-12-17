@@ -20,7 +20,7 @@ Configuração (Secrets do GitHub ou .env):
   TELEGRAM_TOKEN   token do @BotFather
   TELEGRAM_GRUPO   (opcional) id do grupo, ex: -1001234567890. Se vazio, o robô descobre.
   POR_RODADA       quantas ofertas postar por rodada (padrão 2)
-  HORARIO_INICIO / HORARIO_FIM   janela de postagem (padrão 8 e 22)
+  HORARIO_INICIO / HORARIO_FIM   janela de postagem (padrão 0 e 24: o dia todo)
 """
 
 import csv
@@ -187,7 +187,9 @@ def montar_mensagem(o):
 
 def tg(metodo, dados=None):
     url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/{metodo}"
-    corpo = urllib.parse.urlencode(dados or {}).encode()
+    limpos = {k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else v)
+              for k, v in (dados or {}).items() if v is not None}
+    corpo = urllib.parse.urlencode(limpos).encode()
     with urllib.request.urlopen(url, data=corpo, timeout=30) as r:
         resp = json.load(r)
     if not resp.get("ok"):
@@ -318,7 +320,7 @@ def ler_atualizacoes(estado, ofertas, topicos):
       - descobre o grupo (quando o robô é adicionado ou alguém fala lá)
       - transforma as mensagens que VOCÊ manda no privado do robô em ofertas na fila
     """
-    params = {"allowed_updates": '["my_chat_member","message"]', "timeout": 0}
+    params = {"allowed_updates": '["my_chat_member","message","callback_query"]', "timeout": 0}
     if estado.get("ultimo_update"):
         params["offset"] = estado["ultimo_update"] + 1
     novas = 0
@@ -326,8 +328,12 @@ def ler_atualizacoes(estado, ofertas, topicos):
     eu = tg("getMe")
     atualizacoes = tg("getUpdates", params)
     print(f"Robô conectado: @{eu.get('username')} | {len(atualizacoes)} atualizações novas no Telegram")
+    import assinantes
     for upd in atualizacoes:
         estado["ultimo_update"] = upd["update_id"]
+        if upd.get("callback_query"):
+            assinantes.callback(upd["callback_query"], estado, topicos)
+            continue
         for k in ("my_chat_member", "message"):
             chat = (upd.get(k) or {}).get("chat") or {}
             if chat.get("type") == "supergroup" and not estado.get("grupo"):
@@ -346,7 +352,8 @@ def ler_atualizacoes(estado, ofertas, topicos):
         if not dono:  # a primeira pessoa que falar com o robô no privado vira a dona
             estado["dono"] = dono = remetente
             print("Dono do robô definido:", remetente)
-        if remetente != dono:
+        if remetente != dono:  # participante do grupo: menu de alertas no privado
+            assinantes.mensagem(msg, estado, topicos)
             continue
         texto = msg.get("text") or msg.get("caption") or ""
         links = RE_LINK.findall(texto)
@@ -438,7 +445,8 @@ def preparar(estado, topicos):
 def tg_foto(dados, jpg):
     import uuid
     lim = "----r" + uuid.uuid4().hex
-    corpo = b"".join(f"--{lim}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode() for k, v in dados.items())
+    corpo = b"".join(f"--{lim}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
+                     for k, v in dados.items() if v is not None)
     corpo += f"--{lim}\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"oferta.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n".encode()
     corpo += jpg + f"\r\n--{lim}--\r\n".encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendPhoto", data=corpo,
@@ -470,7 +478,7 @@ def enviar(o, grupo, topico):
 
 def dentro_do_horario():
     h = datetime.now(FUSO).hour
-    return int(os.environ.get("HORARIO_INICIO", 8)) <= h < int(os.environ.get("HORARIO_FIM", 22))
+    return int(os.environ.get("HORARIO_INICIO", 0)) <= h < int(os.environ.get("HORARIO_FIM", 24))
 
 
 def escolher(ofertas, topicos, quantidade):
@@ -541,8 +549,8 @@ def busca_automatica(estado, ofertas, buscas):
 
 
 def por_rodada():
-    """Quantas ofertas por rodada. O postar.yml manda 1, mas o dono pediu 3 (16/12); POR_RODADA_MIN muda isso."""
-    return max(int(os.environ.get("POR_RODADA", 2)), int(os.environ.get("POR_RODADA_MIN", 3)))
+    """Quantas ofertas por rodada. O postar.yml manda 1, mas o dono pediu 3 a cada 15 min = 6 a cada 30 min (17/12); POR_RODADA_MIN muda isso."""
+    return max(int(os.environ.get("POR_RODADA", 2)), int(os.environ.get("POR_RODADA_MIN", 6)))
 
 
 def rodada(teste=False):
@@ -590,6 +598,13 @@ def rodada(teste=False):
                         ids.pop(k)
             o["enviado_em"] = datetime.now(FUSO).strftime("%Y-%m-%d %H:%M")
             print(f"[{topicos[cat]}] enviado: {o.get('titulo')}")
+            try:
+                import assinantes
+                n = assinantes.avisar(o, cat, estado)
+                if n:
+                    print(f"   + alerta no privado de {n} pessoa(s)")
+            except Exception as e:
+                print("Alertas no privado falharam:", e)
         except Exception as e:
             print(f"[{topicos[cat]}] ERRO: {e}")
     salvar_ofertas(ofertas)
