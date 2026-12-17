@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 10
+    "vitrine_idx": 14
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -102,7 +102,13 @@
     "shp_54261362044": 1797530604.5894938,
     "shp_52456506098": 1797530604.5894938,
     "shp_48818102587": 1797530604.5894938,
-    "shp_22998559271": 1797530604.5894938
+    "shp_22998559271": 1797530604.5894938,
+    "MLB5546052241": 1797532223.4286854,
+    "MLB4103298085": 1797532223.4286854,
+    "shp_58208966152": 1797532223.4286854,
+    "shp_22098494293": 1797532223.4286854,
+    "shp_22298496316": 1797532223.4286854,
+    "shp_46113357967": 1797532223.4286854
   },
   "ultimo_update": 975740725,
   "dono": 7463798707,
@@ -199,7 +205,13 @@
     "Dissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5V 3 Pinos Aura Sync": 159,
     "kingston HyperX FURY DDR4 Branco 16GB 8GB 4GB 3200MHz 2666MHz 2400MHz 2133MHz PC": 160,
     "Gabinete SSD De Protocolo Duplo M . 2 NVMe NGFF SATA Type C Caixa De Disco Rígid": 161,
-    "Suporte Ajustável Vertical Para Placa de Video GPU HD PC Colorido": 162
+    "Suporte Ajustável Vertical Para Placa de Video GPU HD PC Colorido": 162,
+    "Fonte Rise Mode Elektra 650w Rm-psu-elk-650-b Para Pc Preto": 163,
+    "Placa de video gamer nvidia geforce gtx750 gddr5 4gb 128bits": 164,
+    "Webcam Full HD 1080p com Microfone Embutido - Widescreen USB, Ideal para Videoco": 165,
+    "Cadeira Escritório Giratória Viena Ergonômica Tela Mesh Base Cromada 100kg Confo": 166,
+    "Microfone Condensador USB Cardioid Rgb Para Pc Gamer E Gravação": 167,
+    "Suporte Aranha Shock Mount P/ Microfone Condensador Bm800 Cachimbo Aranha": 168
   },
   "assinantes": {},
   "em_divulga": [
@@ -224,6 +236,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 7
+    "busca_idx": 10
   }
 }
