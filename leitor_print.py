@@ -34,39 +34,58 @@ def _valor(txt):
 def interpretar(texto):
     linhas = [l.strip() for l in texto.splitlines() if l.strip()]
     dados = {}
-    # preço antigo: linha com "De", "era", "antes" ou "Preço anterior"/"recomendado"
     de = por = None
+    # 1) as linhas de parcelamento são as mais confiáveis (o OCR erra os centavos pequenos do preço grande)
     for l in linhas:
         b = l.lower()
-        vals = [_valor(v) for v in RE_VALOR.findall(l)]
-        vals = [v for v in vals if v > 0]
+        m = re.search(r"total parcelado\s*R\s?\$\s*([\d.]+,\d{2})", l, re.I)
+        if m:
+            por = _valor(m.group(1))
+            break
+        m = re.search(r"(\d{1,2})\s?x\s*(?:de\s*)?R\s?\$\s*([\d.]+,\d{2})\s*sem juros", l, re.I)
+        if m and por is None:
+            por = int(m.group(1)) * _valor(m.group(2))
+    for l in linhas:
+        b = l.lower()
+        vals = [v for v in (_valor(x) for x in RE_VALOR.findall(l)) if v > 0]
         if not vals:
             continue
-        if re.search(r"\b(de|era|antes|anterior|recomendado|pre[çc]o de lista|de:)\b", b) and de is None:
+        if re.search(r"\b(de|era|antes|anterior|recomendado|pre[çc]o de lista)\b", b) and de is None \
+                and not re.search(r"(\d+\s?x|parcel)", b):
             de = vals[0]
-        elif por is None and not re.search(r"(parcela|\d+\s?x|em até|frete|economi|cupom)", b):
+        elif por is None and not re.search(r"(parcel|\d+\s?x|em até|frete|economi|cupom)", b) and "," in l:
             por = vals[0]
     todos = [v for v in (_valor(x) for x in RE_VALOR.findall(texto)) if v > 0]
     if por is None and todos:
         por = min(todos)
-    if de is None and len(set(todos)) >= 2:
-        maior = max(todos)
-        if por and maior > por * 1.05:
-            de = maior
+    if de is None and por:
+        maiores = [v for v in todos if v > por * 1.05 and v < por * 5]
+        if maiores:
+            de = max(maiores)
     if por:
         dados["preco_por"] = f"{por:.2f}".replace(".", ",")
     if de and por and de > por:
         dados["preco_de"] = f"{de:.2f}".replace(".", ",")
-    # nome: a linha mais "de produto" (comprida, com letras, sem preço e sem cara de menu)
+    # 2) nome: a linha mais "de produto" (comprida, com letras, sem preço e sem cara de menu)
     lixo = re.compile(r"(R\s?\$|frete|entrega|compre|carrinho|parcel|avalia|vendido|estoque|cupom|\d+%|"
-                      r"amazon|shopee|kabum|buscar|pesquisar|ofertas|prime)", re.I)
-    candidatos = [l for l in linhas if len(l) >= 18 and sum(c.isalpha() for c in l) > len(l) * 0.5 and not lixo.search(l)]
+                      r"amazon|shopee|kabum|buscar|pesquisar|ofertas|prime|in[íi]cio|conta|menu|hist[óo]rico)", re.I)
+    candidatos = []
+    for l in linhas:
+        l2 = re.sub(r"^(edi[çc][ãa]o|cor|tamanho|estilo|modelo|vers[ãa]o)\s*:\s*", "", l, flags=re.I)
+        if len(l2) >= 15 and sum(c.isalpha() for c in l2) > len(l2) * 0.5 and not lixo.search(l2):
+            palavras = l2.split()
+            inicio = " ".join(palavras[:3])
+            segunda = l2.find(inicio, len(inicio))
+            if len(palavras) >= 6 and segunda > 0:  # duas colunas grudadas pelo OCR: fica com a primeira
+                l2 = l2[:segunda].strip()
+            candidatos.append(l2)
+    def nota(l):  # quantas palavras "de verdade" a linha tem (o OCR inventa lixo nas fotos)
+        boas = [p for p in l.split() if len(p) >= 3 and sum(c.isalpha() for c in p) >= len(p) - 1]
+        return len(boas) - 2 * len(re.findall(r"[|:;“”\"'_=]", l))
     if candidatos:
-        i = linhas.index(candidatos[0])
-        titulo = candidatos[0]
-        if i + 1 < len(linhas) and linhas[i + 1] in candidatos and len(titulo) < 60:  # nome em 2 linhas
-            titulo += " " + linhas[i + 1]
-        dados["titulo"] = re.sub(r"\s+", " ", titulo)[:110]
+        melhor = max(candidatos, key=nota)
+        if nota(melhor) >= 3:
+            dados["titulo"] = re.sub(r"\s+", " ", melhor)[:110]
     return dados
 
 
