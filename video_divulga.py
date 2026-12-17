@@ -189,7 +189,7 @@ def legendas(tipo, ofertas):
                    f"Quer um robô ou sistema para o seu negócio? Chama no direct.\n"
                    f"📲 O grupo é o Rattech Promos no Telegram (link no perfil @rattechpromos).\n\n#rattech {tags} #automação",
         "pessoal": f"{texto}\n\nCriei esse grupo e o robô de ofertas do zero 🔥 "
-                   f"Procura por Rattech Promos no Telegram ou veja o link no @rattechpromos.\n\n{tags}",
+                   f"Procura por Rattech Promos no Telegram ou no WhatsApp, ou veja os links no @rattechpromos.\n\n{tags}",
     }
 
 

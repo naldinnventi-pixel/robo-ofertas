@@ -20,7 +20,8 @@ O grupo é dividido em tópicos: Placas de Vídeo, Processadores, Periféricos, 
 ℹ️ Os links são de afiliado: você paga o mesmo preço e ajuda o grupo a continuar.
 
 💬 Use o tópico <b>Achadinhos Gerais</b> para pedir algum produto.
-📲 Chama os amigos que curtem tecnologia e games! 💚"""
+💚 Também estamos no WhatsApp: whatsapp.com/channel/0029Vb9UucuInlqN24PgjK1u
+📲 Chama os amigos que curtem tecnologia e games!"""
 
 
 def main():
