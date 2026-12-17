@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 34
+    "vitrine_idx": 38
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -213,7 +213,19 @@
     "shp_18398161750": 1797547352.814534,
     "shp_58271796394": 1797547352.814534,
     "shp_58209139124": 1797547352.814534,
-    "shp_27928736019": 1797547352.814534
+    "shp_27928736019": 1797547352.814534,
+    "MLB5668650827": 1797549022.0298035,
+    "MLB5550003043": 1797549022.0298035,
+    "MLB7821051930": 1797549022.0298035,
+    "MLB5672192611": 1797549022.0298035,
+    "shp_23497594302": 1797549022.0298035,
+    "shp_22798449853": 1797549022.0298035,
+    "shp_22794275506": 1797549022.0298035,
+    "shp_24304373303": 1797549022.0298035,
+    "shp_40584981252": 1797549022.0298035,
+    "shp_55667464609": 1797549022.0298035,
+    "shp_23198435597": 1797549022.0298035,
+    "shp_40823561069": 1797549022.0298035
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -410,7 +422,12 @@
     "Robô aspirador Agratto Praticci AAR01I-04 preto": 279,
     "Fone Pro Sem Fio Som HiFi 8D Pop-Up Automático Toque Inteligente Bateria 5–7h Bl": 280,
     "Carregador Turbo 50W Carregador Rápido Super Rápido Acompanha cabo USB C": 281,
-    "Hd Interno 500gb Sata Iii Wd5000aakx Western Digital Prateado": 282
+    "Hd Interno 500gb Sata Iii Wd5000aakx Western Digital Prateado": 282,
+    "Webcam Mijia Xiaomi Imilab W88s 1080p Full Hd Com Microfone Preto": 283,
+    "Ssd Mancer Reaper Rf, 240gb Sata Iii 6gb/s, L 500, G450 Mb/s Cor Preto": 284,
+    "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga": 285,
+    "Suporte Para TV Articulado 14 a 55 Polegadas de Parede Lcd Tv Smart Universal Te": 286,
+    "Processador Intel Xeon E5-2667 V4 3.2GHz Turbo 3.6GHz 8 Núcleos FCLGA2011-3": 287
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -434,7 +451,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 21
+    "busca_idx": 24
   },
   "tiktok": {
     "usados": {
@@ -456,5 +473,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "1LGvOCx3OvaDMUWlAeqeWolJX/9euoatXFRxiaGOLd0RdEvtbrjtuLkE5wYoXowTeNbbxxJL4QeA08OMGcGsigGAu8dkNwQWWj1UuMTYQMbHMaWg69q5BXzVNKmgxBcfU6avMXWUGbF7NnBD3L0Zk8a0pASm9X2oDdse9FAfICJT2aR0RnPqbc+hkz/nm5ZSJHaehz1EeFTuVMs+BgLqTZj4suQra4p6kWZa5Mt/nzuGT9Zw2lJ8ORrRPkIVsYS0/ObaMiRJV1DgsEyYplNFcJWizFryuVKPZMDV2A8biqJ5b0EdXfb1hNts1VSs/9WG2CaUmj4Dhy9Owt39jL/8HQ0YQVTCJUhGGdnfaiXjSLx29h3abAeCeh8rz3aZOC1IuUdZITGwkY04WJL+JMwlbmQA5UqGMJPDA3vDDUeVXalhoLjpeeJBo4CQLzF3uvErW54nkaKVBAVDbM29LsGGwq91Gchx7jiXvdFuPk0MDSJVrjkgRNFPC1sAC55/icchTc4chXV/bHzuHB0dNw3aXS6BF4qp"
+  "cofre": "t5FmZ47ws8hp3egYem33IHtnQoDF+u9ir/r5zbvHa9/WGyK0EqTq0z6A7eXUVbnonyHehcnIdSayBATiZVVdFIZwkU7IGS+YKjTdiskHMslGLBpiI9pAodrwwbwNAiBY1v+/V4g46AlHxWYG5dl9WLmOsuEObxo0UA7RC1NIc5gQvdyvRJ3ZTv96VE9M0H2JRcm3LTMHGcYSVxfPH6pJ3NcV3UJYVj/9fBRI8b7zJiIxmDwD0IuZfT1nUoV2xkQeD7BYMGEc38GDb8wnnWydoVBJdAZ2IGsc7dj2EQPtD6MxOSDm4ywpmoNOujM9JYbWMGt7pfiUULzp2SNqCeQPeF4PPK1e+VskUtfPwIaw9rAE/L8x65uI3iZTra3VCc7W8QbWnyY/fXtkr0axbrWoJeKc3f74PQ1/M/paS4VfVcIowMa682CGN7Y80KhyV50cFxIORC345yhwh0cnHKlASI+ENAacl7OgiNadQZkDBhWAJxVEifM9h7wvT4GUGSoYTmzBnjZZIb9sjZ8f0+bhZmaftVo4"
 }
