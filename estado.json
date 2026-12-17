@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 14
+    "vitrine_idx": 18
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -178,9 +178,15 @@
     "shp_26831733224": 1797546629.3989508,
     "shp_58211459060": 1797546629.3989508,
     "shp_44604720344": 1797546629.3989508,
-    "shp_54319874383": 1797546629.3989508
+    "shp_54319874383": 1797546629.3989508,
+    "MLB5604284455": 1797546775.2591343,
+    "MLB4556065079": 1797546775.2591343,
+    "shp_23998793385": 1797546775.2591343,
+    "shp_21197675483": 1797546775.2591343,
+    "shp_23998329987": 1797546775.2591343,
+    "shp_23393395960": 1797546775.2591343
   },
-  "ultimo_update": 975740728,
+  "ultimo_update": 975740729,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -341,7 +347,13 @@
     "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho, Preto, TGT-": 226,
     "Fone De Ouvido Bluetooth5.3 M25 TWS Sem Fio Gamer Com Tela LED Som Surround Case": 227,
     "Fonte Gamer 750w Atx Brazil Pc 24 Pinos Preto": 228,
-    "Monitor Gamer ARZOPA M1RC, 27\" 2K QHD 180Hz IPS, 1ms, 115% sRGB, USB-C, HDMI, Di": 229
+    "Monitor Gamer ARZOPA M1RC, 27\" 2K QHD 180Hz IPS, 1ms, 115% sRGB, USB-C, HDMI, Di": 229,
+    "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King ": 236,
+    "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidad": 237,
+    "Calculadora Colorida Morandi De 12 Dígitos Teclado Mecânico De Ponto Grande Esco": 238,
+    "DDR4 Laptop SO-DIMM Para Adaptador De Mesa Conversor De Cartão Conector De Memór": 239,
+    "SHBR DDR3 DDR4 DDR5 Portátil SO-DIMM Para Desktop Adaptador Conversor De Cartão ": 240,
+    "Monitor Gamer Philips Evnia 27'' 200hz 0,3ms Ips Full Hd Preto": 241
   },
   "assinantes": {},
   "em_divulga": [
@@ -366,7 +378,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 6
+    "busca_idx": 9
   },
   "tiktok": {
     "usados": {
@@ -386,5 +398,5 @@
       "2026-12-17 19"
     ]
   },
-  "cofre": "eU9tbNgHgRt6HDdsrUEwNnRIKqA1WpzgbZdZ5NanqkQFn2Ap+T4wjIjbagz2vMSDaaIUyL6Fp42Nl/ZcmALzwdXyUpLLEXJzh/R0zfuH9YGRXqdDyYOVgdYq5NfAb+XQxYI23+odlBBklt5p/jC43s5NrF6BRaO5Z6Y="
+  "cofre": "NW9cZwMq2mnrRewK6IC16XhvqYHW7CMsKuWp7a6oHMr+T02HAN5A7SNUCW2b6uAEYWDN5dEKKRwrXclCuiCQ/bPNAqrWiHw8BlUnuKyhl4URF/dl8onyvsWrpbP4jg0b+XgKlC9AJNRucJkIj3FS2lEqNmzpGabCbdg="
 }
