@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 30
+    "vitrine_idx": 32
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -70,14 +70,16 @@
     "MLB5256387789": 1797517830.2197132,
     "MLB4144298357": 1797517830.2197132,
     "MLB4150874089": 1797517830.2197132,
-    "MLB3392832923": 1797517830.2197132
+    "MLB3392832923": 1797517830.2197132,
+    "MLB5937120354": 1797519629.176727,
+    "MLB8076994146": 1797519629.176727
   },
   "ultimo_update": 975740724,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
-  "whatsapp_vaga": "2026-12-16 18",
-  "whatsapp_ultimo": "2026-12-17T06:57:29.189892-03:00",
+  "whatsapp_vaga": "2026-12-17 12",
+  "whatsapp_ultimo": "2026-12-17T12:00:34.540655-03:00",
   "mensagens": {
     "Fonte Gamer Rise Mode Elektra 650w Full Modular Selo Teclab Preto": 64,
     "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6": 90,
@@ -135,7 +137,9 @@
     "SSD 240GB SATA 2.5\\": 126,
     "Pc Computador Completo Intel I7 16gb Ssd 480gb Monitor 19 480 Gb 16 Gb Plada De ": 127,
     "Hd Ssd Patriot Burst Pbu240gs25ssdr Pe000542 240gb Preto Cinza": 128,
-    "SSD240GB Adata 2.5 SU650 ASU650SS-240GT-R 240GB preto": 129
+    "SSD240GB Adata 2.5 SU650 ASU650SS-240GT-R 240GB preto": 129,
+    "Monitor Viewpro MWV21 LED de 21.5\\": 131,
+    "LG UltraGear Monitor Gamer 25\\": 132
   },
   "assinantes": {},
   "em_divulga": [
