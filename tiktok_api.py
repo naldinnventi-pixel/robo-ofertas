@@ -107,18 +107,22 @@ def comando_telegram(texto, estado):
         codigo = urllib.parse.parse_qs(urllib.parse.urlparse(url).query).get("code", [""])[0]
         try:
             trocar_codigo(estado, codigo)
-            nome = usuario(estado)
-            return f"✅ TikTok conectado: {nome}. Os vídeos automáticos vão para essa conta."
         except Exception as e:
             return f"❌ Não conectou ({e}). Mande /tiktok de novo e use o link novo (o código vale poucos minutos)."
+        try:
+            nome = usuario(estado)
+        except Exception as e:  # o nome é só enfeite: a conexão já foi feita
+            print("TikTok: não li o nome da conta:", e)
+            nome = "sua conta"
+        return f"✅ TikTok conectado: {nome}. Os vídeos automáticos vão para essa conta."
     return ("1) Abra este link e entre na conta do TikTok que vai postar:\n" + link_autorizacao() +
             "\n\n2) Autorize. Vai abrir uma página do Google: copie o ENDEREÇO inteiro dela e mande aqui.")
 
 
 def usuario(estado):
-    r = _req("GET", f"{API}/v2/user/info/?fields=display_name,username", token=token(estado))
+    r = _req("GET", f"{API}/v2/user/info/?fields=open_id,display_name", token=token(estado))  # só o escopo básico
     u = (r.get("data") or {}).get("user") or {}
-    return "@" + (u.get("username") or u.get("display_name") or "?")
+    return u.get("display_name") or "sua conta"
 
 
 # ---------------- publicar ----------------

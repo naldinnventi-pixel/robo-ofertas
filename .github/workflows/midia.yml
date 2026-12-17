@@ -23,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main   # pega a versão mais nova (rodadas em fila não brigam ao salvar)
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
