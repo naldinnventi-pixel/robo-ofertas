@@ -80,20 +80,14 @@ def buscar(estado, ofertas, conhecidos, desconto_min=20, maximo=3, buscas_por_ro
             achados.append((nota, _num(n.get("sales")), n, pid, titulo, preco, desconto))
     sh["busca_idx"] = (i + buscas_por_rodada) % len(BUSCAS)
     achados.sort(key=lambda a: (a[0], a[1]), reverse=True)
-    novas, tipos = [], set()
-    for nota, _, n, pid, titulo, preco, desconto in achados:
-        tipo = titulo.lower().split()[0]
-        if tipo in tipos:
-            continue
-        tipos.add(tipo)
+    novas = []
+    for nota, _, n, pid, titulo, preco, desconto in chance_venda.escolher(achados, lambda a: a[4], maximo):
         de = preco / (1 - desconto / 100) if desconto < 95 else 0
         novas.append({
             "categoria": "", "titulo": titulo[:120], "preco_de": f"{de:.2f}".replace(".", ",") if de else "",
             "preco_por": f"{preco:.2f}".replace(".", ","), "cupom": "",
             "link_afiliado": n.get("offerLink") or n.get("productLink"), "imagem_url": n.get("imageUrl") or "",
             "enviado_em": "", "ml_id": pid})
-        if len(novas) >= maximo:
-            break
     return novas
 
 

@@ -48,3 +48,34 @@ def nota(titulo, preco, desconto, vendas=0, estrelas=0):
     t = tipo(titulo)
     n += 8 if t == "tech" else 4 if t == "casa" else 0
     return round(n, 1)
+
+
+GENERICAS = {"bivolt", "preto", "branco", "kit", "jogo", "novo", "original", "sem", "com", "para", "portatil",
+             "portátil", "eletrica", "elétrica", "profissional", "premium", "promoção"}
+LIMITE_TIPO = {"tech": 99, "casa": 2, "outro": 1}
+
+
+def chave(titulo):
+    """Palavras que dizem o que o produto é (das 4 primeiras), pra não postar 3 lavadoras seguidas."""
+    ws = re.findall(r"[a-zà-ú0-9]+", (titulo or "").lower())[:4]
+    k = {w for w in ws if len(w) >= 5 and w not in GENERICAS}
+    for a, b in (("parafusadeira", "furadeira"), ("lavadora", "jato")):
+        if a in k or b in k:
+            k |= {a, b}
+    return k
+
+
+def escolher(itens, titulo_de, maximo):
+    """Pega os melhores (já ordenados por nota) sem repetir o mesmo tipo de produto."""
+    usados, por_tipo, saida = [], {}, []
+    for it in itens:
+        t = titulo_de(it)
+        k, tp = chave(t), tipo(t)
+        if any(k & u for u in usados) or por_tipo.get(tp, 0) >= LIMITE_TIPO[tp]:
+            continue
+        usados.append(k or {t.lower()[:20]})
+        por_tipo[tp] = por_tipo.get(tp, 0) + 1
+        saida.append(it)
+        if len(saida) >= maximo:
+            break
+    return saida

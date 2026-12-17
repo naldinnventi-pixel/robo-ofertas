@@ -289,15 +289,7 @@ def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6
     achados.sort(key=lambda c: chance_venda.nota(c["titulo"], c["preco_por"], c["desconto"]), reverse=True)
     for c in achados[:8]:
         print(f"[nota] {chance_venda.nota(c['titulo'], c['preco_por'], c['desconto']):5} {c['desconto']}% {c['titulo'][:50]}")
-    escolhidos, tipos = [], set()
-    for c in achados:
-        tipo = c["titulo"].lower().split()[0]
-        if tipo in tipos:
-            continue
-        tipos.add(tipo)
-        escolhidos.append(c)
-        if len(escolhidos) >= maximo:
-            break
+    escolhidos = chance_venda.escolher(achados, lambda c: c["titulo"], maximo)
     novas = []
     for c in escolhidos:
         novas.append({
