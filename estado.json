@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 30
+    "vitrine_idx": 34
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -207,9 +207,15 @@
     "shp_58256926114": 1797547292.3456943,
     "shp_22798837017": 1797547292.3456943,
     "shp_20899761631": 1797547292.3456943,
-    "shp_22899651314": 1797547292.3456943
+    "shp_22899651314": 1797547292.3456943,
+    "MLB7451222832": 1797547352.814534,
+    "MLB3959904445": 1797547352.814534,
+    "shp_18398161750": 1797547352.814534,
+    "shp_58271796394": 1797547352.814534,
+    "shp_58209139124": 1797547352.814534,
+    "shp_27928736019": 1797547352.814534
   },
-  "ultimo_update": 975740734,
+  "ultimo_update": 975740735,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -394,7 +400,13 @@
     "Selfie Stick Tripé 1.8M/2M/1.7M, 4 Eixos 360° Rotação Anti-tremor+ Controle Blue": 268,
     "Monitor Gamer Samsung Essential S3, 24\\": 269,
     "Notebook VAIO FE16 AI PC Intel Core 5 320 (Superior ao Core i5) 16GB RAM 512GB S": 270,
-    "Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led Sem Fio": 271
+    "Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led Sem Fio": 271,
+    "Kit 10 Marmita 900ml - Travas Hermética Premium BPA FREE Alta Vedação Freezer Mi": 272,
+    "Placa Captura Video 4k Hdmi Usb 3.0": 273,
+    "Controle joystick sem fio Playstation Dualshock PS4": 274,
+    "Smartwatch MINI 38MM PRO Com monitor De Frequência Cardíaca Do Computador São Pa": 275,
+    "Monitor Gawfolk 32  4k Uhd 60hz 100% Srgb Sem Flicker Preto 127/220v": 276,
+    "Computador Completo I5 16gb Ssd 512gb Mon 21,5 Strong Tech": 277
   },
   "assinantes": {},
   "em_divulga": [
@@ -419,7 +431,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 18
+    "busca_idx": 21
   },
   "tiktok": {
     "usados": {
@@ -437,7 +449,9 @@
     ],
     "feitos": [
       "2026-12-17 19"
-    ]
+    ],
+    "expira": 1797554252.030949,
+    "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "2bA+eTkjwW88atij6vRYZNqB/bUAk9/SO8tYOI8jEx4kcBTCrwU9Z9w6Vr7xVLXPKOhUnGDuZ0pRncLro596dg+MDtHoQT4hFvIgkdyjfQAPcmcDjgqlO5UdBr2iZ2M9cajoE2fSX15BIRVKirVnd6/fRbcH6GAzdtU="
+  "cofre": "2TqEgW7ENgKA88IQsERpxwtN+daIPZSP6OUA9sKy9wVcgAYVf4QBaLv3lLgTo0OA13J2TeuloaF/jwz3EvFXlxEr5As7MxpZOUq3xQBzt01TXFKsaGOy2Uce9tQNMGgUo/R55snHVl8rirU3YmWg792f9MLLqpsX43X+B0DYNp6T7SUZ6ry1b2SK68yxjTv0UDnNSz4UORKKx7CjMvcYpaURE0DG9Py7KERj064S1JiC84j2qVEqmAhRcM1CBx4ngItRaUaD7kygAsn8mbHMqAAErrgFVHmPb963sFC2DAO6KHwFsF9kIKoVeX6pphTuoct+A0bdpxeR0HbSR48+Bjkj72bvgDQ6iN3sobcQaBMdtp/DJ5lTehH7H2PViTK1Dq9e1Vdbcmc1c0q7Kt8Q/DtFAHMcMMNEwIlpWrZHV7brf0IpN6w7SVUAc70hIeVCUHcWTxA7/DiyUWdNNUwBooLgWrlxkBk9xY4Z9EKmFg=="
 }
