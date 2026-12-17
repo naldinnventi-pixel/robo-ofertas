@@ -238,7 +238,7 @@ def _cartoes(pagina):
     return produtos
 
 
-def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6, sementes_por_rodada=2):
+def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6, sementes_por_rodada=4):
     rastreio = codigos_afiliado(estado) or {"matt_word": "samuel10santos06", "matt_tool": "96833758"}
     tech_semente = re.compile(r"(placa|rtx|ryzen|intel|processador|ssd|mem[óo]ria|fonte|teclado|mouse|headset|"
                               r"monitor|gabinete|cadeira gamer|notebook|console|controle|webcam|cooler|pc )", re.I)

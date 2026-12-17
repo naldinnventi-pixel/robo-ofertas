@@ -580,7 +580,7 @@ def busca_automatica(estado, ofertas, buscas):
     if not novas:  # a busca da API está bloqueada: garimpa nas vitrines de afiliado
         try:
             novas = ml_busca.buscar_por_vitrine(
-                estado, ofertas, conhecidos, desconto_min=int(os.environ.get("DESCONTO_MINIMO_VITRINE", 25)),
+                estado, ofertas, conhecidos, desconto_min=int(os.environ.get("DESCONTO_MINIMO_VITRINE", 20)),
                 maximo=int(os.environ.get("OFERTAS_POR_BUSCA", 6)))
         except Exception as e:
             print("Busca na vitrine falhou:", e)
@@ -590,7 +590,7 @@ def busca_automatica(estado, ofertas, buscas):
         if shopee_api.configurada():
             novas += shopee_api.buscar(estado, ofertas + novas, conhecidos,
                                        desconto_min=int(os.environ.get("DESCONTO_MINIMO_SHOPEE", 20)),
-                                       maximo=int(os.environ.get("OFERTAS_SHOPEE_POR_BUSCA", 3)))
+                                       maximo=int(os.environ.get("OFERTAS_SHOPEE_POR_BUSCA", 4)))
     except Exception as e:
         print("Busca na Shopee falhou:", e)
     for o in novas:

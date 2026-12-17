@@ -52,7 +52,7 @@ def _num(v):
         return 0.0
 
 
-def buscar(estado, ofertas, conhecidos, desconto_min=20, maximo=3, buscas_por_rodada=2):
+def buscar(estado, ofertas, conhecidos, desconto_min=20, maximo=4, buscas_por_rodada=3):
     """Devolve ofertas novas no mesmo formato da planilha (ml_id = 'shp_<itemId>')."""
     if not configurada():
         return []
@@ -63,13 +63,13 @@ def buscar(estado, ofertas, conhecidos, desconto_min=20, maximo=3, buscas_por_ro
     for k in range(buscas_por_rodada):
         palavra = BUSCAS[(i + k) % len(BUSCAS)]
         nodes = None
-        for tentativa in range(3):  # a API às vezes responde "System Error" e funciona na tentativa seguinte
+        for tentativa in range(5):  # a API às vezes responde "System Error" e funciona na tentativa seguinte
             try:
                 nodes = ofertas_por_palavra(palavra)
                 break
             except Exception as e:
                 print(f"[shopee] {palavra} (tentativa {tentativa + 1}): {e}")
-                time.sleep(3)
+                time.sleep(4 + 2 * tentativa)
         if nodes is None:
             continue
         print(f"[shopee] {palavra} → {len(nodes)} produtos")
@@ -83,6 +83,26 @@ def buscar(estado, ofertas, conhecidos, desconto_min=20, maximo=3, buscas_por_ro
                 continue
             nota = chance_venda.nota(titulo, preco, desconto, _num(n.get("sales")), _num(n.get("ratingStar")))
             achados.append((nota, _num(n.get("sales")), n, pid, titulo, preco, desconto))
+    if len(achados) < maximo * 2:  # complementa com a lista geral de ofertas da Shopee, paginando
+        pg = sh.get("geral_pg", 1)
+        try:
+            q = 'query{productOfferV2(sortType:2, page:%d, limit:50){nodes{%s}}}' % (pg, CAMPOS)
+            nodes = consultar(q)["productOfferV2"]["nodes"] or []
+            print(f"[shopee] lista geral p.{pg} → {len(nodes)} produtos")
+            sh["geral_pg"] = pg + 1 if nodes and pg < 20 else 1
+            for n in nodes:
+                pid = f"shp_{n.get('itemId')}"
+                desconto = int(_num(n.get("priceDiscountRate")))
+                preco = _num(n.get("priceMin"))
+                titulo = re.sub(r"\s+", " ", n.get("productName") or "").strip()
+                if (not titulo or preco <= 0 or desconto < chance_venda.desconto_minimo(titulo, desconto_min)
+                        or pid in conhecidos or titulo.lower()[:60] in titulos
+                        or (_num(n.get("ratingStar")) and _num(n.get("ratingStar")) < 4.3)):
+                    continue
+                nota = chance_venda.nota(titulo, preco, desconto, _num(n.get("sales")), _num(n.get("ratingStar")))
+                achados.append((nota, _num(n.get("sales")), n, pid, titulo, preco, desconto))
+        except Exception as e:
+            print("[shopee] lista geral:", e)
     sh["busca_idx"] = (i + buscas_por_rodada) % len(BUSCAS)
     achados.sort(key=lambda a: (a[0], a[1]), reverse=True)
     novas = []
