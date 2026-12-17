@@ -208,6 +208,33 @@ LOJAS = [
 ]
 
 
+AMAZON_TAG = os.environ.get("AMAZON_TAG", "rattechpromos-20")
+
+
+def link_amazon_com_tag(link):
+    """Qualquer link da Amazon (até o do app, sem ser de afiliado) vira link de afiliado com a sua tag."""
+    try:
+        if re.match(r"https?://(amzn\.to|a\.co|amzn\.com)/", link):  # link curto: descobre o endereço completo
+            req = urllib.request.Request(link, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+            try:
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    link = r.geturl()
+            except urllib.error.HTTPError as e:  # a Amazon às vezes responde erro, mas o endereço final vem junto
+                link = e.geturl() or link
+        partes = urllib.parse.urlsplit(link)
+        if not partes.netloc.endswith("amazon.com.br"):
+            return link
+        m = re.search(r"/(?:dp|gp/product)/([A-Z0-9]{10})", partes.path)
+        if m:  # link limpo: amazon.com.br/dp/ASIN?tag=...
+            return f"https://www.amazon.com.br/dp/{m.group(1)}?tag={AMAZON_TAG}"
+        q = dict(urllib.parse.parse_qsl(partes.query))
+        q["tag"] = AMAZON_TAG
+        return urllib.parse.urlunsplit(partes._replace(query=urllib.parse.urlencode(q), fragment=""))
+    except Exception as e:
+        print("Não consegui ajustar o link da Amazon:", e)
+        return link
+
+
 def loja_de(link):
     """Devolve (código, nome, emoji) da loja do link, ou None se não for uma loja aceita."""
     m = re.match(r"https?://([^/?#]+)", (link or "").strip().lower())
@@ -376,6 +403,8 @@ def ler_atualizacoes(estado, ofertas, topicos):
                 resposta.append(f"🚫 Link de loja que eu não posto (só Mercado Livre, Shopee, Amazon e KaBuM!): "
                                 f"{o['link_afiliado'][:60]}")
                 continue
+            if loja_de(o["link_afiliado"])[0] == "amazon":
+                o["link_afiliado"] = link_amazon_com_tag(o["link_afiliado"])
             padrao = o["titulo"].startswith("Oferta ") and o["titulo"][7:] in [l[1] for l in LOJAS]
             if msg.get("photo") and len(pedacos) == 1:  # foto mandada junto vira a imagem do post
                 o["imagem_url"] = msg["photo"][-1]["file_id"]
