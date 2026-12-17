@@ -409,6 +409,16 @@ def ler_atualizacoes(estado, ofertas, topicos):
             padrao = o["titulo"].startswith("Oferta ") and o["titulo"][7:] in [l[1] for l in LOJAS]
             if msg.get("photo") and len(pedacos) == 1:  # foto mandada junto vira a imagem do post
                 o["imagem_url"] = msg["photo"][-1]["file_id"]
+                # print da tela sem nome/preço escrito: lê o print (OCR)
+                if o["titulo"].startswith("Oferta ") or not o["preco_por"]:
+                    try:
+                        import leitor_print
+                        for k, v in leitor_print.ler(o["imagem_url"]).items():
+                            if not o.get(k) or (k == "titulo" and o["titulo"].startswith("Oferta ")):
+                                o[k] = v
+                        o["do_print"] = "1"
+                    except Exception as e:
+                        print("Leitura do print falhou:", e)
             # só o link? o robô completa nome, preço e foto lendo a página do produto
             if padrao or not o["preco_por"] or not o["imagem_url"]:
                 for k, v in ler_pagina_produto(o["link_afiliado"]).items():
@@ -435,7 +445,11 @@ def ler_atualizacoes(estado, ofertas, topicos):
             ofertas.append(o)
             novas += 1
             cat = categoria_de(o, topicos)
-            resposta.append(f"✅ Na fila ({desc}% off) → {topicos.get(cat, 'sem tópico')}: {o['titulo'][:60]}")
+            extra = ""
+            if o.pop("do_print", None):
+                extra = (f"\n   (li do print: {o['titulo'][:50]} | de {o.get('preco_de') or '-'} por {o['preco_por']}. "
+                         "Se algo saiu errado, mande de novo com nome e preço escritos.)")
+            resposta.append(f"✅ Na fila ({desc}% off) → {topicos.get(cat, 'sem tópico')}: {o['titulo'][:60]}{extra}")
         if not resposta:  # /start, "oi" etc.: responde a ajuda uma vez só por rodada
             if not ajuda_enviada:
                 tg("sendMessage", {"chat_id": dono, "text":
