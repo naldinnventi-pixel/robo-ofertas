@@ -97,7 +97,7 @@ def main():
     vn.montar(planos, saida, ["lofi", "synthwave", "house", "eletro"])
     lista = "\n".join("✅ " + b for b in s["beneficios"])
     legenda = (f"{s['dor'].replace(chr(10), ' ')} 🤔\n\n"
-               f"A Rattech faz {s['nome'].lower()} pra você:\n{lista}\n\n"
+               f"✨ {s['nome']} na Rattech:\n{lista}\n\n"
                f"📲 Chama no WhatsApp: {WHATS} (wa.me/5579996680998)\n"
                "📍 Itabaiana-SE · orçamento sem compromisso\n\n"
                f"#rattech #itabaiana #sergipe #tecnologia #informatica {s['tags']}")
