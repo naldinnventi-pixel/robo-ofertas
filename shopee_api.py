@@ -62,10 +62,15 @@ def buscar(estado, ofertas, conhecidos, desconto_min=20, maximo=3, buscas_por_ro
     achados = []
     for k in range(buscas_por_rodada):
         palavra = BUSCAS[(i + k) % len(BUSCAS)]
-        try:
-            nodes = ofertas_por_palavra(palavra)
-        except Exception as e:
-            print(f"[shopee] {palavra}: {e}")
+        nodes = None
+        for tentativa in range(3):  # a API às vezes responde "System Error" e funciona na tentativa seguinte
+            try:
+                nodes = ofertas_por_palavra(palavra)
+                break
+            except Exception as e:
+                print(f"[shopee] {palavra} (tentativa {tentativa + 1}): {e}")
+                time.sleep(3)
+        if nodes is None:
             continue
         print(f"[shopee] {palavra} → {len(nodes)} produtos")
         for n in nodes:

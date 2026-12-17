@@ -57,7 +57,8 @@ LIMITE_TIPO = {"tech": 99, "casa": 2, "outro": 1}
 
 def chave(titulo):
     """Palavras que dizem o que o produto é (das 4 primeiras), pra não postar 3 lavadoras seguidas."""
-    ws = re.findall(r"[a-zà-ú0-9]+", (titulo or "").lower())[:4]
+    t = re.sub(r"mouse ?pad|desk ?pad", "mousepad", (titulo or "").lower())
+    ws = re.findall(r"[a-zà-ú0-9]+", t)[:4]
     k = {w for w in ws if len(w) >= 5 and w not in GENERICAS}
     for a, b in (("parafusadeira", "furadeira"), ("lavadora", "jato")):
         if a in k or b in k:
