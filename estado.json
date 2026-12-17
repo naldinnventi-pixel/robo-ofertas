@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 4
+    "vitrine_idx": 6
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -95,7 +95,9 @@
     "MLB4468778499": 1797528624.826656,
     "shp_22498781114": 1797528624.826656,
     "shp_23198988208": 1797528624.826656,
-    "shp_23694320738": 1797528624.826656
+    "shp_23694320738": 1797528624.826656,
+    "MLB6825869976": 1797530426.2333457,
+    "shp_58252137124": 1797530426.2333457
   },
   "ultimo_update": 975740725,
   "dono": 7463798707,
@@ -185,7 +187,9 @@
     "Placa Mãe Asus Prime A520m-r Am4 Ddr4 M.2 Chipset A520 Hdmi Preto": 152,
     "Teclado Gamer Semi-mecânico Rgb Anti-ghosting": 153,
     "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Game": 154,
-    "Kit Mobilador One Hand Gamer Completo Para Celular Com Teclado + Mouse Gamer Led": 155
+    "Kit Mobilador One Hand Gamer Completo Para Celular Com Teclado + Mouse Gamer Led": 155,
+    "Placa De Vídeo Zotac Geforce Rtx 3050 6gb Gddr6 Pci-e": 156,
+    "Monitor Gamer NOVANTE 20 Polegadas HD + 1600x900 75Hz HDMI VGA VESA Alto-Falante": 157
   },
   "assinantes": {},
   "em_divulga": [
@@ -210,6 +214,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 2
+    "busca_idx": 4
   }
 }
