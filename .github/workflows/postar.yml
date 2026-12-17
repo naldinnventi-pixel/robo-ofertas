@@ -1,10 +1,8 @@
-# A cada 30 minutos posta ofertas nos tópicos do grupo, de graça, usando o GitHub Actions. (agendamento salvo pela dona)
-# O horário silencioso (HORARIO_INICIO / HORARIO_FIM) é respeitado pelo bot.py.
+# Posta ofertas nos tópicos do grupo. Quem dispara é o cron-job.org (a cada 30 min, 24h por dia):
+# o agendamento do próprio GitHub atrasava horas, por isso foi removido.
 name: Postar oferta
 
 on:
-  schedule:
-    - cron: "*/15 11-23,0 * * *"   # a cada 15 min, das 8h às 22h (Brasília)
   workflow_dispatch:          # botão "Run workflow" para postar na hora
 
 permissions:
@@ -31,10 +29,10 @@ jobs:
           ML_APP_ID: ${{ secrets.ML_APP_ID }}
           ML_SECRET: ${{ secrets.ML_SECRET }}
           ML_CODE: ${{ secrets.ML_CODE }}
-          POR_RODADA: "1"
+          POR_RODADA: "6"
           DESCONTO_MINIMO: "20"
-          HORARIO_INICIO: "8"
-          HORARIO_FIM: "22"
+          HORARIO_INICIO: "0"
+          HORARIO_FIM: "24"
         run: python bot.py
       - name: Salvar planilha atualizada
         if: always()   # salva a fila mesmo se o envio der erro
