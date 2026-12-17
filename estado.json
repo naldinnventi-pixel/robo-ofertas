@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 22
+    "vitrine_idx": 26
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -191,9 +191,16 @@
     "shp_23096839188": 1797546939.193852,
     "shp_23594541990": 1797546939.193852,
     "shp_58212287963": 1797546939.193852,
-    "shp_28990111198": 1797546939.193852
+    "shp_28990111198": 1797546939.193852,
+    "MLB7761659254": 1797547076.4997752,
+    "MLB5168521027": 1797547076.4997752,
+    "MLB5452648637": 1797547076.4997752,
+    "shp_23694958937": 1797547076.4997752,
+    "shp_22499056874": 1797547076.4997752,
+    "shp_58255641529": 1797547076.4997752,
+    "shp_21497804431": 1797547076.4997752
   },
-  "ultimo_update": 975740730,
+  "ultimo_update": 975740732,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -366,7 +373,13 @@
     "Memória RAM PC DDR4 8GB 2666Mhz Kingston - Kvr32n22s8/8": 244,
     "Notebook Acer Aspire Go 15 AG15-51P-34KT | Intel Core i3-1215U 12ª Geração • 8GB": 245,
     "Webcam Câmera Computador Full HD 1080x1920p 2MP USB Plug Play Microfone Embutido": 246,
-    "Thermal Pad Térmico 1/2/3mm Para PS4, PS3, PS2, PS1, XBOX, Processador, Memória ": 247
+    "Thermal Pad Térmico 1/2/3mm Para PS4, PS3, PS2, PS1, XBOX, Processador, Memória ": 247,
+    "Câmera de Segurança Babá Eletrônica Wi-fi 360° Visão Noturna Áudio Bidirecional ": 254,
+    "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco": 255,
+    "Fonte Alimentação Gamer Maximus Revenger 650w 80plus Bronze Silencioso Cor Preto": 256,
+    "Processador Intel Core i7-9700 8 Núcleos 4.7GHz Integrado UHD 630": 257,
+    "Notebook 2 em 1 Positivo Duo C8128E Intel Celeron N4500 - 8GB RAM 128GB eMMC - W": 258,
+    "Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto": 259
   },
   "assinantes": {},
   "em_divulga": [
@@ -391,7 +404,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 12
+    "busca_idx": 15
   },
   "tiktok": {
     "usados": {
@@ -411,5 +424,5 @@
       "2026-12-17 19"
     ]
   },
-  "cofre": "PhuQ5JYvHY3odt2IcJOw6QGo2OGyC3dJmQdfRwJOsdX00Xt1d2c7Q+BHq+EAWQaF7Ktx5yC1+GaXf7rdUvoWl9hFE2bC2CiwZB66nYRIZo2f61r5innkkHyr8KqL6VYkRQI/iRnDMSxExkkT7aH3kaGXvMe/glkIJE8="
+  "cofre": "y8qIIFqYGAK+Hbig5RuEvinlkiExWeMnMH1VuSqQDwnlIavLGmumMiG4zdfcZGKw6fkkizM4SLSnkQXmuRa4azFiii3WJcIaDkg64p3jhMR6kL37oNTC9uOpfFKVBIO+k27Zx7EJmPHujjFks6bOUSZR/8d/nLoDmYM="
 }
