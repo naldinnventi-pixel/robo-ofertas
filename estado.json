@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 10
+    "vitrine_idx": 14
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -173,9 +173,14 @@
     "shp_58203263616": 1797546501.2403457,
     "shp_22194360521": 1797546501.2403457,
     "shp_58261240063": 1797546501.2403457,
-    "shp_23297911322": 1797546501.2403457
+    "shp_23297911322": 1797546501.2403457,
+    "MLB4690195371": 1797546629.3989508,
+    "shp_26831733224": 1797546629.3989508,
+    "shp_58211459060": 1797546629.3989508,
+    "shp_44604720344": 1797546629.3989508,
+    "shp_54319874383": 1797546629.3989508
   },
-  "ultimo_update": 975740727,
+  "ultimo_update": 975740728,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -330,7 +335,13 @@
     "Intercomunicador Capacete Ip65 Fone Ouvido Bluetooth 500mah": 220,
     "Placa De Video Clanm Geforce Nvidia Gt730 4gb Ddr3 128bit Gt 730": 221,
     "Headset Gamer 7.1 Surround Rgb Delta-f7140 Com Microfone Para Pc E Console": 222,
-    "Parafusadeira Furadeira Impacto Kinetx 48vf Brushless Maleta Amarelo 127/220v": 223
+    "Parafusadeira Furadeira Impacto Kinetx 48vf Brushless Maleta Amarelo 127/220v": 223,
+    "Lavadora De Alta Pressão Vonder 1400w Lav 1600 Amarelo 127 V": 224,
+    "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organiz": 225,
+    "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho, Preto, TGT-": 226,
+    "Fone De Ouvido Bluetooth5.3 M25 TWS Sem Fio Gamer Com Tela LED Som Surround Case": 227,
+    "Fonte Gamer 750w Atx Brazil Pc 24 Pinos Preto": 228,
+    "Monitor Gamer ARZOPA M1RC, 27\" 2K QHD 180Hz IPS, 1ms, 115% sRGB, USB-C, HDMI, Di": 229
   },
   "assinantes": {},
   "em_divulga": [
@@ -355,7 +366,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 3
+    "busca_idx": 6
   },
   "tiktok": {
     "usados": {
@@ -375,5 +386,5 @@
       "2026-12-17 19"
     ]
   },
-  "cofre": "4CHyzN4q18PTtAQUcLBEe5FCx2aizv8MymMz5azvTgU9k9/0cYVAMayT9uDgl7BzNr7DZncDM5w8IRcyg+vuHHfZ1XiRt46Fm9Muf8SDhIyzbh65oAZeLM/DhbwMEKB4ulFA+G5CCSbLsi4Sx9SFskTlDTfOcUiVmDw="
+  "cofre": "eU9tbNgHgRt6HDdsrUEwNnRIKqA1WpzgbZdZ5NanqkQFn2Ap+T4wjIjbagz2vMSDaaIUyL6Fp42Nl/ZcmALzwdXyUpLLEXJzh/R0zfuH9YGRXqdDyYOVgdYq5NfAb+XQxYI23+odlBBklt5p/jC43s5NrF6BRaO5Z6Y="
 }
