@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 18
+    "vitrine_idx": 22
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -115,9 +115,17 @@
     "shp_23193576254": 1797534028.1879323,
     "shp_23098550947": 1797534028.1879323,
     "shp_58205276619": 1797534028.1879323,
-    "shp_58267928915": 1797534028.1879323
+    "shp_58267928915": 1797534028.1879323,
+    "MLB5394980922": 1797535823.5146503,
+    "MLB4403373691": 1797535823.5146503,
+    "MLB7447386190": 1797535823.5146503,
+    "MLB8054066746": 1797535823.5146503,
+    "shp_58262895607": 1797535823.5146503,
+    "shp_23399193375": 1797535823.5146503,
+    "shp_22997182283": 1797535823.5146503,
+    "shp_22093160276": 1797535823.5146503
   },
-  "ultimo_update": 975740725,
+  "ultimo_update": 975740726,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -224,7 +232,13 @@
     "Placa De Vídeo Nvidia Geforce Palit Rtx5060 8gb Infinity2 Oc": 171,
     "Luminária Kit 3 Lâmpada Led Spot Sem Fio Controle Remoto Lâmpada Led Sem Fio": 172,
     "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Androi": 173,
-    "Tripé Selfie Stick Extensível com Controle Remoto Sem Fio para Grupos de Selfies": 174
+    "Tripé Selfie Stick Extensível com Controle Remoto Sem Fio para Grupos de Selfies": 174,
+    "TWS Bluetooth 5.3 Fones De Ouvido Sem Fio Com Controle De Toque Fone Redução De ": 176,
+    "Fonte De Alimentacao 750w Gp750 80 Plus Bronze Gamemax Cor Preto": 177,
+    "Processador gamer Intel Core i7-9700K CM8068403874212 de 8 núcleos e 4.9GHz de f": 178,
+    "Placa-Mãe ASUS TUF GAMING A520M-PLUS II, AM4, mATX, DDR4": 179,
+    "Notebook ASUS Vivobook Go 15, AMD Athlon Silver 10, 4GB RAM, 128GB SSD, Windows ": 180,
+    "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Re": 181
   },
   "assinantes": {},
   "em_divulga": [
@@ -249,6 +263,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 13
+    "busca_idx": 16
   }
 }
