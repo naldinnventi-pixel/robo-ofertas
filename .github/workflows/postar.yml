@@ -1,4 +1,4 @@
-# Posta ofertas nos tópicos do grupo. Quem dispara é o cron-job.org (a cada 30 min, 24h por dia):
+# Posta ofertas nos tópicos do grupo. Quem dispara é o cron-job.org (a cada 10 min, 24h por dia):
 # o agendamento do próprio GitHub atrasava horas, por isso foi removido.
 name: Postar oferta
 
@@ -38,7 +38,10 @@ jobs:
           ML_CODE: ${{ secrets.ML_CODE }}
           BUSCA_ML: ${{ vars.BUSCA_ML || '1' }}          # bot do Mercado Livre (0 desliga)
           BUSCA_SHOPEE: ${{ vars.BUSCA_SHOPEE || '1' }}  # bot da Shopee (0 desliga)
-          POR_RODADA: "6"
+          POR_RODADA: "5"                  # 5 ofertas por rodada (o cron-job.org dispara a cada 10 min)
+          POR_RODADA_MIN: "5"
+          OFERTAS_POR_BUSCA: "10"          # garimpo maior no ML pra fila não secar
+          OFERTAS_SHOPEE_POR_BUSCA: "8"
           DESCONTO_MINIMO: "20"
           HORARIO_INICIO: "0"
           HORARIO_FIM: "24"

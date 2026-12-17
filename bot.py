@@ -650,7 +650,9 @@ def rodada(teste=False):
 
     if not preparar(estado, topicos):
         return
-    for o, cat in escolhidas:
+    for i, (o, cat) in enumerate(escolhidas):
+        if i:
+            time.sleep(3)  # espaça as mensagens (o Telegram limita ~20 por minuto num grupo)
         try:
             r = enviar(o, estado["grupo"], estado["topicos"][cat]) or {}
             if r.get("message_id"):  # guarda o id pra poder apagar/mover depois
