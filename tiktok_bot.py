@@ -34,7 +34,7 @@ HASHTAGS = {"placas": "#pcgamer #placadevideo", "processadores": "#pcgamer", "ar
 
 
 def horarios():
-    return [int(h) for h in os.environ.get("TIKTOK_HORARIOS", "7,12,19,21").split(",") if h.strip()]
+    return [int(h) for h in (os.environ.get("TIKTOK_HORARIOS") or "7,12,19,21").split(",") if h.strip()]
 
 
 def vaga_agora(estado):

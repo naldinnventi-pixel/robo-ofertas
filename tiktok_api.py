@@ -26,7 +26,7 @@ def conectado(estado):
 
 
 def _redirect():
-    return os.environ.get("TIKTOK_REDIRECT", "https://www.google.com/")
+    return (os.environ.get("TIKTOK_REDIRECT") or "").strip() or "https://www.google.com/"  # secret vazio = padrão
 
 
 def _req(metodo, url, corpo=None, token=None, form=False, headers=None, timeout=60):
@@ -131,7 +131,7 @@ def _subir(url_upload, caminho):
 
 def publicar(estado, caminho, legenda, modo=None):
     """Envia o vídeo. Devolve (publish_id, modo_usado)."""
-    modo = modo or os.environ.get("TIKTOK_MODO", "rascunho")
+    modo = modo or os.environ.get("TIKTOK_MODO") or "rascunho"
     tk = token(estado)
     tam = os.path.getsize(caminho)
     fonte = {"source": "FILE_UPLOAD", "video_size": tam, "chunk_size": tam, "total_chunk_count": 1}
