@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 2
+    "vitrine_idx": 4
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -90,7 +90,12 @@
     "MLB7324001920": 1797525522.3196924,
     "MLB7957455372": 1797526828.9643743,
     "MLB7276435904": 1797526828.9643743,
-    "MLB5424132879": 1797526828.9643743
+    "MLB5424132879": 1797526828.9643743,
+    "MLB4032583437": 1797528624.826656,
+    "MLB4468778499": 1797528624.826656,
+    "shp_22498781114": 1797528624.826656,
+    "shp_23198988208": 1797528624.826656,
+    "shp_23694320738": 1797528624.826656
   },
   "ultimo_update": 975740725,
   "dono": 7463798707,
@@ -175,7 +180,12 @@
     "Mondial LAP-04 GY Lavadora de Alta Pressão 1400W + Jato Ajustável": 147,
     "Fone Bluetooth Para Capacete de Moto V10 a Prova d'água": 148,
     "Teclado Magnético Aula Hero68 He 0.01mm Rapid Trigger 8000hz Cor De Teclado Bran": 149,
-    "Fone De Ouvido Para Capacete Moto Bluetooth Sem Fio Rgb": 150
+    "Fone De Ouvido Para Capacete Moto Bluetooth Sem Fio Rgb": 150,
+    "Babá Eletrônica Video Baby Noturna Sem Fio Recarregável Branco Estary Shop": 151,
+    "Placa Mãe Asus Prime A520m-r Am4 Ddr4 M.2 Chipset A520 Hdmi Preto": 152,
+    "Teclado Gamer Semi-mecânico Rgb Anti-ghosting": 153,
+    "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Game": 154,
+    "Kit Mobilador One Hand Gamer Completo Para Celular Com Teclado + Mouse Gamer Led": 155
   },
   "assinantes": {},
   "em_divulga": [
@@ -198,5 +208,8 @@
     "https://www.mercadolivre.com.br/monitor-gamer-philips-evnia-27-ips-144hz-05ms-fhd27m2n3200nf-preto/p/MLB70526158?matt_word=samuel10santos06&matt_tool=96833758",
     "https://www.mercadolivre.com.br/ssd-240gb-sata-25-alta-velocidade-para-pc-notebook-computador-hd-solido-interno-upgrade-armazenamento-e-desempenho-good-vision/p/MLB79379441?matt_word=samuel10santos06&matt_tool=96833758",
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
-  ]
+  ],
+  "shopee": {
+    "busca_idx": 2
+  }
 }
