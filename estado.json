@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 6
+    "vitrine_idx": 10
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -97,7 +97,12 @@
     "shp_23198988208": 1797528624.826656,
     "shp_23694320738": 1797528624.826656,
     "MLB6825869976": 1797530426.2333457,
-    "shp_58252137124": 1797530426.2333457
+    "shp_58252137124": 1797530426.2333457,
+    "MLB7927716486": 1797530604.5894938,
+    "shp_54261362044": 1797530604.5894938,
+    "shp_52456506098": 1797530604.5894938,
+    "shp_48818102587": 1797530604.5894938,
+    "shp_22998559271": 1797530604.5894938
   },
   "ultimo_update": 975740725,
   "dono": 7463798707,
@@ -189,7 +194,12 @@
     "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Game": 154,
     "Kit Mobilador One Hand Gamer Completo Para Celular Com Teclado + Mouse Gamer Led": 155,
     "Placa De Vídeo Zotac Geforce Rtx 3050 6gb Gddr6 Pci-e": 156,
-    "Monitor Gamer NOVANTE 20 Polegadas HD + 1600x900 75Hz HDMI VGA VESA Alto-Falante": 157
+    "Monitor Gamer NOVANTE 20 Polegadas HD + 1600x900 75Hz HDMI VGA VESA Alto-Falante": 157,
+    "Placa De Vídeo Soyo Radeon Rx580 8gb 256bit Gddr5 Hdmi Gamer": 158,
+    "Dissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5V 3 Pinos Aura Sync": 159,
+    "kingston HyperX FURY DDR4 Branco 16GB 8GB 4GB 3200MHz 2666MHz 2400MHz 2133MHz PC": 160,
+    "Gabinete SSD De Protocolo Duplo M . 2 NVMe NGFF SATA Type C Caixa De Disco Rígid": 161,
+    "Suporte Ajustável Vertical Para Placa de Video GPU HD PC Colorido": 162
   },
   "assinantes": {},
   "em_divulga": [
@@ -214,6 +224,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 4
+    "busca_idx": 7
   }
 }
