@@ -270,9 +270,22 @@ def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6
         for c in bons:
             vistos_agora.add(c["ml_id"])
             achados.append(c)
-    achados.sort(key=lambda c: c["desconto"], reverse=True)
+    # computador/gamer primeiro; e no máximo 1 produto do mesmo tipo por rodada (nada de 7 parafusadeiras)
+    tech = re.compile(r"(placa|rtx|gtx|radeon|ryzen|intel|processador|ssd|nvme|mem[óo]ria|ddr|fonte|teclado|mouse|"
+                      r"headset|monitor|gabinete|cadeira gamer|notebook|console|playstation|xbox|nintendo|controle|"
+                      r"webcam|microfone|roteador|hd externo|pendrive|cooler|water ?cooler|mousepad|placa-m[ãa]e)", re.I)
+    achados.sort(key=lambda c: (bool(tech.search(c["titulo"])), c["desconto"]), reverse=True)
+    escolhidos, tipos = [], set()
+    for c in achados:
+        tipo = " ".join(c["titulo"].lower().split()[:2])
+        if tipo in tipos:
+            continue
+        tipos.add(tipo)
+        escolhidos.append(c)
+        if len(escolhidos) >= maximo:
+            break
     novas = []
-    for c in achados[:maximo]:
+    for c in escolhidos:
         novas.append({
             "categoria": "", "titulo": c["titulo"], "preco_de": f"{c['preco_de']:.2f}".replace(".", ","),
             "preco_por": f"{c['preco_por']:.2f}".replace(".", ","), "cupom": "",
