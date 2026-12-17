@@ -239,10 +239,17 @@ def _cartoes(pagina):
 
 def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6, sementes_por_rodada=2):
     rastreio = codigos_afiliado(estado) or {"matt_word": "samuel10santos06", "matt_tool": "96833758"}
-    sementes = []
-    for o in reversed(ofertas):  # links mais recentes primeiro
+    tech_semente = re.compile(r"(placa|rtx|ryzen|intel|processador|ssd|mem[óo]ria|fonte|teclado|mouse|headset|"
+                              r"monitor|gabinete|cadeira gamer|notebook|console|controle|webcam|cooler|pc )", re.I)
+    candidatas = []
+    for pos, o in enumerate(ofertas):
         link = (o.get("link_afiliado") or "").strip()
-        if re.search(r"https?://(meli\.la|mercadolivre\.com/sec)/", link) and link not in sementes:
+        if re.search(r"https?://(meli\.la|mercadolivre\.com/sec)/", link):
+            candidatas.append((bool(tech_semente.search(o.get("titulo") or "")), pos, link))
+    candidatas.sort(reverse=True)  # links de computador primeiro, depois os mais recentes
+    sementes = []
+    for _, _, link in candidatas:
+        if link not in sementes:
             sementes.append(link)
     if not sementes:
         print("[vitrine] sem links do ML para usar de semente")
