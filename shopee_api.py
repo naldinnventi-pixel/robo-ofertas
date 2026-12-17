@@ -41,7 +41,7 @@ def consultar(query):
 
 def ofertas_por_palavra(palavra, limite=20):
     palavra = palavra.replace('"', "")
-    q = ('{productOfferV2(keyword:"%s", sortType:2, page:1, limit:%d){nodes{%s}}}' % (palavra, limite, CAMPOS))
+    q = ('query{productOfferV2(keyword:"%s", sortType:2, page:1, limit:%d){nodes{%s}}}' % (palavra, limite, CAMPOS))
     return consultar(q)["productOfferV2"]["nodes"] or []
 
 
