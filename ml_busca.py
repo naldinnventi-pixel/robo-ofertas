@@ -277,7 +277,7 @@ def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6
     achados.sort(key=lambda c: (bool(tech.search(c["titulo"])), c["desconto"]), reverse=True)
     escolhidos, tipos = [], set()
     for c in achados:
-        tipo = " ".join(c["titulo"].lower().split()[:2])
+        tipo = c["titulo"].lower().split()[0]
         if tipo in tipos:
             continue
         tipos.add(tipo)
