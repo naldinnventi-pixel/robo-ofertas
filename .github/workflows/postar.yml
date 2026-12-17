@@ -28,6 +28,8 @@ jobs:
           ML_LINK_AFILIADO: ${{ secrets.ML_LINK_AFILIADO }}
           ML_APP_ID: ${{ secrets.ML_APP_ID }}
           ML_SECRET: ${{ secrets.ML_SECRET }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           ML_CODE: ${{ secrets.ML_CODE }}
           POR_RODADA: "6"
           DESCONTO_MINIMO: "20"

@@ -585,6 +585,14 @@ def busca_automatica(estado, ofertas, buscas):
         except Exception as e:
             print("Busca na vitrine falhou:", e)
             novas = []
+    try:  # Shopee pela API oficial de afiliados (só roda se os secrets existirem)
+        import shopee_api
+        if shopee_api.configurada():
+            novas += shopee_api.buscar(estado, ofertas + novas, conhecidos,
+                                       desconto_min=int(os.environ.get("DESCONTO_MINIMO_SHOPEE", 20)),
+                                       maximo=int(os.environ.get("OFERTAS_SHOPEE_POR_BUSCA", 3)))
+    except Exception as e:
+        print("Busca na Shopee falhou:", e)
     for o in novas:
         vistos[o["ml_id"]] = agora
     estado["vistos"] = vistos

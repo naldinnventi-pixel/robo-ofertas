@@ -5,7 +5,7 @@ on:
       tarefa:
         description: "O que rodar"
         type: choice
-        options: [boas_vindas, resumo, renomear_grupo, foto_grupo, video_estreia, postar_agora, foto_bot, exemplo_arte, repostar_pc, video_nativo, video_divulga, whatsapp_agora, video_servicos]
+        options: [boas_vindas, resumo, renomear_grupo, foto_grupo, video_estreia, postar_agora, foto_bot, exemplo_arte, repostar_pc, video_nativo, video_divulga, whatsapp_agora, video_servicos, shopee_api]
 permissions:
   contents: write
 concurrency:
@@ -25,6 +25,8 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           ML_APP_ID: ${{ secrets.ML_APP_ID }}
           ML_SECRET: ${{ secrets.ML_SECRET }}
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           ML_LINK_AFILIADO: ${{ secrets.ML_LINK_AFILIADO }}
           TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
         run: python ${{ inputs.tarefa }}.py
