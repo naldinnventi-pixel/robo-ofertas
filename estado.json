@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 26
+    "vitrine_idx": 30
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -131,7 +131,17 @@
     "shp_18999727561": 1797537635.7825954,
     "shp_23998453267": 1797537635.7825954,
     "shp_58267862362": 1797537635.7825954,
-    "shp_58269520928": 1797537635.7825954
+    "shp_58269520928": 1797537635.7825954,
+    "MLB5337439887": 1797539430.6279309,
+    "MLB5344782884": 1797539430.6279309,
+    "MLB4488747069": 1797539430.6279309,
+    "MLB5245404617": 1797539430.6279309,
+    "MLB6576858514": 1797539430.6279309,
+    "MLB4623859637": 1797539430.6279309,
+    "shp_58208872077": 1797539430.6279309,
+    "shp_58220132865": 1797539430.6279309,
+    "shp_23898664618": 1797539430.6279309,
+    "shp_50166133574": 1797539430.6279309
   },
   "ultimo_update": 975740726,
   "dono": 7463798707,
@@ -252,7 +262,13 @@
     "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google ": 184,
     "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v": 185,
     "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\\": 186,
-    "Hub USB-C Type-C 8 em 1 USB 3.0 Leitor SD TF Áudio 3.5mm Adaptador para MacBook ": 187
+    "Hub USB-C Type-C 8 em 1 USB 3.0 Leitor SD TF Áudio 3.5mm Adaptador para MacBook ": 187,
+    "Carregador para iPhone 20W PD Turbo com Opções: Fonte, Cabo USB-C Lightning ou F": 188,
+    "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 ": 189,
+    "Hub USB-C HD 4K RJ45 USB 3.0 SD TF PD 100W Adaptador Notebook MacBook Celular": 190,
+    "Webcam Camera Full Hd Zoom 1080p 360 Graus Videoconferencia Streamcam Web Cam En": 191,
+    "Hd Ssd Interno 120gb 2,5 Sata3 6gb/s Para Computador Pc Notebook Velocidade De L": 192,
+    "mochila grande unissex resistente impermeável notebook alta capacidade com compa": 193
   },
   "assinantes": {},
   "em_divulga": [
@@ -277,6 +293,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 19
+    "busca_idx": 22
   }
 }
