@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 26
+    "vitrine_idx": 30
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -198,9 +198,18 @@
     "shp_23694958937": 1797547076.4997752,
     "shp_22499056874": 1797547076.4997752,
     "shp_58255641529": 1797547076.4997752,
-    "shp_21497804431": 1797547076.4997752
+    "shp_21497804431": 1797547076.4997752,
+    "MLB5619588823": 1797547292.3456943,
+    "MLB5519945661": 1797547292.3456943,
+    "MLB7321086934": 1797547292.3456943,
+    "MLB5716931723": 1797547292.3456943,
+    "MLB7297504626": 1797547292.3456943,
+    "shp_58256926114": 1797547292.3456943,
+    "shp_22798837017": 1797547292.3456943,
+    "shp_20899761631": 1797547292.3456943,
+    "shp_22899651314": 1797547292.3456943
   },
-  "ultimo_update": 975740732,
+  "ultimo_update": 975740734,
   "dono": 7463798707,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
@@ -379,7 +388,13 @@
     "Fonte Alimentação Gamer Maximus Revenger 650w 80plus Bronze Silencioso Cor Preto": 256,
     "Processador Intel Core i7-9700 8 Núcleos 4.7GHz Integrado UHD 630": 257,
     "Notebook 2 em 1 Positivo Duo C8128E Intel Celeron N4500 - 8GB RAM 128GB eMMC - W": 258,
-    "Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto": 259
+    "Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto": 259,
+    "Painel Placa Flexível Efeito Mármore 2,80x1,20m Revestimento de Parede Sala Cozi": 266,
+    "Enfeite de Natal Grinch para Porta de Entrada Placa Redonda Guirlanda Pendurador": 267,
+    "Selfie Stick Tripé 1.8M/2M/1.7M, 4 Eixos 360° Rotação Anti-tremor+ Controle Blue": 268,
+    "Monitor Gamer Samsung Essential S3, 24\\": 269,
+    "Notebook VAIO FE16 AI PC Intel Core 5 320 (Superior ao Core i5) 16GB RAM 512GB S": 270,
+    "Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led Sem Fio": 271
   },
   "assinantes": {},
   "em_divulga": [
@@ -404,7 +419,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 15
+    "busca_idx": 18
   },
   "tiktok": {
     "usados": {
@@ -424,5 +439,5 @@
       "2026-12-17 19"
     ]
   },
-  "cofre": "y8qIIFqYGAK+Hbig5RuEvinlkiExWeMnMH1VuSqQDwnlIavLGmumMiG4zdfcZGKw6fkkizM4SLSnkQXmuRa4azFiii3WJcIaDkg64p3jhMR6kL37oNTC9uOpfFKVBIO+k27Zx7EJmPHujjFks6bOUSZR/8d/nLoDmYM="
+  "cofre": "2bA+eTkjwW88atij6vRYZNqB/bUAk9/SO8tYOI8jEx4kcBTCrwU9Z9w6Vr7xVLXPKOhUnGDuZ0pRncLro596dg+MDtHoQT4hFvIgkdyjfQAPcmcDjgqlO5UdBr2iZ2M9cajoE2fSX15BIRVKirVnd6/fRbcH6GAzdtU="
 }
