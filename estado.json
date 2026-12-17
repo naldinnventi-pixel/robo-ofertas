@@ -25,7 +25,7 @@
     "rodizio": 3,
     "token": "APP_USR-2033237094360954-121704-c2196c84410ed827b8b72121611081bb-538667975",
     "expira": 1797519161.864054,
-    "vitrine_idx": 34
+    "vitrine_idx": 38
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -147,7 +147,15 @@
     "shp_58260551291": 1797541228.486336,
     "shp_23797428924": 1797541228.486336,
     "shp_21897745730": 1797541228.486336,
-    "shp_55612058194": 1797541228.486336
+    "shp_55612058194": 1797541228.486336,
+    "MLB5430130416": 1797543023.1201751,
+    "MLB6794388344": 1797543023.1201751,
+    "MLB4731410267": 1797543023.1201751,
+    "MLB7971217228": 1797543023.1201751,
+    "shp_23498780349": 1797543023.1201751,
+    "shp_20599569632": 1797543023.1201751,
+    "shp_58202615709": 1797543023.1201751,
+    "shp_54850610196": 1797543023.1201751
   },
   "ultimo_update": 975740726,
   "dono": 7463798707,
@@ -280,7 +288,13 @@
     "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto": 196,
     "SSD SATA III 2.5'' 240Gb Leitura 500mb/s Para Notebook E Pc Go! Memory G-240": 197,
     "OPL Pendrive 32 ou 64gb + Memory Card GAMEFLIX | Compatível PS2 Slim e Fat": 198,
-    "Teclado e mouse sem fio—Compatível com tablet，Notebook e celular, Recarregável e": 199
+    "Teclado e mouse sem fio—Compatível com tablet，Notebook e celular, Recarregável e": 199,
+    "Ssd 120 Gb Omnixor Disco Sólido Interno 2.5 Sata3 Hd Preto Pc Notebook Computado": 200,
+    "Pen Drive Tipo c/Micro OTG 64GB 128GB 256GB 2TB USB2.0 512GB 1TB PenDrive Armaze": 201,
+    "Monitor 22 Polegadas C/ Som E Câmera Integrados, Full Hd Preto 127/220v": 202,
+    "Processador Amd Ryzen 7 5700x 8 Núcleos E 4.6ghz + Vendido": 203,
+    "Robô 3 Em 1 Varredora/Aspirador De Pó Automática Limpeza Doméstica Robótico Inte": 204,
+    "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera Tripla 50MP, Super AMOLED 6": 205
   },
   "assinantes": {},
   "em_divulga": [
@@ -305,6 +319,6 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 25
+    "busca_idx": 28
   }
 }
