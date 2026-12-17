@@ -3,6 +3,7 @@
 Precisa dos secrets SHOPEE_APP_ID e SHOPEE_SECRET (o dono coloca no GitHub; nunca no código).
 Teste: python shopee_api.py  -> mostra algumas ofertas sem postar nada.
 """
+import chance_venda
 import hashlib, json, os, re, time, urllib.request
 
 URL = "https://open-api.affiliate.shopee.com.br/graphql"
@@ -10,7 +11,10 @@ URL = "https://open-api.affiliate.shopee.com.br/graphql"
 BUSCAS = ["teclado mecanico", "mouse gamer", "headset gamer", "monitor gamer", "ssd nvme", "memoria ram ddr4",
           "placa de video", "webcam full hd", "microfone condensador", "cadeira gamer", "mousepad gamer",
           "controle sem fio", "fone bluetooth", "smartwatch", "carregador turbo", "power bank",
-          "hub usb c", "suporte monitor", "roteador wifi", "pendrive 64gb", "led rgb setup", "notebook"]
+          "hub usb c", "suporte monitor", "roteador wifi", "pendrive 64gb", "led rgb setup", "notebook",
+          # casa, TV e eletro: entram só com promoção forte (chance_venda.desconto_minimo)
+          "smart tv", "air fryer", "aspirador robo", "ventilador", "cafeteira", "luminaria led", "organizador",
+          "jogo de cama", "panela antiaderente", "liquidificador", "decoracao sala", "micro-ondas"]
 
 CAMPOS = ("itemId productName priceMin priceMax priceDiscountRate imageUrl offerLink productLink "
           "sales commissionRate ratingStar shopName")
@@ -69,14 +73,15 @@ def buscar(estado, ofertas, conhecidos, desconto_min=20, maximo=3, buscas_por_ro
             desconto = int(_num(n.get("priceDiscountRate")))
             preco = _num(n.get("priceMin"))
             titulo = re.sub(r"\s+", " ", n.get("productName") or "").strip()
-            if (not titulo or preco <= 0 or desconto < desconto_min or pid in conhecidos
+            if (not titulo or preco <= 0 or desconto < chance_venda.desconto_minimo(titulo, desconto_min) or pid in conhecidos
                     or titulo.lower()[:60] in titulos or _num(n.get("ratingStar")) and _num(n.get("ratingStar")) < 4.3):
                 continue
-            achados.append((desconto, _num(n.get("sales")), n, pid, titulo, preco))
+            nota = chance_venda.nota(titulo, preco, desconto, _num(n.get("sales")), _num(n.get("ratingStar")))
+            achados.append((nota, _num(n.get("sales")), n, pid, titulo, preco, desconto))
     sh["busca_idx"] = (i + buscas_por_rodada) % len(BUSCAS)
     achados.sort(key=lambda a: (a[0], a[1]), reverse=True)
     novas, tipos = [], set()
-    for desconto, _, n, pid, titulo, preco in achados:
+    for nota, _, n, pid, titulo, preco, desconto in achados:
         tipo = titulo.lower().split()[0]
         if tipo in tipos:
             continue

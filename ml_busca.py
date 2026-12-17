@@ -13,6 +13,7 @@ Acesso à API (o robô tenta nesta ordem):
   3. refresh token salvo no estado.json (gerado a partir do ML_CODE na primeira vez)
 """
 
+import chance_venda
 import json
 import os
 import random
@@ -272,7 +273,8 @@ def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6
             continue
         cartoes = _cartoes(pagina)
         titulos = {(o.get("titulo") or "").strip().lower()[:60] for o in ofertas}
-        bons = [c for c in cartoes if c["desconto"] >= desconto_min and c["ml_id"] not in ja_conhecidos
+        bons = [c for c in cartoes if c["desconto"] >= chance_venda.desconto_minimo(c["titulo"], desconto_min)
+                and c["ml_id"] not in ja_conhecidos
                 and c["titulo"].strip().lower()[:60] not in titulos
                 and c["ml_id"] not in vistos_agora and not re.search(r"gift ?card|cart[ãa]o presente", c["titulo"], re.I)]
         print(f"[vitrine] {semente} → {len(cartoes)} produtos, {len(bons)} com {desconto_min}%+ de desconto e novos")
@@ -283,7 +285,10 @@ def buscar_por_vitrine(estado, ofertas, ja_conhecidos, desconto_min=25, maximo=6
     tech = re.compile(r"(placa|rtx|gtx|radeon|ryzen|intel|processador|ssd|nvme|mem[óo]ria|ddr|fonte|teclado|mouse|"
                       r"headset|monitor|gabinete|cadeira gamer|notebook|console|playstation|xbox|nintendo|controle|"
                       r"webcam|microfone|roteador|hd externo|pendrive|cooler|water ?cooler|mousepad|placa-m[ãa]e)", re.I)
-    achados.sort(key=lambda c: (bool(tech.search(c["titulo"])), c["desconto"]), reverse=True)
+    # ordena pela chance de venda (desconto, preço, tipo); tech continua com vantagem, casa/TV entram se a promo for boa
+    achados.sort(key=lambda c: chance_venda.nota(c["titulo"], c["preco_por"], c["desconto"]), reverse=True)
+    for c in achados[:8]:
+        print(f"[nota] {chance_venda.nota(c['titulo'], c['preco_por'], c['desconto']):5} {c['desconto']}% {c['titulo'][:50]}")
     escolhidos, tipos = [], set()
     for c in achados:
         tipo = c["titulo"].lower().split()[0]
