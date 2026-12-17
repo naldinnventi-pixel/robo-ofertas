@@ -183,7 +183,7 @@ def legendas(tipo, ofertas):
         "top3": f"Top 3 achados de tecnologia de hoje: {itens}.",
     }[tipo]
     return {
-        "rattechpromos": f"{texto}\n\n📲 Entra no grupo Rattech Promos no Telegram (link na bio).\n"
+        "rattechpromos": f"{texto}\n\n📲 Entra no grupo Rattech Promos no Telegram ou no canal do WhatsApp (links na bio).\n"
                          f"Preços podem mudar. Links de afiliado.\n\n#rattechpromos {tags}",
         "rattech": f"{texto}\n\n🤖 O robô de ofertas é um projeto da Rattech: automação feita sob medida.\n"
                    f"Quer um robô ou sistema para o seu negócio? Chama no direct.\n"

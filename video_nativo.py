@@ -232,7 +232,7 @@ def main():
     lojas = sorted({(bot.loja_de(o.get("link_afiliado")) or ("", "Mercado Livre"))[1].lower() for o in ofertas})
     onde = " e ".join(lojas) if len(lojas) <= 2 else ", ".join(lojas[:-1]) + " e " + lojas[-1]
     legenda = (f"Achados de hoje no {onde.title()} 👇\n\n{itens}\n\n"
-               "📲 Os links estão no grupo do Telegram (link na bio).\n"
+               "📲 Os links estão no grupo do Telegram e no canal do WhatsApp (links na bio).\n"
                "Os preços podem mudar a qualquer momento. Links de afiliado.\n\n"
                "#rattechpromos #ofertas #achadinhos #promoção #setupgamer #pcgamer " +
                " ".join("#" + l.replace(" ", "").replace("!", "") for l in lojas))
