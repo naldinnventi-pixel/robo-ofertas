@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 38
+    "vitrine_idx": 42
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -225,7 +225,17 @@
     "shp_40584981252": 1797549022.0298035,
     "shp_55667464609": 1797549022.0298035,
     "shp_23198435597": 1797549022.0298035,
-    "shp_40823561069": 1797549022.0298035
+    "shp_40823561069": 1797549022.0298035,
+    "MLB5469576625": 1797550245.5025685,
+    "MLB7980811212": 1797550245.5025685,
+    "MLB5692942739": 1797550245.5025685,
+    "MLB4665302621": 1797550245.5025685,
+    "MLB4586773233": 1797550245.5025685,
+    "shp_58215445241": 1797550245.5025685,
+    "shp_58206129432": 1797550245.5025685,
+    "shp_20399896346": 1797550245.5025685,
+    "shp_23298776429": 1797550245.5025685,
+    "shp_18240198975": 1797550245.5025685
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -432,7 +442,12 @@
     "Monitor LED 20 Brazil PC 20WR - 1600x900, 75Hz, 5ms - HDMI/VGA - Preto": 289,
     "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50": 290,
     "Fogareiro Fogão De Indução Cooktop Portátil Elétrico 2 Bocas 2000w": 291,
-    "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina ": 292
+    "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina ": 292,
+    "Hub USB Type C 8 Em 1 Com Leitor De Cartão Divisor 3.0 2.0 SD TF Docking Station": 293,
+    "Cooktop 2 Bocas De Indução Freezone Midea Cor Preto": 294,
+    "Controle Remoto Universal lg smart tv C/Pllha": 295,
+    "Mini Jesus Sentado 3,5cm Boneco Decorativo Religioso para Monitor de Computador ": 296,
+    "Cabo De Rede Azul RJ45 CAT5e Pc Notebook Roteador Smart Tv Video Game 1/3/5/10/1": 297
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -456,7 +471,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 24
+    "busca_idx": 27
   },
   "tiktok": {
     "usados": {
@@ -478,5 +493,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "2tq9hjOwyE3mp15uwbCRg92DmOS/ViFF4+Rfqo3GPcb81kvHGYuL4nseUtIsvPBfDot5c1KWhGoaW0lzXuzIWlnc9C44Z6GClTofKpeGMcFPqLq/75gZD0VTRrUIUNtUYE1Cpbkl19Olxz9xVWqvyTEo7qVj586dQ+1EkokUZrbGFIeObKiIqt8EvYCRRA8wnXAQhVKh35OHC/hcq0lV64VIIOi0LRLsgFMVnylmxBpWTsjDvkJxL/UkxWQqnYAWmd+pIryBEotn/qZMDkFGcsAyRM3shlzML8Kgu6pgXHUo2RgY2S2KXt7YzyuLrZZmeaEGUWDRfbf8kANCHxGcVW44rDVJeCFGsrAVtXxjjsVbgSU/lopaPR0BE9hHbpVQmOVWJgGlm/2w04SramuIxA453z3kI/Ix7oy3WAow4nDDq4iq7LYLEiqjnDM7a4yWYclF8BF8jg6d6SLH7S7BlbWw1ApAlGe3HImJokeE22YGXxKN9EVDyeP6ZsLMYRF/fwosKQf3nURkaTfIg05GcdPaRz1U"
+  "cofre": "CWWhPuj1qAQrW66m8dXsfGcKNNtM0MhqYL2jIiNiiPvypZOR9nvkrOoTe7e4VYZ+ORGZIoQGwgV0/a+l+X909q01xS8qLwrmnUwHd50foOHdkJfO8v9dqEHHGbK6prRgfaRmz1F5erlHy0VEvnPJsOlBUsxC2CKUAwAQAiezCLOzcsgpcceS+K8iPKudAk2WZbRc/5gDn3R/obTJrR2TNIiYfSeudaImfepDnIVM0rFAxczNfPnrCCj3YaqBWZFosAF9GwWNRTwSA5E6OrE4sfCuB4dXD6hNZLRBLgwozT6XAJ58lmSTHVlo6GZ05sw1SNrqKYHZbcHtEUP98TPnTYBs6DOPhtwFs2u6WhGkqbG5QKMpWo+xVJd1hV+WgYIUU8aBi3KUV1ZPtS3U7qFps2THLyaSrsjpFnC2gOsid6PMxqjMAwSmnVvTMmbpwDzY85vmOObZ95uBEA5Zv1cXBQJCiVSgR2EatoAZcD++WHYafiJ/4Kt/UyWVcYFii8g6FgDrDNvmh9bNfbasO2/EeEdxH87P"
 }
