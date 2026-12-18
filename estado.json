@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 19
+    "vitrine_idx": 8
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -509,7 +509,11 @@
     "MLB7966221902": 1797584430.9023244,
     "shp_54508095749": 1797584430.9023244,
     "shp_58202231060": 1797584430.9023244,
-    "shp_58261864970": 1797584430.9023244
+    "shp_58261864970": 1797584430.9023244,
+    "MLB8024593244": 1797585024.701128,
+    "shp_58200879255": 1797585024.701128,
+    "shp_23894229861": 1797585024.701128,
+    "shp_22697451515": 1797585024.701128
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -517,11 +521,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Webcam Mijia Xiaomi Imilab W88s 1080p Full Hd Com Microfone Preto": 283,
-    "Ssd Mancer Reaper Rf, 240gb Sata Iii 6gb/s, L 500, G450 Mb/s Cor Preto": 284,
-    "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga": 285,
-    "Suporte Para TV Articulado 14 a 55 Polegadas de Parede Lcd Tv Smart Universal Te": 286,
-    "Processador Intel Xeon E5-2667 V4 3.2GHz Turbo 3.6GHz 8 Núcleos FCLGA2011-3": 287,
     "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W": 288,
     "Monitor LED 20 Brazil PC 20WR - 1600x900, 75Hz, 5ms - HDMI/VGA - Preto": 289,
     "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50": 290,
@@ -816,7 +815,12 @@
     "Webcam com Microfone Full HD 1080p Giratória 360° Ajuste de Ângulo Livre para PC": 579,
     "Fonte Gamer Zeus 500w | Rise Mode | Selo Teclab Preto": 580,
     "Fogão Cooktop Elétrico Por Indução Itatiaia Midi 2 Bocas Cor Preto": 581,
-    "Fone de Ouvido Sem Fio PODSPRO 6 Estereo Com Cancelamento De Ruído Bluetooth Pop": 582
+    "Fone de Ouvido Sem Fio PODSPRO 6 Estereo Com Cancelamento De Ruído Bluetooth Pop": 582,
+    "Tapete Peludo, Felpudo De Sala Ou Quarto Luxo 1,00 X 0,60 / 2,00 X 0,60 / 1,00 X": 583,
+    "Microfone Condensador P2 3,5mm com Tripé de Mesa e Cabo para PC Notebook Gravaçã": 584,
+    "Novo Smartwatch Relógio Inteligente Assistente De Voz Bluetooth Chamada À Prova ": 585,
+    "Placa De Vídeo Gigabyte Rtx 5060 Windforce Max Oc 8gb Gddr7": 586,
+    "Frigideira Eletrica Antiaderente Chapa Assadeira Grill Multifuncional 600W 110v ": 587
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -840,7 +844,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 14,
+    "busca_idx": 17,
     "geral_pg": 7
   },
   "tiktok": {
@@ -872,5 +876,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "QZYlrcZmE2Dv2zdt/JqqHC/LOUzbNnyx/QTeQBNu0qvxh5bz303B3MtOeoUJVC0CsoYxmqc7zN+H7mAbyGkFRpXNQsCsRzKfqhGdwXlalUBPknPsZuWSGS6rZLfD33RlXKeAQvEsacwp3epj2IX+5jc3nfzE4jYpk5B1QlFg+qUgvdchuIW0vE1X9B0PQeaUAPFbIppo2NY3AGyEvPTsyRHSa2j3SlnJO0Woq5fgt/9/vdzUAkFhwaJsofYPsMx7DEZk4o3l+oWpfWaO/ptEKH2FJm09Vprkes3HLvhc7+03P9xIASNWltizAKvrS8Gi8DF5NNY2OJTax/4gqVu04ywoTjEobzqmrpzgNOmOr+HGA1BLaw4u9HpAoMlmZet4WtTnME8GZGU3Iz327vvAbaZfJdCNNXBhzfLvIU4njzM3/ODfT3sLQsW4dzIsy8MMVzJCnxbwCqMbU6QHQo3P9AdbUzbF5Ih8wr1OPy7OrnqZ/oz4v/5gqOWjyJ03s2HsbbM8wyPj3798SqcwLTN/dG6xJpq/"
+  "cofre": "y1ahdJgaReZBVQQnmO2G8JEtPO7qQt21y/4sn+3kXzcX/KJhnhrO066za3JRalY8zLMFnfn9ljXsZVSUkZ3je/LSlyW1ysvO8Bdy5uTQR61eafr+9+P7pE74GYpwyu43SkbnPblV0DMFWckwDcdDLoS6NF0DLjVeli/feScoPFRMkLGqYp1uFvBaYHA/bcJYJChNXYRn4XgBPlO7KEkO1JBvDBhUpO7ZzyhyuJmRT1dF4+7rjNdSwfG/cIzl42MlQwiuDbaNGXTaSLk6jrjBq871aoKQsuGuzvYU4le2LSqCDQyagV7SPcMO7FsDcUlnhu6UpaSN5guTHZruCuE1y3f1x/ZH4qdzJ83oAiGUldhdWJIBZ7b9y72JdKtDh/Y05TDGl0JUiagvN1HdqYSD4er56L3QpXsQxErVgnga2Nm3ni53QufNqm3LF2SXuU8gQFYZPMqZT22mWfA2sRhThe9sXSZONHXmOBUArQMtjTkp8lGPjq82FISg7ngAALUMF8EIKDU9R7wHduqIDOqcFlQDXNEO"
 }
