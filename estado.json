@@ -564,7 +564,9 @@
     "shp_23597035403": 1797594023.6509786,
     "shp_53750943172": 1797594623.4721434,
     "shp_21497454288": 1797594623.4721434,
-    "shp_19999844971": 1797594623.4721434
+    "shp_19999844971": 1797594623.4721434,
+    "shp_22999454687": 1797595244.1166513,
+    "shp_52607420187": 1797595244.1166513
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -572,8 +574,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Suporte Organizador Multiuso para Micro-ondas e Impressora com Alta Durabilidade": 348,
-    "Pasta térmica dmix 1g / 5g / 10g / 30g Computadores, Pc Gamer, Placas de video, ": 349,
     "Mousepad Gamer Preto Sem Desenho Extra Grande 90 X 40 Cm": 350,
     "Puff Americano WePuff em Courino Premium com Enchimento incluso, Impermeável, Sa": 351,
     "Monitor Gamer Gawfolk 32  Uhd 144hz 1ms Alto-falante Embutid Preto 127/220v": 352,
@@ -871,7 +871,9 @@
     "1/3/5 Pcs Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectiv": 646,
     "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidr": 647,
     "Jogo De Lençol Solteiro Casal Queen 400 fios 3 Peças Micro Percal Toque Macio": 648,
-    "Suporte De Parede Banheiro Caixa Organizadora De Papel Higiênico Sem Furar Pared": 649
+    "Suporte De Parede Banheiro Caixa Organizadora De Papel Higiênico Sem Furar Pared": 649,
+    "Mini Liquidificador Portátil 400ml 6 Lâminas Recarregável USB Mixer Suco Shake": 650,
+    "Escova de Limpeza Multifuncional Flexível Para Garrafas Mamadeiras Liquidificado": 651
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -895,7 +897,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 31,
+    "busca_idx": 0,
     "geral_pg": 16
   },
   "tiktok": {
@@ -937,5 +939,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "99M/A+1CZCEtY+cMqd+tT5F4gGOmbTd1rrGalOqOiwUSdsydVv97uZjGzSjdEX9edBYOpXdPemFwrRjyb0y0T7MzK9C4J4Z28JuG8+lbcX92WCkI0hBmBGqEPdF5POD4HYNHMYUvGqoATFWm7RUPgG1HTtujqIFdb05gCLhgTXBBUwccFw/udCE9GzKvaLYXpxCru3b2hauyRTLHeR6phLZGCAdpnKZPCfu/r5qhubuSCrtT/HM3sGoolY0GY7O2CdmDrv/ZmaOQJEn7SJQbLuvC4JYIV+9VlbxIdEG4TTEKPiE1R/cwGcm0WzgTvV4XJyyk4SOPaJRoX6sX8Kauj5Fb3cXVnFAbiTvW7l7OB9tANN8LDSjQlFgJvO7HU5X5Ov7gyQ/qliR+d96LQYkeXslqO7nTPR0aao4ADMROz/kFC5zVBioo0MABfOBkUduXU35X0lrp8yV/Dy7LToF5jjHqPQYHHYevr1benEi0bVnhxI+Bl/YfiXVT3S06j9PulSIBAiat0Wr7Wo801d7bvKo35rWR"
+  "cofre": "TN+bFfWtzVR8qRCHP/B3UvcGIJqCLT065/564WTBrR1+cF72QMoOFWHXeDOIR64L90h0zBATy1VsXIQANq2yxahH+d30gArELbZnQenPND3B/RCJIkljPtiPbLzRrP+ZcCH+iis9XCxEmuE9bGJ48Ly2B36TG36IVe5Lq1JCPWrXQ/gZbvhXIO8Ya1kkEcyq0C+1nZvontycQLx3tghxRlg+vkGaeWqWHmzIZsD7C9IXv40Cr7P5sZFEcRwzFCU/i15piaBvsgFwF+ty7bDGlMExHbBDGXZo5Yu8A0OEWMs6PJJamD5fLhYaB+9Ge5PkjXxnMYAEkXs6fFgUZk4dVXPUoW6x++5wloZE/LbYIXlYpmW83GBb7sOSjlZv0E9vsBoRoRKVVyTd3kOXFEdA8R0EKfhPGps9ariG0XORpyuAhlMSp9jazUK3TqwH09eZmbfmcbzX4+gA3wrhKY3FpMe5oiPF2TKUH/CmVBchxCmdIBv/WRn2N93AIpz3I1GzftID0Wn7AyzkWxSq5pIM+wwOrx8G"
 }
