@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 26
+    "vitrine_idx": 30
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -420,7 +420,16 @@
     "MLB5124789077": 1797573627.4974818,
     "MLB8133294134": 1797573627.4974818,
     "shp_58214913448": 1797573627.4974818,
-    "shp_58260597282": 1797573627.4974818
+    "shp_58260597282": 1797573627.4974818,
+    "MLB7247937800": 1797574242.1765187,
+    "MLB7734955320": 1797574242.1765187,
+    "shp_53462836946": 1797574242.1765187,
+    "shp_58255159172": 1797574242.1765187,
+    "shp_23998935659": 1797574242.1765187,
+    "shp_41365763294": 1797574242.1765187,
+    "shp_22499247158": 1797574242.1765187,
+    "shp_21198286873": 1797574242.1765187,
+    "shp_58263816716": 1797574242.1765187
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -428,11 +437,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Tripé Selfie Stick Extensível com Controle Remoto Sem Fio para Grupos de Selfies": 174,
-    "TWS Bluetooth 5.3 Fones De Ouvido Sem Fio Com Controle De Toque Fone Redução De ": 176,
-    "Fonte De Alimentacao 750w Gp750 80 Plus Bronze Gamemax Cor Preto": 177,
-    "Processador gamer Intel Core i7-9700K CM8068403874212 de 8 núcleos e 4.9GHz de f": 178,
-    "Placa-Mãe ASUS TUF GAMING A520M-PLUS II, AM4, mATX, DDR4": 179,
     "Notebook ASUS Vivobook Go 15, AMD Athlon Silver 10, 4GB RAM, 128GB SSD, Windows ": 180,
     "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Re": 181,
     "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2": 182,
@@ -727,7 +731,12 @@
     "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha": 489,
     "Monitor Curvo Gamer 27 Polegadas 144hz 1ms Com Alto-falante Preto 127/220v": 490,
     "Alexa Echo Dot 5ª Geração Som Speaker Controle Voz": 491,
-    "Notebook Intel Core i7-6500U 16GB 512GB SSD 15,6\\": 492
+    "Notebook Intel Core i7-6500U 16GB 512GB SSD 15,6\\": 492,
+    "1/2/3 Unidades Luminárias Solares Impermeáveis Prova De Chuva 100 Led Sensor Cou": 493,
+    "1 ou 2 Suporte Banheiro Plástico Para Adesivo Sem Furo Organizador Multiuso Na P": 494,
+    "Teclado Mecânico Gamer Compacto 60% 63 Teclas Switch Blue Rainbow RGB Anti-Ghost": 495,
+    "Fone De Ouvido Bluetooth Sem Fio Orelha De Gato LED Gamer Dobrável Som HD Microf": 496,
+    "Monitor LG UltraFine - Tela IPS de 27” 4K UHD , HDR10 & DCI-P3 90% , 60Hz, 5ms (": 497
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -751,8 +760,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 3,
-    "geral_pg": 2
+    "busca_idx": 6,
+    "geral_pg": 3
   },
   "tiktok": {
     "usados": {
@@ -783,5 +792,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "ww2KpY9pqPS2HGa7inGEGr86y6ZkskDSMK37a42MSjIAEL9OjTnS+vQUx+BFa+97+uMBAacFceAEr4Du1SOImGGuqmRpHrVQ8qEorOn8M1pDRLcDdRiJZFeX33b27JIjv4/xgi6eyXtiXKzmjkZdYkv72k65/+nWAeBzj1Q/oawOGi/PHG4WZD3MQB7C65mSbWPTY+hh5TvBKsqA8RNyo6YbZ3Wu1thiq+BkKYtpqPthCa86ZYbaChB56qI6/RhrUpfpxj3k3gqPhJHcQ1ooS0LlYDgnnlUgnvyiuaY4JGaXIaZx1YsZVqYziYpWCS7LI5fd4KkX0cRRywM7+NHyFAJv6/MXHD8FWSSBl6nWaoxYEf78vOVNxyy5hzlQOSuIeyP35BSE426kHEv/E3qRYy7ctJX3PCEOTbgTjGtSVqjfTRobdbFtaBB0AhhUetLN2Joqx2Zrsr52qH8FciE4jpsrR+lmgHvN6QHxp1WoBPTp3mZ9qQAtsR0aOxujlN0/FiyaGks0vXRDMAQVEkngKzpJrqIY"
+  "cofre": "HZoy8ZcHG9u7vqc577ENVPG9XAUpfWa8+kdvYjDJLUtbaONy/dl3WkfqpZ+6dZ4cB9csSzHqoVqVWo94x1jEJ1bHe53B4huV/MsN/O5LID4O6OAroSq6PpAQpODMlrH2GpNmR6HgfAf5sc0GgRgsfxy8bsrrkwPOWqgXnxS4m8V8Q1RdIajFAqMgBGPBgPqZgWbkTNCpeHB88PDowrtXVeXSU0uANSLgslibx4w7Bnko8RsnpjiqYJP7MfZaIktQhEvXqzFNyelmmYL1gRp5c5JeWS8fAzDpkVT5uEpHy845sXcP+8+hBZ0q9NSMrTb1jswQXm/OAP3KW+HqutRrgxDsNkZ3E1ZJa4WR0RrEYxR7HFVom53B+VB/3NmB9fCWEUC7cf73Tt1fYzXM61p7PneVA0jaVYa5MTVG5dJU7HbkGWx+NjDYYmpR19DSp+9glqx1NQGJUvPOOK9l4oxU8c9A0CpqsKdrlr+IDUl7ghqgdToE64Z72sH0tfL7z3WHMCx8IF8VqwelRNysut0ZLye0dFti"
 }
