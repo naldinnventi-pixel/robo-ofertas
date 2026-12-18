@@ -664,7 +664,9 @@
     "shp_23798828685": 1797622822.4421983,
     "shp_45567883841": 1797622822.4421983,
     "shp_22492844651": 1797623423.2844648,
-    "shp_23193255717": 1797624629.8651357
+    "shp_23193255717": 1797624629.8651357,
+    "shp_58200442662": 1797625220.6107402,
+    "shp_23898672363": 1797625220.6107402
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -672,8 +674,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Fone de Ouvido Sem Fio PRO5 airpods Com Cancelamento De Ruído Bluetooth Pop-Up p": 448,
-    "MousePad Grande 90x40 70x30 20x20 Desk Pad Couro Gamer Office": 449,
     "Parafusadeira Furadeira 48v Profissional 2 Baterias Sem Fio Amarelo 127/220v": 450,
     "Cooktop de Indução Philco Portátil 1 Queimador PCT10A Preto": 451,
     "Suporte de Mesa para TV e Monitor 12 A 32 POLEGADAS Ajustável Universal, Sem Fur": 452,
@@ -971,7 +971,9 @@
     "Kit 6 Potes Com Tampa e Trava 2,2L Alto Cinza Freezer E Microondas Marmitas Fitn": 746,
     "Caçador De Ovos De Micro-Ondas De Cavidade Dupla Reutilizável Microondas Antiade": 747,
     "Fones de Ouvido gamer Bluetooth Com Microfone": 748,
-    "KIT UPGRADE AMD RYZEN 5 5600GT, A520M DDR4, MEMORIA RAM DDR4, MONTADO E BIOS ATU": 750
+    "KIT UPGRADE AMD RYZEN 5 5600GT, A520M DDR4, MEMORIA RAM DDR4, MONTADO E BIOS ATU": 750,
+    "Microfone RGB Gamer Ravação de Live Jogo Condensador Podcast Alta Sensibilidade ": 751,
+    "Mousepad Ergonômico Confort Desk Pad Grande Apoio Pulso Antiderrapante Escritóri": 752
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1005,8 +1007,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 8,
-    "geral_pg": 17
+    "busca_idx": 11,
+    "geral_pg": 18
   },
   "tiktok": {
     "usados": {
@@ -1058,5 +1060,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "/uQaivJuskdKbAScWmf88aMBEkXTCxdJXb5yqIe+JFn5emrBDJViXkx1eO9Dr5CsLxh2QFT4ZO8DeB83/NhpiQQbu0ksPMEV8HxAj4BZf2Ckw8a9iDCYys9C3yTOK8N1KI5NUizopgY9WusHOdWFdl1GVYZvjeMRRYLmyucD+KxjTQxS+5sm/jqZgFyGY06suGr8RoP7yva0LX9wYU3AyYhDFHcuXoVd34z1LwBvhBW7zZ0qpToJpP1mpbNuG+mDvrjV5j5Y8hwXnC7kNk0K/pfTP5l7ljua7jEZerMcCZk6M/M9A54na1iMo0fIWgdTe+0DmbL9m6x6NXmhNGfE7/X+N5gDm+KVrFa/0qvbOsmrXDDfU/Egt2Li5Ch+70awgtlApZ54/yVM7xtyRIz4LvUmB+r8FyOWg88MpxSiw8xacD6MDdDNwG1j3tNYvySHXZFuHQ2Eg0tQiql0FaTlPlEE/laH5vxh4POqrOgm8pQpclVhHybeEAcCeC5CQ0M5zKynMFn560pjRvCb5FiFoqtQJzNm"
+  "cofre": "PS2qBgVqJupvX/+zeRCOjMOLGFDguOToCbUuUqlslnA2ES/rx/cUOJAUhytpBYrrjbZjd+ifAMUOfGS/o5dWvALnc3Mq3ufco/O4/z5QSb8yOVRdUUx8urr2LnQ2k+JiJhjk5FBgBv15i8vLs7/YmcT2MOIAmcJjEJZjSdtvDXUi9Exwxap4bnlyIeSv9rmJQO/wQ+oBlCyF30s8xa4ThSU7YWwf9/qlRCCGNX8mHS9RtoFUIwyiHXhf2xxguSCKoGh9wktOQ4QI723D/MIQyQf8rUsOofp+WR2KiqZkyeVOjzeCwZcGIEN+UiNa1/Be/s5n9xGaW0py5LWK/g47lhC7rotu98g/c4HXNeoadM+BkA9WBAuW1379kQma3ze7AG7L5DHDL1uphPfN7OjlfYK6TKIvDdQKDJaWyfDYJtN5bJIv7QxeiczjP7XWoZByhmwitQD65pLl0MHaKWUYgxZAkz/PPWG2YKQYeiDVX77PWwBKx3xkF3bAqo1zmuhM6iob3cgw8QXS3gjjCwoUjE/5iSVz"
 }
