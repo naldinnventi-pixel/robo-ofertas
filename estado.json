@@ -588,7 +588,8 @@
     "shp_22092998564": 1797598850.1685333,
     "shp_58258835199": 1797599422.1680484,
     "shp_23013528406": 1797599422.1680484,
-    "shp_20497679378": 1797599422.1680484
+    "shp_20497679378": 1797599422.1680484,
+    "shp_23698804974": 1797600022.0387833
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -596,7 +597,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Cooktop Indução 2 Bocas Panda Plus 3500W Preto Turbo Embutir Bancada Vitrocerâmi": 372,
     "Pulseira de silicone para Smartwatch 44mm 40mm 38mm 42mm cinto de borracha smart": 373,
     "HUB 7 em 1 Tipo C USB HDTV 4K 30Hz Vídeo USB 3.0 USB 2.0 SD TF Cartão Slot Leito": 374,
     "Kit Gamer Celular Mobilador Completo Teclado RGB Mouse Gamer Hub Usb C Mouse Pad": 375,
@@ -895,7 +895,8 @@
     "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab": 670,
     "Suporte Roteador Parede Sem Furo Fita 3M Organizador WiFi Universal": 671,
     "Kit Gamer Teclado Semi Mecânico Com Mouse 1200 DPI E Headset Microfone Fone Ouvi": 672,
-    "Creatina Monohidratada Pura Refil 500g Dark Lab - Creatina 100% Pura": 673
+    "Creatina Monohidratada Pura Refil 500g Dark Lab - Creatina 100% Pura": 673,
+    "Papel Fotográfico 180g Glossy A4 Brilhante à Prova D'água MASTERPRINT": 674
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -919,8 +920,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 21,
-    "geral_pg": 1
+    "busca_idx": 24,
+    "geral_pg": 2
   },
   "tiktok": {
     "usados": {
@@ -961,5 +962,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "RhqKvhWbCEhQVbQSxGCTU87JGiPzSidBuCOX9ZsSvHygMFKsWzQCCNLTWgrz57Z+z1feUemmX5fyP6vtMz0BAXkL1sSx+/eq1KDExkTPTEhBf2g1tITPnagIVAJPp2bxH7LN/bPmOZM1jyKDd21VTVqscgv0acJRORslmefv7rwzubV9BZbIfJCQwcuiQJZW85/P3ivWGsAIcem8aTdrubZOenzI9mzCzk4GShMZKeoE0qanO0k6RACvnJiIowCGWdle9K4wUYOq/DnLmQtE2of8nJlC9O+alyJNxyCrKF8njg8Ru8nftw9oaCaHVnEFI2W+NczwCHMsxiLmHBOrkAgEz4n0q7z75TBwd9lvy7z9i9LSB5ApYILPFRo765dbpsNf/F6fkpm+x4GuxYSqsR43W4KM92bBAqdQj0s8qtfOjzIW9qOCYtYuCGN1hUjJrCpmU6Q38VhPI72CRuPO0rxwkj8URMa/U7RaRBYWlDH9sFyyl3XuiGxoN3xyYQHznwXQTaeizemmMFlJvb4WrLGALEvC"
+  "cofre": "nayHXT5kR1Yj2rJT3Eacg/EYoAOA+mtgNHbLMq1LQUh4ZLmp//Hsylqu4es1Ocu0kgCYMo0TopvWq4LNznWkhccfwonGJTUgDfE+eHps6hJzSEJi9BY2424PbGLloSQxXthn2+NYvkY9h/+iLfDJmdYaj8p9LJnQW1C/EJrBXOQdBA/mLlh4WELIh5W3VoZ+FIAyqcJ3o1iXT2KRTns5dCWlWEsDv5KluWgn+nT0LjLIaDasYRGCqIt2CEOgo/kTpW9DpBpAKw5AbXtk5ZWUBOnU3YOvIkF71r1fMqmz4pywnBPIs/L42/tRCWCyHGvUPbf9mSFrnVLs8JN4IeG6qabI47SOnaG7QHSpo9mz7r6tGx1R4yYhn5vMvYx7qAAxyx1LqilJulW5limh2K70mWeuYJU62pNo6apk2YRY3iwvqMzx/Z4UWQ7zJdS5u+xN4U3R3wCeQLNxLEqKVa1sPDfGIlttSuG0eUElwJYX/q1VzBcSiHjw+tSDtmpOzLUazrOYnHYiwIo1SqZ7yGA3fwEz7/ZA"
 }
