@@ -631,7 +631,9 @@
     "shp_52307248393": 1797609630.6601746,
     "shp_58258871490": 1797610821.4298055,
     "shp_58216619570": 1797610821.4298055,
-    "shp_22194727361": 1797611427.1030602
+    "shp_22194727361": 1797611427.1030602,
+    "shp_22594276889": 1797612021.8924332,
+    "shp_20898106259": 1797612021.8924332
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -639,8 +641,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Notebook Positivo Vision C15M Minitela Celeron 8GB 128GB eMMC - Windows 11 - Tel": 415,
-    "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB02": 416,
     "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case": 417,
     "Lume&Lume Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Rob": 418,
     "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal": 419,
@@ -938,7 +938,9 @@
     "Suporte Gamer Porta Controle Videogame Para Ps4 Xbox Ps5 Fone de Ouvido Headset": 713,
     "Cadeira Gamer Ergonômica Reclinável com Apoio de Pés Ajustável e Base Giratória ": 714,
     "Microfone condensador RGB com entrada USB para fone de ouvido para transmissão a": 715,
-    "Mouse Pad Gamer Personalizado Grande RGB Anime Heróis Exclusivo 80x30cm Confortá": 716
+    "Mouse Pad Gamer Personalizado Grande RGB Anime Heróis Exclusivo 80x30cm Confortá": 716,
+    "Carregador rápido de 120W 67W com 6A USB C cabo 1M para Mi Turbo Charge Turbo Po": 717,
+    "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com f": 718
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -972,7 +974,7 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 13,
+    "busca_idx": 16,
     "geral_pg": 18
   },
   "tiktok": {
@@ -1025,5 +1027,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "NACSMiPGrWjCg4t8hXQUR/wEiPVNzAJ8tRmNGYGi7JPjv32bzKMsQp9mpaas8LRyeza66A172l1YPMEz8M9dyOehWpDg5bPjphxg8Yblv2i6X4kdeVbkbD9/J7/rGCecShyfQOjK45S3arzewrKiywha9URubd7S8SROkdIJB1EV5tk2wOeSqi5LL9vqwHmL7d2pEd5VoLpF4Gc716dJdHaNpNAWd6jnAyLt9lJuYeLR0WiHx5YFMdgmtDKCIWAvnHMutL8qnumq5CfZDbwDtvL0M2jW8blXdP6a5SgHfynZBFK0AfeK/fhgJULWY2PyZk6EBoZH6Ek+1bEHtq01yPJjcaEAng4wVLkBP/aUd2Qat97cxdGZE5N2lO0YuC2BORe8ou3AnMbittTmHs/bN/nw8r2oHGt6Ypg6h5JgAUxNhG1xk6GfoglrHWCzuaM2OuFTiMDhUwZfFe92AIjOnRxxWOQydhvA0XulDadfUwSJJeSa+maKZ9EL7+ZcvQheB7+A2UkQzAqkBgif42ZITihY8Obi"
+  "cofre": "ICz7c29ID6wBkJ9JJONDMNwizCdLE1k1yAK/eoha/46UxZ0NTvKoEXMlCuUpJ1UEJgcZmRt+H2FCeKnvZZ8UaZPdXwsKlm9QTz3sdfZuYh//yg5DAiPRw1O5DGopUEb2AfrOB+/teuxE/oW/rprYquHrRbAZz2f9fpoU85tJN6s7GZiLvHvTrJimgiyHYlxC3SOInlyU5NPrrF/tPiOeO9ljtW1duIHARo4va6MCyiY7mYqqvof7BZY1fQlWduH9WNoQ9ITk10nXEl50WWAc0SBEZ5D+yOXWCRVEY24mp1s9iHcmAoM3nrh43KGR2gbOCrJFQ5a4X8G7H79pYHtDt8QperkiSv+lGCkJk1WOPLK4uLOSlid4GSIyT77V0L0xp0kUpPILHs+5bx7v6esm4bFmCTXNAnge7JraYnvYyRd+Th7rICA59gn2RHwS8su17vq89d9BtXnmo9pIDnHcZz71ICh8CkWJNWCTkGjNsNp+dzRgfo8JZrDvQSBJPPIES6rNCsydxkeq6f6l5fsbsnlj0y1Z"
 }
