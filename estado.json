@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 38
+    "vitrine_idx": 42
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -379,7 +379,15 @@
     "shp_23195818961": 1797568220.3113654,
     "shp_20297618642": 1797568220.3113654,
     "shp_21869498082": 1797568220.3113654,
-    "shp_22794306940": 1797568220.3113654
+    "shp_22794306940": 1797568220.3113654,
+    "MLB5952993830": 1797568823.8383985,
+    "MLB6813345902": 1797568823.8383985,
+    "MLB4233861885": 1797568823.8383985,
+    "MLB8001492230": 1797568823.8383985,
+    "shp_58219901541": 1797568823.8383985,
+    "shp_58207485901": 1797568823.8383985,
+    "shp_19799200460": 1797568823.8383985,
+    "shp_22899355117": 1797568823.8383985
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -387,11 +395,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Hd Ssd Patriot Burst Pbu240gs25ssdr Pe000542 240gb Preto Cinza": 128,
-    "SSD240GB Adata 2.5 SU650 ASU650SS-240GT-R 240GB preto": 129,
-    "Monitor Viewpro MWV21 LED de 21.5\\": 131,
-    "LG UltraGear Monitor Gamer 25\\": 132,
-    "Monitor de jogos Gawfolk Curved de 27 polegadas 165 Hz, monitor de PC de 144 Hz": 133,
     "Processador Amd Ryzen 5 Pro 2400g Am4 4 Núcleos 8 Threads": 134,
     "Parafusadeira Furadeira 18v 35nm 2 Baterias E 24 Peças Amarelo 127/220v": 135,
     "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 520": 136,
@@ -686,7 +689,12 @@
     "Cadeira Gamer Ergonômica - Escritório, Casa e Universitário com Reclinação e Alt": 444,
     "Webcam Full Hd 1080p Microfone Pc Notebook Home Office": 445,
     "Kit 5 Rodízios Rodinhas Para Cadeira de Escritório Gamer Silicone Anti-risco Pin": 446,
-    "Monitor Samsung ViewFinity S5 34” UWQHD VA LS34C500GALMZD 100Hz 5(GTG) HDMI Head": 447
+    "Monitor Samsung ViewFinity S5 34” UWQHD VA LS34C500GALMZD 100Hz 5(GTG) HDMI Head": 447,
+    "Fone de Ouvido Sem Fio PRO5 airpods Com Cancelamento De Ruído Bluetooth Pop-Up p": 448,
+    "MousePad Grande 90x40 70x30 20x20 Desk Pad Couro Gamer Office": 449,
+    "Parafusadeira Furadeira 48v Profissional 2 Baterias Sem Fio Amarelo 127/220v": 450,
+    "Cooktop de Indução Philco Portátil 1 Queimador PCT10A Preto": 451,
+    "Suporte de Mesa para TV e Monitor 12 A 32 POLEGADAS Ajustável Universal, Sem Fur": 452
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -710,7 +718,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 16,
+    "busca_idx": 19,
     "geral_pg": 2
   },
   "tiktok": {
@@ -742,5 +750,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "jY0x4iUze0lKptbW1C/UQj3I/y5fQ3QskhT8k0Zv9cNhSZetCdtkzsN3s0P0rBJVYD/j/Rxe/IzjygVaUbEfEnvjANBUN3VAFHS9+LMhQsuu5fmqUFU0S7dhU2TUXy04cp8uol2cuwjPO/qx2OD6BQ7wrn9YxVxt+CjzhrvdZAoeCMsGPxpUFjLG0s5azyYHPMQtbzS6zs6b0qtF8oujrEelQSG5lS0JwbQXb3JZ492kpfeJq/JY9dkZi7UGd4fPwf7c36iRVS/HRTMgNlRY+rEOsCcT00X0TvvkKXy8idA3ApMWdVgx9E/8bvbCeW+8z5uag5enk63WPNBWvgp3QcxZ4GYaQOlrivCjp6TgNTaXstRw8eXKkvPbUYsOrLAvHopVKG1BwVqfl+DkxJO5HDQgE8tk3khoBkGM9MogDUgiHFvZ0N0fUBxYsJvRZP5Ak8R87k9sueKO2Rom1a2JG9Vaxu0aXjb1Gr4zLtJUDKUowNiGf8QzGA9FcaZRSjkP0HWdcEqe/y/JC6f2dDaSNW6QHdxf"
+  "cofre": "xHequ1bmemOz8rC/Mnk1ZSlokU41EaA6EsB/qFF96BnTmgaYOfZdm7n2l7KPt8cB5DsKTEaKjpoEWC4/AKPZejxAw75fPLb2C7zCls4ebBC+Wq4NzTVC/OXQxMu7PUIlWC0/woEDnK1zaxxloy5WAFQZzTme3a+9snajdIJJavfUpmxPX8csaQACJBaa1A5cHaYCmICmWIjlYYuEU5iV7xeGkrTm+1j9WdW8oG7fewkyvX1WoOViUrHu/JOYfi3ecu7ffFP+j1H6ZaKSF6FI9706faEVgf/jAV9gDioHy/N9PFJJ3O1AkmH3Set8G3d0cC5dV0dQ7x92SZZo9mse+jVSfPRJfZYKTmp42vG12l+kUmAIR8GR4LyVnsO96gwKrnUJWLZ6oVnZAHnGEcDyWcszoNqjZrSRvjaZ6fPlpDWy/ZwM3pk8pXnlpTKTtl4itgy8CGuKYdcwxO/bn9ynl8T26OMhojd2wSPAV9HFNtn3fX+MnZYra3VEO/8MgGLbHkrH22I08ToLfDMEnS8npjHHU88v"
 }
