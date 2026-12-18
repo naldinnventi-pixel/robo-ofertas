@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 6
+    "vitrine_idx": 10
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -322,7 +322,11 @@
     "shp_58250184742": 1797561622.9437969,
     "shp_23497579543": 1797561622.9437969,
     "shp_23694690401": 1797561622.9437969,
-    "shp_58268201508": 1797561622.9437969
+    "shp_58268201508": 1797561622.9437969,
+    "MLB4677436745": 1797562217.8500378,
+    "shp_23098686875": 1797562217.8500378,
+    "shp_58206269989": 1797562217.8500378,
+    "shp_23398892792": 1797562217.8500378
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -330,11 +334,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Fonte Gamer Rise Mode Elektra 650w Full Modular Selo Teclab Preto": 64,
-    "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6": 90,
-    "Placa De Vídeo Gigabyte Rtx 5060 Windforce Max Oc 8gb Gddr7": 66,
-    "Placa gráfica Gigabyte Radeon Rx 9050 Gaming Oc 8gb Gddr6": 67,
-    "Lavadora de Alta Pressão Compacta WAP WL 1800 1400W 1500PSI 360L/h 127V": 68,
     "Babá Eletrônica Monitor 2.4 Sem Fio Zoom Baby On Maxi Baby": 89,
     "Placa De Video Clanm Amd Radeon Rx 580 8gb Gddr5 256 Bits": 70,
     "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen": 71,
@@ -629,7 +628,12 @@
     "Fone De Ouvido Para Capacete Intercomunicador Moto Sem Fio": 389,
     "Kit Controle Remoto Compatível Samsung Smart TV com Pilhas Inclusas Pronto para ": 390,
     "Babá Eletrônica 2.8  Hd 4x Vox Zoom Sem Internet Olanenem 127/220v Branco": 391,
-    "Unidade Flash USB SD CZ50 256GB 128GB 64GB 32GB 16GB 8GB 4GB Pen Drive 2.0 Disco": 392
+    "Unidade Flash USB SD CZ50 256GB 128GB 64GB 32GB 16GB 8GB 4GB Pen Drive 2.0 Disco": 392,
+    "Amplificador de sinal Wi-Fi repetidor e roteador sem fio rede sem fio através da": 393,
+    "Antena Digital Interna Amplificada HD Portátil Cabo 5 Metros Sinal TV Digital Al": 394,
+    "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha": 395,
+    "Placa De Vídeo Rx 580 8gb Gddr5 Com Hdmi E Display Port": 396,
+    "Parafusadeira Furadeira Portátil Brushless 2 Baterias 16.8v": 397
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -653,7 +657,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 26
+    "busca_idx": 29
   },
   "tiktok": {
     "usados": {
@@ -684,5 +688,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "wE1akb0bs2lGXMtOipmlqx/2pZtVISGO7xhSV4xRHdZCjxUCIKLrBpVqw2z4Gy4Im0ehBRzMw4RfzYBqUd0rGZtegoo58+KJSwC/4Rhw6yeSIhTENXdwT+qR43q29BDJr49FnDGmPZco96h/9hDLMmUUFtQtTmwpcyQnnpKjHXZTN8T2udrSh/V+zWZNAEN/IU2UTs4FblPApC7Gb0jAq1J3l1xOWZ8KfitCbYvwBl+BzrZrzqnFGHWbxAKy72N7RNmno2ZN8m+dsDVEKLYikllK4tfi5GEvytMzh4CWJaO40CZyPCTPwyAu0CYICeanHSJqvBcKSV9eESBAsDk/1jUVFDKQlPrGyWVTNYb8CUSBEiw9Ugxszw6E4Fi5MIhDg4IHZu1ZKMd/q9X1TU2cM53rTHvu1Fk+YLsj3gpn8sw0RhKUxEu21yVNIVmuoaQf9oOLodXP5IYtGSL67FqBsABoEuRQ3e7d6pgo1pTqC6NBH/MyR4PdhUrhlnlB7R4JdHQzpY8FSC61VCnga+e7QegvQub/"
+  "cofre": "9Ey2rIQkCAKzlVC0NcOUtcjbHa4A797/EAZDL7k/+lU3zSNW4HUzn481uTqMYlpdRdk8QWPYgD54gg25ZvZd7QOZ27IF77FjsZsaB8ucezvp8JTAkvyQj9UZdZsnUTJ9Y9y4HP3x0F0kRIEfy3nyIqp4OfZqso/Gi+FhLeIEKUnt/6pMK5o52S4CaunVYbQmvANzamg/nIz1RnLz2xzm9SO4DPfziEUHifvtISzFUp/FdVj45oM84NPzxEyOlrHjubAbR9ntUwg7xOGseRVaj9lT86G57qYfYNf2nwPgJERDcVrfAwwuHyehn41jw1sQQjEKw8bC9oreEg43qeyOEDyvvlUFIHKxxOX3g8zQY0UpRDfSwkSzTpHntqqX9O6gk0W8s8K1yRdm7qlsyafxZDnymolkWjUMaQkLFvdwNPGVLAe9RHGvpA0wI/4WROOJc5XxEmn6Ck6/mkxcYJbzHL9uC21NAOGOOuZwahkTxfwdiWEGvrcxJfzdQP1sKsS8QSyEQDCAIY6LscQJohkTGJ9m+LPw"
 }
