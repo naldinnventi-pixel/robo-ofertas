@@ -22,6 +22,16 @@ class MoneyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             ratec_editor.render_offer({"price": "10,00"}, "unused.mp4")
 
+    def test_accepts_existing_tiktok_offer_field_names(self):
+        with patch("ratec_editor._download", return_value=None), patch(
+            "ratec_editor._ffmpeg", side_effect=RuntimeError("render reached")
+        ):
+            with self.assertRaisesRegex(RuntimeError, "render reached"):
+                ratec_editor.render_offer(
+                    {"titulo": "Oferta do bot", "preco": 49.90, "imagem": "https://example.com/p.jpg"},
+                    "unused.mp4",
+                )
+
 
 class LayoutTests(unittest.TestCase):
     def test_wrapping_obeys_max_lines(self):
