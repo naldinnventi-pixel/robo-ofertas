@@ -46,3 +46,24 @@ A escolha e instalação do modelo Piper não são automatizadas nesta versão. 
 - A etapa atual reutiliza quatro cenas com movimento independente do produto e aceita filmagem real nas duas primeiras. Variedade de layouts, efeitos multicamada, animação de texto e legendas sincronizadas são evoluções separadas, guiada pelos dados de desempenho das próprias contas.
 
 Considere uma tarefa do Windows apenas depois de validar a saída com ofertas reais. Não rode a rotina de publicação durante testes.
+
+## Diagnóstico do computador antes de homologar
+
+Com o ambiente virtual instalado, abra o PowerShell na pasta do projeto:
+
+    .\.venv-ratec\Scripts\python.exe ratec_local_check.py --modo tom
+
+O diagnóstico gera uma imagem sintética e um tom de teste, renderiza e mistura o MP4
+e verifica resolução 1080 × 1920, 30 FPS, H.264/AAC e decodificação integral.
+O arquivo temporário é removido ao final; o relatório JSON não contém caminhos
+privados, dados de ofertas, tokens ou informações de contas. Código de saída 0
+indica sucesso; 2 indica que a homologação local ainda não passou.
+
+O teste com tom **não** homologa narração em português. Para validar uma voz SAPI
+portuguesa já instalada no próprio Windows:
+
+    .\.venv-ratec\Scripts\python.exe ratec_local_check.py --modo sapi
+
+Para validar uma instalação Piper existente, use `--modo piper --piper-exe caminho-do-executavel --piper-modelo caminho-do-modelo.onnx`. Verifique a licença e o idioma do modelo antes de testar. O diagnóstico não instala vozes nem serviços.
+
+Nenhum desses comandos agenda ou publica vídeos.
