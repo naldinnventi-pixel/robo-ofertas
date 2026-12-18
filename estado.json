@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 11
+    "vitrine_idx": 15
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -501,7 +501,10 @@
     "shp_22298339687": 1797583221.1404982,
     "shp_56855656714": 1797583221.1404982,
     "shp_58258082046": 1797583221.1404982,
-    "shp_58213795337": 1797583221.1404982
+    "shp_58213795337": 1797583221.1404982,
+    "MLB6534762404": 1797583821.2603173,
+    "shp_22094777873": 1797583821.2603173,
+    "shp_23294318253": 1797583821.2603173
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -509,11 +512,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Placa Captura Video 4k Hdmi Usb 3.0": 273,
-    "Controle joystick sem fio Playstation Dualshock PS4": 274,
-    "Smartwatch MINI 38MM PRO Com monitor De Frequência Cardíaca Do Computador São Pa": 275,
-    "Monitor Gawfolk 32  4k Uhd 60hz 100% Srgb Sem Flicker Preto 127/220v": 276,
-    "Computador Completo I5 16gb Ssd 512gb Mon 21,5 Strong Tech": 277,
     "Luminária De Led Sobrepor Bastão Recarregável Sem Fio Com Suporte Magnético E To": 278,
     "Robô aspirador Agratto Praticci AAR01I-04 preto": 279,
     "Fone Pro Sem Fio Som HiFi 8D Pop-Up Automático Toque Inteligente Bateria 5–7h Bl": 280,
@@ -808,7 +806,12 @@
     "Mouse Gamer Wireless com Conexão 2.4GHz Estável": 569,
     "Panela De Pressão Elétrica Digital 6l, Fmaxx, Inox 1000w": 570,
     "Calça Jeans Baggy Masculina Balão Larga Carpenter Streetwear Skatista Wide Leg P": 571,
-    "Dissipador de Calor Para SSD NVME e Vídeo Game com Thermal Pad": 572
+    "Dissipador de Calor Para SSD NVME e Vídeo Game com Thermal Pad": 572,
+    "Jogo de Lençol Solteiro 2 Pç Casal 3 Pç Queen 3 Pç 400 fios Ponto Palito Micro P": 573,
+    "Fritadeira Air Fryer Dako Digital 6 Litros 360° 4 Em 1 Cor Preto": 574,
+    "Headset Fone Gamer Led RGB com microfone USB e P2 Para PC Computador Headphone V": 575,
+    "[Fone de Ouvido Sem Fio Bluetooth 5.3 Alta Qualidade Compatível com Android e iP": 576,
+    "Memória DDR4 Spectrum Blitz, 16GB, 3200MHz, Preto, ST-RM-BZ16G32C16WD4": 577
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -832,7 +835,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 8,
+    "busca_idx": 11,
     "geral_pg": 7
   },
   "tiktok": {
@@ -864,5 +867,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "TnuATaDaLFtfjnbBeryvRRhUCO09tc7CYc8aejZue6L6FsEDiohSK7kgB9T1SOOAsmg3jn/qnda1q4UVotBs1HA3vgqMHwlqBzqEGzZlYkbAQlXRTyEac+JI8nCWINXjjVepyrKhI2V2xAUsTXbLCKaudmTwNEtkj7nGZpeLztoYmnajti23+6XEH9O8dIlVYx2oPv5dRKehXp8lFYpe2jn3zb6I+6ByJsdxbvbqFZ1QdrWktXlHIUrtlyWKdrPAU67LQ9e7nsHnP3qd3Un90R4q2nEI1R3b5ltvgovo57RXFnKyxcOSaK73Bx+fN7dBlRpK+PGzjPKsK+nqvue+SYh60K6+Iu9euJGyQEVpgvPrzxOe2zlrlaUd8IbMXQLUcnlmxchtnXmaFlsdGAyh6/3GyUmj+8LUwk9CpsmNg0seX+JHMOCBM2B3JGllUCA3Lak0TUPXZ0dnO3IWDlrl5FxnVEx2wIKQxWJ5W+Rhy1U0FlzRUCcRX11vyQlEGsmMETcNaekXZjSRdPzJyKavFgKYJ+AP"
+  "cofre": "zpwlVB8ocUn2nCQ81KPg7WcEsq4Nj+3//k5P88rUjbpry9YtyrIV78Li4XGukSvmmccQJ1ufr7EKTRvWU7p0WyUECHI335Xy50Pm7yjHza6eZBUsbcZQVWMkK3jbXor3aAmtZ4JZWkWmSG5wN1zyoT+tCDyVNT0p3svwAWMRc70LP9r5ggUktmMh5+FcmU3PG1FCxAI7O8utXg2757ZHMPxNgp7BCR2yrl6PDEnVMiFGtKF7xZLfeF4K+B/6R7CjCjPJsx/CY4ZL8iAei8+NdmgbD2du5tKoLCVlCJkMBmWG9Fw4gaqmC19c12ofYnLuZxkCBqPIKPvd8j2s7ORG+WleNOmaJDYRGwrD4ctkyfuExNbE88n27hKfdVHSvmfrjvzoKIT18t19FOIYNSezzNBB2TxEHccceg0do4Rnnv6CPQwZ6iV98kuXxTJy+ClorpxiWpzYHzUi8+SYFAtola006MLJcawDklkSakFss3C4PiJ7O+d3ryIHB0eZaAJFQStWZvr19lfzWJCDEpesdPucFX+m"
 }
