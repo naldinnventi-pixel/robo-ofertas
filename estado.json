@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 38
+    "vitrine_idx": 42
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -443,7 +443,14 @@
     "shp_23398082837": 1797576022.3831282,
     "shp_22194344661": 1797576022.3831282,
     "shp_22198792838": 1797576022.3831282,
-    "shp_23299516645": 1797576022.3831282
+    "shp_23299516645": 1797576022.3831282,
+    "MLB5026511376": 1797576622.1213026,
+    "MLB6684836504": 1797576622.1213026,
+    "MLB4141843743": 1797576622.1213026,
+    "shp_48717947960": 1797576622.1213026,
+    "shp_22397182247": 1797576622.1213026,
+    "shp_44213872297": 1797576622.1213026,
+    "shp_21098294107": 1797576622.1213026
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -451,11 +458,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "HUB 3.0 De Porta USB Tipo C 8 Em 1 RJ45 Adaptador HDMI Para Laptop Adequado Lapt": 195,
-    "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto": 196,
-    "SSD SATA III 2.5'' 240Gb Leitura 500mb/s Para Notebook E Pc Go! Memory G-240": 197,
-    "OPL Pendrive 32 ou 64gb + Memory Card GAMEFLIX | Compatível PS2 Slim e Fat": 198,
-    "Teclado e mouse sem fio—Compatível com tablet，Notebook e celular, Recarregável e": 199,
     "Ssd 120 Gb Omnixor Disco Sólido Interno 2.5 Sata3 Hd Preto Pc Notebook Computado": 200,
     "Pen Drive Tipo c/Micro OTG 64GB 128GB 256GB 2TB USB2.0 512GB 1TB PenDrive Armaze": 201,
     "Monitor 22 Polegadas C/ Som E Câmera Integrados, Full Hd Preto 127/220v": 202,
@@ -750,7 +752,12 @@
     "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quar": 509,
     "Placa De Vídeo AITEK RX 580 2048SP 8GB GDDR5 256 Bits PCIe 3.0 Recondicionada 6 ": 510,
     "Pasta Térmica Prata Gd900 - 4,8W/MK Original - Computadores Videogame Placas de ": 511,
-    "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie ": 512
+    "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie ": 512,
+    "Kit 4 Capas de Almofada 40x40 Suede Luxo Decorativa para Sofá Sala Quarto Macia ": 513,
+    "Microfone Celular Lapela Sem Fio Iphone Profissional Karaokê1/ 2 Microfone Para": 514,
+    "Cooktop de Indução Britânia Portátil Painel Touch BCTE10A 127V": 515,
+    "Cadeira Gamer Reclinável com Almofadas de Apoio Lombar e Cervical Altura Ajustáv": 516,
+    "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequa": 517
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -774,7 +781,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 12,
+    "busca_idx": 15,
     "geral_pg": 3
   },
   "tiktok": {
@@ -806,5 +813,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "cgXpBs9rFerscnygaUKbK+tWucm7HnwAyYKUewIHEut0B31P5nxbVaQROjRLzgG0vf02QoB8GcsJtMEi9P2EmRxIsslhxnpVEZGzwwVy3WvQHZVMAsuiAc1GCDU35kMvuNqxw1ee+D1vAruBhcfdgSUxKgTKejiYGxCel73jWpPJxU2rqzTamoi1jM+KAYSt/DccfNPcMxiCi0p7yB695/xvJWYnxzk/HVIki8DL3CEbThNgZEpo0uIE/u3BqBGF3gZ3wtA/cKXzhymo0VoI4/zrmjS1NhBETEmOl9hezD4YQ/9lNRY10QvlZsXRFuGW61DOg0ucJV1B8XfNs5Fp2cCgxh6vtNzNLE+APqChQQQV/dladYQhDW6vp8tTcae6xa1m0xlAyZIfzWiyZmPKB8m12soZyF4gddDX6YdzEZdMHYo4+PV9HBPni0A1VdnTfS//vPEA8nWgnJpBwJAwcmYb0ILqO8qSa4qVNicol9+Ri4wntkwHJNEpcGrQw2melporyjCUouTUfRRfph+OvUg2J6RF"
+  "cofre": "hUvKbUS+8CF34cttnHefevOePzGvjjaagjgAP28Jd67YiFo8Xx8VTtcPMHuzxUTOts9sTqqw7t7is3UFgQGKE2rTvd7zixerXt7wFcphBbMOtnvdINuUxq20o8/OTEpXN5ATY/jqhzIF4tsUE/SQFHHm0fIbDLlWevMYATgJAi85ksvvjOGJWm/Vb23kyFpwk/O8TctQFTaT3ebbj1ORM7x5tAN7dwYwlW4qZe5dAhmBlJmXbuLeOz1/vp3XlfJ+b8TwkV/j6KWjERCZqhAnLKl2+6yyFQDALajqFgjileDeahbDnilo5ehQrzC/g1cn7SHVNWMk40z4k8wZkpGgDd2BTlAdix626RorLEbf/pqTQdszqMpwW+Ftto8yw/eyj8QQB1mxaEz75xmdRh0KJABlilzfmcJl/g4wgonoKCW8s7fYkRZ13OErtEoBotvKb6H/QIAyL7e9yeYGoOHbwBIHgJDYmgA/glZbTlCVldSwcB3tFVCEQ2Uh9g0wJFmZu16JoG6PM9F61Z/PsZDTYXqKvNBX"
 }
