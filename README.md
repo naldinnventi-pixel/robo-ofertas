@@ -19,6 +19,9 @@ O módulo ratec_editor.py gera vídeos verticais 1080 × 1920, com quatro cenas,
 
 Guia: [RATEC_EDITOR.md](RATEC_EDITOR.md).
 
+### Produção audiovisual no próprio computador
+Use o worker ratec_local.py para renderizar com imagem local, narração em português (Windows/Piper ou gravação) e trilha opcional. Confira [RATEC_LOCAL.md](RATEC_LOCAL.md). O worker não publica.
+
 ### Análise editorial gratuita
 O módulo ratec_analytics.py lê as métricas TikTok existentes e gera um relatório Markdown local. É somente leitura e não faz chamadas de rede.
 

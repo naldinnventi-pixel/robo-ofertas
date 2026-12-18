@@ -29,3 +29,5 @@ temp/
 midia/tiktok.mp4
 midia/nativo.mp4
 midia/whatsapp_cartaz.jpg
+# Local renderer dependencies and private media
+.venv-ratec/

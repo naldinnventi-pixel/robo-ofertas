@@ -1,6 +1,6 @@
 """Editor audiovisual local do RATEC AI HUB. Renderiza, mas nunca publica nem altera estado."""
 from __future__ import annotations
-import argparse, io, ipaddress, json, math, os, shutil, socket, subprocess, tempfile, urllib.error, urllib.parse, urllib.request
+import argparse, io, ipaddress, json, math, os, re, shutil, socket, subprocess, tempfile, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 from typing import Any
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
@@ -91,11 +91,16 @@ def _background(accent=C["cyan"]):
     d.ellipse((W - 520, 100, W + 220, 850), fill=(*accent, 65))
     d.ellipse((-420, 1120, 360, 1900), fill=(*C["green"], 25))
     img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(115)))
-    d = ImageDraw.Draw(img)
+    # Desenhar linhas em camada transparente e compor de verdade: converter RGBA
+    # direto para RGB descartava o alfa e deixava a grade quase branca.
+    grid = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(grid)
     for y in range(100, H, 110):
-        d.line((0, y, W, y), fill=(255, 255, 255, 9), width=1)
+        d.line((0, y, W, y), fill=(255, 255, 255, 12), width=1)
     for x in range(50, W, 110):
-        d.line((x, 0, x, H), fill=(255, 255, 255, 7), width=1)
+        d.line((x, 0, x, H), fill=(255, 255, 255, 10), width=1)
+    img.alpha_composite(grid)
+    d = ImageDraw.Draw(img)
     d.text((70, 52), "RATEC PROMOS", font=font(32, "black"), fill=C["white"])
     d.rounded_rectangle((70, 105, 300, 115), radius=5, fill=accent)
     return img.convert("RGB")
@@ -150,6 +155,22 @@ def _download(url):
         return None
 
 
+def _local_photo(path):
+    """Leitura explícita de um arquivo local escolhido pelo operador do renderizador."""
+    path = Path(path).expanduser().resolve()
+    if not path.is_file() or path.stat().st_size > MAX_IMAGE_BYTES:
+        raise ValueError("Imagem local ausente ou maior que 12 MB.")
+    try:
+        with Image.open(path) as im:
+            im.verify()
+        with Image.open(path) as im:
+            result = ImageOps.exif_transpose(im).convert("RGB")
+            result.thumbnail((820, 760), Image.Resampling.LANCZOS)
+            return result.copy()
+    except (OSError, ValueError) as exc:
+        raise ValueError("Imagem local inválida.") from exc
+
+
 def _product_card(photo):
     card = Image.new("RGB", (900, 820), (248, 250, 253))
     if photo is None:
@@ -199,14 +220,13 @@ def _value_scene(title, discount, store):
     d = ImageDraw.Draw(img)
     _pill(d, "VALE CONFERIR", 250, (155, 118, 255), C["white"])
     _center(d, title, 510, 74, C["white"], "black", 900, 3, 2)
-    for i, label in enumerate(("Preço e condições podem mudar", "Confira avaliações e detalhes",
-                               "Compare antes de comprar")):
-        y = 1040 + i * 190
-        d.rounded_rectangle((90, y, 990, y+150), radius=28, fill=C["panel"], outline=(76, 92, 130), width=2)
-        d.text((135, y+40), f"0{i+1}", font=font(52, "black"), fill=C["cyan"])
-        d.text((260, y+52), label, font=font(32), fill=C["white"])
-    _center(d, f"{discount}% de desconto anunciado" if discount else f"Confira na {store}",
-            1650, 38, C["muted"], "semi", 900, 1)
+    d.rounded_rectangle((100, 1010, 980, 1450), radius=36, fill=C["panel"], outline=(76, 92, 130), width=3)
+    if discount:
+        _center(d, f"{discount}% OFF", 1080, 108, C["green"], "black", 820, 1, 2)
+        _center(d, f"Oferta na {store}", 1250, 46, C["white"], "semi", 790, 2)
+    else:
+        _center(d, f"Oferta na {store}", 1110, 64, C["white"], "black", 790, 2)
+    _center(d, "Confira preço e disponibilidade", 1540, 42, C["muted"], "semi", 900, 2)
     return img
 
 
@@ -216,7 +236,7 @@ def _cta_scene(store, cta):
     _pill(d, "CURTIU O ACHADO?", 280, C["green"])
     _center(d, cta, 570, 88, C["white"], "black", 900, 3, 2)
     d.rounded_rectangle((100, 1100, 980, 1320), radius=42, fill=C["panel"], outline=C["green"], width=4)
-    _center(d, f"LINK NO {store}".strip().upper(), 1170, 50, C["green"], "black", 820, 2)
+    _center(d, "VER OFERTA NO GRUPO", 1170, 50, C["green"], "black", 820, 2)
     _center(d, "Siga a RATEC PROMOS para mais achados", 1500, 38, C["muted"], "bold", 900, 1)
     _center(d, "OFERTAS • TECNOLOGIA • OPORTUNIDADES", 1650, 28, C["white"], "medium", 1000, 1)
     return img
@@ -233,16 +253,37 @@ def _ffmpeg():
         raise RuntimeError("FFmpeg não encontrado. Instale FFmpeg ou imageio-ffmpeg.") from exc
 
 
-def _clip(ffmpeg, image_path, clip_path, seconds, zoom):
+def _clip(ffmpeg, image_path, clip_path, seconds, zoom, *, card_region=None, footage=None):
     frames = max(1, round(seconds * FPS))
-    step = (zoom - 1) / frames
-    vf = (f"zoompan=z='min(zoom+{step:.8f},{zoom:.4f})':"
-          f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
-          f"d={frames}:s={W}x{H}:fps={FPS},format=yuv420p")
     cmd = [ffmpeg, "-y", "-hide_banner", "-loglevel", "error", "-loop", "1",
-           "-framerate", str(FPS), "-i", str(image_path), "-vf", vf, "-frames:v", str(frames),
-           "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
-           "-pix_fmt", "yuv420p", str(clip_path)]
+           "-framerate", str(FPS), "-i", str(image_path)]
+    if card_region:
+        # Textos e logotipo permanecem legíveis; apenas a mídia do produto se move.
+        x, y, cw, ch = card_region
+        if footage:
+            cmd += ["-stream_loop", "-1", "-i", str(footage)]
+            filters = (f"[0:v]fps={FPS},setsar=1[base];"
+                       f"[1:v]fps={FPS},scale={cw}:{ch}:force_original_aspect_ratio=decrease:force_divisible_by=2,"
+                       f"pad={cw}:{ch}:(ow-iw)/2:(oh-ih)/2:color=0xF8FAFD,setsar=1[media];"
+                       f"[base][media]overlay={x}:{y}:shortest=1,format=yuv420p[out]")
+        else:
+            zoom_card = min(zoom, 1.055)
+            step = (zoom_card - 1) / frames
+            filters = (f"[0:v]split[base][source];[source]crop={cw}:{ch}:{x}:{y},"
+                       f"zoompan=z='min(zoom+{step:.8f},{zoom_card:.4f})':"
+                       f"x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={frames}:s={cw}x{ch}:fps={FPS},setsar=1[media];"
+                       f"[base][media]overlay={x}:{y}:shortest=1,format=yuv420p[out]")
+        cmd += ["-filter_complex", filters, "-map", "[out]"]
+    else:
+        # Nas demais cenas, não aproximar a tela a ponto de recortar textos/CTA.
+        safe_zoom = min(zoom, 1.035)
+        step = (safe_zoom - 1) / frames
+        vf = (f"zoompan=z='min(zoom+{step:.8f},{safe_zoom:.4f})':"
+              f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+              f"d={frames}:s={W}x{H}:fps={FPS},format=yuv420p")
+        cmd += ["-vf", vf]
+    cmd += ["-frames:v", str(frames), "-an", "-c:v", "libx264", "-preset", "veryfast",
+            "-crf", "19", "-pix_fmt", "yuv420p", str(clip_path)]
     subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=240)
 
 
@@ -257,7 +298,8 @@ STYLE_PRESETS = {
 
 
 def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | None = None,
-                 style: str | None = None) -> Path:
+                 style: str | None = None, *, photo_path: str | Path | None = None,
+                 min_duration: float | None = None, footage_path: str | Path | None = None) -> Path:
     if not isinstance(data, dict):
         raise TypeError("A entrada precisa ser um objeto JSON.")
     title = str(data.get("title") or data.get("titulo") or "").strip()
@@ -267,18 +309,31 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
     if not price:
         raise ValueError("Informe um preço válido em price/preco_por.")
     old = money(data.get("old_price", data.get("preco_de")))
-    discount = str(data.get("discount") or data.get("desconto") or "").strip()
+    raw_discount = str(data.get("discount") or data.get("desconto") or "").strip()
+    valid_discount = re.fullmatch(r"([1-9][0-9]?)\s*%?", raw_discount)
+    discount = valid_discount.group(1) if valid_discount else ""
     store = str(data.get("store") or data.get("loja") or "loja parceira").strip()
     cta = str(data.get("cta") or "O link está no grupo. Confira as condições!")
     selected_style = style or str(data.get("style") or "standard").strip().lower()
     if selected_style not in STYLE_PRESETS:
         raise ValueError(f"Estilo inválido: {selected_style}. Use standard, impact ou calm.")
     preset = STYLE_PRESETS[selected_style]
-    photo = _download(data.get("image_url") or data.get("imagem_url") or data.get("imagem"))
-    scenes = [(_intro(title, store, photo), preset["durations"][0], preset["zooms"][0]),
-              (_price_scene(title, price, old, discount, photo), preset["durations"][1], preset["zooms"][1]),
-              (_value_scene(title, discount, store), preset["durations"][2], preset["zooms"][2]),
-              (_cta_scene(store, cta), preset["durations"][3], preset["zooms"][3])]
+    footage = Path(footage_path).expanduser().resolve() if footage_path else None
+    if footage and not footage.is_file():
+        raise ValueError("Clipe local não encontrado.")
+    photo = _local_photo(photo_path) if photo_path else _download(data.get("image_url") or data.get("imagem_url") or data.get("imagem"))
+    durations = preset["durations"]
+    if min_duration is not None:
+        if not math.isfinite(min_duration) or not 0 < min_duration <= 30:
+            raise ValueError("Duração mínima deve estar entre 0 e 30 segundos.")
+        needed = min_duration + preset["transition"] * 3
+        if sum(durations) < needed:
+            scale = needed / sum(durations)
+            durations = tuple(math.ceil(d * scale * FPS) / FPS for d in durations)
+    scenes = [(_intro(title, store, photo), durations[0], preset["zooms"][0]),
+              (_price_scene(title, price, old, discount, photo), durations[1], preset["zooms"][1]),
+              (_value_scene(title, discount, store), durations[2], preset["zooms"][2]),
+              (_cta_scene(store, cta), durations[3], preset["zooms"][3])]
     target = Path(output).expanduser().resolve()
     target.parent.mkdir(parents=True, exist_ok=True)
     ffmpeg = _ffmpeg()
@@ -288,12 +343,14 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
         for i, (scene, seconds, zoom) in enumerate(scenes):
             png, mp4 = work / f"scene_{i}.png", work / f"clip_{i}.mp4"
             scene.save(png, format="PNG", optimize=True)
-            _clip(ffmpeg, png, mp4, seconds, zoom)
+            card = ((90, 770, 900, 820), (90, 590, 900, 820))[i] if i < 2 else None
+            _clip(ffmpeg, png, mp4, seconds, zoom, card_region=card, footage=footage if card else None)
             clips.append(mp4)
         temp_output = work / "final.mp4"
         transition = preset["transition"]
         total = sum(item[1] for item in scenes) - transition * (len(clips) - 1)
-        filters = [f"[{i}:v]settb=AVTB,setpts=PTS-STARTPTS[v{i}]" for i in range(len(clips))]
+        # FFmpeg 7.x: setpts antes de fps preserva a taxa constante exigida por xfade.
+        filters = [f"[{i}:v]setpts=PTS-STARTPTS,fps={FPS},settb=AVTB[v{i}]" for i in range(len(clips))]
         previous = "[v0]"
         elapsed = scenes[0][1]
         transition_types = preset["effects"]
@@ -302,7 +359,7 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
             label = f"[x{i}]"
             effect = transition_types[(i - 1) % len(transition_types)]
             filters.append(
-                f"{previous}[v{i}]xfade=transition={effect}:duration={transition:.2f}:offset={offset:.2f}{label}"
+                f"{previous}[v{i}]xfade=transition={effect}:duration={transition:.2f}:offset={offset:.2f},fps={FPS},settb=AVTB{label}"
             )
             previous = label
             elapsed += scenes[i][1] - transition

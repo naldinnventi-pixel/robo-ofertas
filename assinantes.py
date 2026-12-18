@@ -12,7 +12,7 @@ MAX_TERMO = 64
 MAX_PENDENTES = 5000
 PRAZO_ALERTA = 48 * 3600
 MAX_POR_RODADA = 250
-COMANDOS = {"/start", "/alertas", "/meusalertas", "/seguir", "/produto",
+COMANDOS = {"/alertas", "/meusalertas", "/seguir", "/produto",
             "/remover", "/parar", "/stop", "/som", "/silenciar"}
 
 

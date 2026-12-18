@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "ratec_editor.py"
+      - "ratec_local.py"
+      - "tools/narrar_windows.ps1"
       - "ratec_analytics.py"
       - "assinantes.py"
       - "bot.py"
@@ -16,6 +18,8 @@ on:
     branches: ["feature/ratec-ai-hub-foundation"]
     paths:
       - "ratec_editor.py"
+      - "ratec_local.py"
+      - "tools/narrar_windows.ps1"
       - "ratec_analytics.py"
       - "assinantes.py"
       - "bot.py"
@@ -37,7 +41,11 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar dependências gratuitas
-        run: python -m pip install "Pillow>=10,<13" imageio-ffmpeg
+        run: |
+          python -m pip install "Pillow>=10,<13" imageio-ffmpeg
+          if ! command -v ffmpeg || ! command -v ffprobe; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
       - name: Testes unitários e renderização de prévia
         env:
           RATEC_SMOKE_OUTPUT: artifacts/ratec_editor_preview.mp4
@@ -50,4 +58,4 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Verificar sintaxe
-        run: python -m py_compile ratec_editor.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py
+        run: python -m py_compile ratec_editor.py ratec_local.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py tests/test_ratec_local.py
