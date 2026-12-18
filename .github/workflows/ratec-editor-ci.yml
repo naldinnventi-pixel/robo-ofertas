@@ -12,6 +12,7 @@ on:
     branches: ["feature/ratec-ai-hub-foundation"]
     paths:
       - "ratec_editor.py"
+      - "ratec_analytics.py"
       - "tests/**"
       - ".github/workflows/ratec-editor-ci.yml"
   workflow_dispatch:
