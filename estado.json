@@ -682,7 +682,9 @@
     "shp_22297445792": 1797630023.1585119,
     "shp_11449531351": 1797630023.1585119,
     "shp_51905027232": 1797630023.1585119,
-    "shp_58254652098": 1797630622.8710856
+    "shp_58254652098": 1797630622.8710856,
+    "shp_22398929983": 1797631825.7524993,
+    "shp_58250941930": 1797631825.7524993
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -690,8 +692,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Mochila Bolsa Reforçada Notebook Resistente Trabalho Faculdade Coreana": 466,
-    "Smartwatch D20 relógio Colocar foto com tela hd y68 bluetooth com lembrete chama": 467,
     "Furadeira Parafusadeira Elétrica 26v Sem Fio 2 Baterias 35nm 3/8 10mm Com Maleta": 468,
     "Fone De Ouvido Capacete Bluetooth Moto Comunicador Sem Fio Lançamento Com Visor ": 469,
     "Kit Setup Gamer Completo Teclado Uma Mão Mouse Gamer LED RGB Mousepad 30x90cm Hu": 470,
@@ -989,7 +989,9 @@
     "Tapete Sala 2,00 x 2,50 / 2,00 x 1,50 / 1,00 x 1,50 / 2,00 x 0,60 / 1,00 x 0,60 ": 765,
     "Teclado Gamer Semi Mecânico Com Fio 104 Teclas LED Colorido À Prova D'água Gamer": 766,
     "Cortina Premium De Porta Divisão De Ambientes Decoração Sala, Quarto e Sala": 767,
-    "Mouse Gamer Laser 3200dpi 1400dpi Led Rgb Usb 7 Botões Fio USB 7D Extreme 7 Core": 768
+    "Mouse Gamer Laser 3200dpi 1400dpi Led Rgb Usb 7 Botões Fio USB 7D Extreme 7 Core": 768,
+    "Webcam Câmera Computador Full HD 1080x1920p 2MP USB Plug Play Microfone Embutido": 769,
+    "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodi": 770
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1023,17 +1025,18 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 7,
-    "geral_pg": 8
+    "busca_idx": 10,
+    "geral_pg": 9
   },
   "tiktok": {
     "usados": {
       "shp_19651910894": 1797544892.3958874,
       "shp_22794156375": 1797552094.1333709,
       "shp_58267928915": 1797588170.1959507,
-      "shp_23494413505": 1797606143.831191
+      "shp_23494413505": 1797606143.831191,
+      "shp_58204629642": 1797631933.89895
     },
-    "busca_idx": 12,
+    "busca_idx": 15,
     "posts": [
       {
         "quando": 1797544892.3958678,
@@ -1048,7 +1051,8 @@
         "cat": "eletronicos",
         "gancho": 3,
         "pid": "shp_22794156375",
-        "titulo": "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carrega"
+        "titulo": "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carrega",
+        "video_id": "7720665883516980488"
       },
       {
         "quando": 1797588168.259667,
@@ -1065,16 +1069,25 @@
         "pid": "shp_23494413505",
         "titulo": "Microfone Gamer Condensador Podcast Alta Sensibilidade Rgb Microfones e Gravador",
         "publish_id": "v_inbox_file~v2.7720659552018122753"
+      },
+      {
+        "quando": 1797631931.448931,
+        "cat": "perifericos",
+        "gancho": 5,
+        "pid": "shp_58204629642",
+        "titulo": "Teclado Mecânico Gamer Red Switch Rayder RGB 60% Compacto Profissional ABNT2 Ori",
+        "publish_id": "v_inbox_file~v2.7720769877560297490"
       }
     ],
     "feitos": [
       "2026-12-17 19",
       "2026-12-17 21",
       "2026-12-18 7",
-      "2026-12-18 12"
+      "2026-12-18 12",
+      "2026-12-18 19"
     ],
-    "expira": 1797613037.588442,
+    "expira": 1797638815.7151856,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "tTD8/nZfpda374lWKMTaIeHCzBgsh0kk3iyk2uPo/7lvMZxpDepIgkEeehuiOoGWRGknz43z7MV7D7CQ7HmQRlh+tcoUARWJfY7WPxBZbSihqYTI5KsxXjD5BSvgMIlkLFgKbEQnyDbtqfC4y/GAcPMqROX5f96OvW1DNcNxa8VDaYStX2N077aCoS/8yujmaJq/YaREcZjzzP7VRbQIGVaDo24SVoLegcHYHS4TUPepcuLsN7T0hKdOGeGYW+9dn/g0RhHQtp0M6/4f0mEQyS7Spwk2sf5wyJrSAQ5HneE5rXeN1JFpF9mhqULiWQIXABA44ya6HPM6zHwpd1v5vuQP+9GqCt3ORd5pEaPwdY4va7UbgjKaXl5svBDDyu70T4VQ4LzgNUGApU9OYsFur5zXRelNSp07D7esgj33FyxTqyiJgi0c7XwBfyNUwY4vQh6Ksv741odhu1ZWjZ0tFyvh7GATQwHWVqMDa038981i+OI8pcrr6sv/XQOCfolMmmYv2DDKV8KQ9imCGHkzf8S2JMXr"
+  "cofre": "Rr9l6+Oavjmx3Tica7/aXN4xQgwPTb63R4gHCyPkaqAA6FTAfbzFmq78yRy7QUeHJ+S0hzGMsqCaYcqDUdFXZiG/+w5ggn/IaHUeI9VQ8ptVMV9KmUcVnib8JYSUmFFuJvq0fXmvKhPVPWsHawJFUaEaL+zjlwQoaqF5ZbuF9F+ItrFEZuY+z5ynUu9aw80OwrQ7PdniK9w6DrjD03eTsQGE7ZuBN5dQt4ToMNBi+2/VWHYw6MCuXMfTbNDVJhNxW6etf+r2QiTguQB/NoukRHb95nx0QA5FGH2gyCDBuLdfrAiasB/DGhKtIQgbEKXbZRu9dm7b3xYKx9bUCj2XqSYQu1ygGe/JiVIYh6vERWQeWeI4lZxi3OOh66qWQANHMzI3XRg8I7WdhRMRcyzAk66ueGO+hyhf4Nbf347OFAkDMr96v440XJ8AdzzAIGMK21E/ypm+sAWidLzlJ1zYaGOxn23e0/ZSLCpuVZPIJUj3ljf3ZIekNNMuVSCP4d5TLc3CkEVpALH944FdkwwRZ2OJRv2t"
 }
