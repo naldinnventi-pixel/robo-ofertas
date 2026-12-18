@@ -364,11 +364,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Placa De Vídeo Rtx 2060 Super Com Ray Tracing": 103,
-    "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto": 104,
-    "Placa de vídeo Asus Dual Geforce Rtx 5060 Ti 16gb Gddr7 Oc": 105,
-    "LG UltraGear Monitor Gamer 27\\": 106,
-    "Notebook Acer Aspire Go 15 Intel Core I3 1215u 8gb 256gb Ssd Prateado": 107,
     "Placa de Vídeo XFX AMD Radeon RX 9060 XT Swift Triple Fan OC 16GB GDDR6 128-bit": 108,
     "Fonte Corsair Cx550 - 550w, 80 Plus Bronze Cor Black": 109,
     "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto": 110,
@@ -663,7 +658,12 @@
     "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal": 419,
     "Fone P47 Bluetooth 5.0 Sem Fio | Estéreo Premium com Microfone para Celular, Esc": 420,
     "Monitor 19\" Polegadas 75hz LED C/CABO HDMI, VGA Para PC Notebook Escritório Game": 421,
-    "Notebook Positivo Vision i15M Intel Core 3 N300 8GB 512GB SSD Windows 11 - Wi-Fi": 422
+    "Notebook Positivo Vision i15M Intel Core 3 N300 8GB 512GB SSD Windows 11 - Wi-Fi": 422,
+    "Cafeteira Italiana Moka 12 Xícaras 600ml em Inox para Café Tipo Expresso": 423,
+    "Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e ": 424,
+    "Monitor Gamer Curvo 24'' Ips Full Hd 180hz 1ms Freesync Hdmi Preto 127/220v": 425,
+    "Uniwity Mouse Gamer Sem Fio Bluetooth 2.4G RGB Recarregável 1600 DPI Estampado S": 426,
+    "Fone De Ouvido Original AK6 Para Exibição De Palco De Retorno Dinâmico Com Micro": 427
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -719,5 +719,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "rygiGeNMFUMH5E9jqnliukx9wveHQRrNqOwK6u24wwbQbQDVUznZr+LlVtJytw3DZuV1HGEAed/BilucwAIsm7fGQeVNJTovUBmGhqdEG0kUfECoxbye+aecrm4MFzh5QmdA4OrbWlZ/fmg2g9rUmO54If77Ek18jUQJFO5YWEPbGuGLoDcHq2TSPxT3usYmE7UKw2flmCeAOO+jWrIsscWOr0A4n8HjJZCXXs5d36mvp7wSAb7ODsIhYGKBZt9OjUdr5lHsZlfS78IXZbjCiK0iKIuT1XXiZaeoRESSRmYIstxGbUUF5GWhnKT+7RihFCaqYFK8k2rAiZdGWJZHpX3ff5WYN6qwQVPqSg5MQZ4JxTIxV+K5x916JAFIFtbF4maa9Qv+DbSyKoR5cTBYXb27jP3boJJvWHslc81EOSOhvQTQUcTHXZYL5vN5liNYB8vbVhlEMKO8zjQhQWjQRgy8XtMtajx1AS/hIagnYIzoA4z37v/+msSX3U/Lr5KFJlg8v7olOtj0McdsG1+wVf0ycJWV"
+  "cofre": "sJQANCTup9rGKiF/m4VB+r+NvU/WICHhwJJXLJYLlJMXUBoq959KdTQ89D17KDVmdhru2EhpUajOnzQxuT1Cu9JpE0EfEqnUju7FrivO/hByjU8JRo8xOKA+TdWdxKpkSZK5x8D+uA9beDf/dF02PricgyXajSI72cTXmsge3jqn8nm/jRst2JcXwrMImeb8CdxJ5SEbDNClUbuHjscC2zOw1DllVbQrBUz55ClWaITyx4f5NM/QXJfKYjCPk8LmLZWNTEdYHZQiYI5UxUS9MbP2TdodF/3TljcGPxAsgPqcormaVM0oHxLjIXOrZgePanC8+SDdtslUCM0aKEiOiFZdCbQxrL/aJdTIN69OI/oi4WCxbnv1/IdztcoRFJoCCmhO3BiDWQNa5msmKZG5jy2febRmastCNoIknzy+kdonRdw+g4P8NZrrwgH2/NwYMdTnyIrGDq0y/IxcKUcz8a9vehBQvC82owM/dMe2nNvIbbeS+rGiWn/pZdcZIN6zhhzAJk613wW0s+/g19cQBfLr2cbW"
 }
