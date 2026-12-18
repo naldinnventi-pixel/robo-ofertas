@@ -540,7 +540,9 @@
     "shp_58200362396": 1797588623.1754928,
     "shp_22597699817": 1797588623.1754928,
     "shp_21099722220": 1797588623.1754928,
-    "shp_23794962868": 1797589225.8026068
+    "shp_23794962868": 1797589225.8026068,
+    "shp_18699254225": 1797589824.6604505,
+    "shp_22198558430": 1797589824.6604505
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -548,9 +550,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Babá Eletrônica 3,5” Sem Wi-Fi Áudio Bidirecional Visão Noturna Temperatura Dete": 323,
-    "Pasta Sanfonada Com 12 Divisórias ou Pasta Prancheta Tamanho A4 Escritório Escol": 324,
-    "MousePad Grande Rosa Desk Pad Couro Gamer Office": 325,
     "Monitor Gamer 27\\": 326,
     "Notebook Acer 15.3\\": 327,
     "Prateleira Sapateira 9 Andares De Metal E Plastico Organizador Multiuso Prata Pa": 328,
@@ -847,7 +846,10 @@
     "1/2/3 Forma De Silicone Para Air Fryer Forno Microondas Fritadeira Assadeira Reu": 619,
     "Fone de Ouvido Gamer Tipo-C Estéreo com Microfone Grave HD Controle ON-1002": 620,
     "Kit Lencol Jogo de Cama Berço Solteiro Casal Queen King 400 fios Toque Macio com": 621,
-    "Jogo De Cama Extra Macio Lençol Elástico Com Fronhas 400 fios Micropercal": 622
+    "Jogo De Cama Extra Macio Lençol Elástico Com Fronhas 400 fios Micropercal": 622,
+    "Tapete Passadeira Corredor Quarto Sala Felpudo Várias Cores E Tamanhos": 623,
+    "Memória RAM Para Notebook DDR4 8gb 3200Mhz Kingston Sodimm Preto": 624,
+    "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura": 625
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -871,8 +873,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 4,
-    "geral_pg": 10
+    "busca_idx": 7,
+    "geral_pg": 11
   },
   "tiktok": {
     "usados": {
@@ -913,5 +915,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "Am4hExSou4scru6HZIB5pT1oQHQ7I3LY0uNY4uZZMT4GEZdOB/eBZif/EBXz2zU9BfN/iSOrXjtfVijVnd2SgQwoG8lUZJYcr9jynsb/MKkk3ouPujsntUuPPOB2M50679PL5aLDlCmHyDCt2Akde8m55IKekW/d5PiTX4pDuETG/7zwmZVecjTfbkYpm62Og7LWswerqHX+SU73f2ShzcJscK4ePUuxM2iLcpfm6ZRBR9yiXJywu894UYOyzFOkxzE/7ZZFsPpu1u5o9jsbABYgZzg6WtGWqGgGdTNZQG4OrtxIljbNLkxtYpNiiJW8MeUIoQ2EXfA3rjBod2Hbjflz4HpzYLZpYCSqHZx/lDLSrPhkMhevUoXf3f/aInmnAwU9QtFnS60WQWDJsoeN5xeNbc0twPgDUi+Z5o47H/qBaYOnXNmBwo9NRZ0m6VVP1K5sCQiD26ZoiPn/BO4XXKBB5fU5BmeEsI3v6SwMWIeDBX+PI0CiqTTI9/tCJBaeAZcNCuI5CkIdA2lOMJVpZzC9eho5"
+  "cofre": "MCfYWGNkGJFbLmslkcx6NOcIDvB29ayWL55JJTTjV4FyMoI3Z2QreJiFrp8XcyFQdfpQGHd62qDmC2guxkbkYkUC6fm/T8rGMI6/COu3MUI2HQItIK5zBd8NbiIgIbuSkGCjYNbIu1B2+5d2IDhiHC+BiSb8QZfWSx0G8OfCH9NkENUzCvo91RrBe/q2tiJXRj+4Srlixz0ejBPeBX3+Cs88EdHi37aEpprAFY0IEHgpRx39hL3JDCKyeIG5aEgx/CZx+YMxJqeVd7eVk/3GpoFsevOc6sajowM/0Q3IziyIBTX8QQFWUtQVwa8rB09jCZ1JcCqeD9bFnIUPCEd197FN+5QE6dJ6mthh4/2iFGUTd5i93GgTjBOpWv+XwV9aNKwovVc1TuJTzxOy/0nPhEU3YaQurDK3BStZ0vLrN3LHuqWxKZOkw41DR6irxH3cc7zPl3JYQsOzFso0XtF+KQP+oqAh9hY6NUOPtVtdIYnSd3yWOEeb3SXnWVzuQGb9MFripFRJOGNdM2mmCXvaFJ8wIsvm"
 }
