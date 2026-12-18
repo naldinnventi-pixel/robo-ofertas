@@ -574,7 +574,10 @@
     "shp_40826099262": 1797596422.57776,
     "shp_23694320879": 1797596422.57776,
     "shp_23494194002": 1797596422.57776,
-    "shp_19099682372": 1797596422.57776
+    "shp_19099682372": 1797596422.57776,
+    "shp_23494413505": 1797597025.025791,
+    "shp_58257515643": 1797597025.025791,
+    "shp_26392930357": 1797597025.025791
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -582,9 +585,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "ACASIS Estação de Conectividade com Bloco para SSD 10Gbps USB-C Magnético com Ve": 358,
-    "Webcam Hd Full 1080p Com Microfone Usb Plug Play Para Pc Notebook": 359,
-    "Computador Completo Intel Core I5 4570 16gb 240gb Monitor 20 240 Gb 16 Gb Placa ": 360,
     "T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde": 361,
     "2026 Novo Watch S20 PRO Max Relógio 10 Smart Watch Homens BT Chamada Sempre Em E": 362,
     "Robô aspirador Robot W90 varre aspira e passa pano 30w Wap cor preto": 363,
@@ -881,7 +881,10 @@
     "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F": 656,
     "Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025": 657,
     "Memória Kingston RAM DDR4 8GB HYPERX 3200MHz HX432C16FB3/8": 658,
-    "Dissipador Alumínio SSD M.2 NVMe NGFF + Thermalpad para PC PS5 Notebook": 659
+    "Dissipador Alumínio SSD M.2 NVMe NGFF + Thermalpad para PC PS5 Notebook": 659,
+    "Microfone Gamer Condensador Podcast Alta Sensibilidade Rgb Microfones e Gravador": 660,
+    "Mochila para Homens Nova Impressão de Dentes de Boca de Tubarão para Estudantes ": 661,
+    "Webcam Computador Full HD câmera 1080x1920p Com Microfone 2MP USB Plug Play Home": 662
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -905,8 +908,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 6,
-    "geral_pg": 17
+    "busca_idx": 9,
+    "geral_pg": 18
   },
   "tiktok": {
     "usados": {
@@ -947,5 +950,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "EvqJEwVsqU+fhdsnizYWz5G7KAyJj5484+AG9NrVwnEwZYTIt5c9kcR0BaFqikf1gr21UiD7ygVkGqcyG5poOm1Rwqeda48t/HfctMEOavLLutQ5M/oZi4FfDZDosKnCOYV77joRDeBqWAyzdU/QaUGaWwAoEbksJkP3vDs/7TRvHNT8BfXrSYo42L9P0LlhPxxhfgXsbQT521Yox+ewQ9F25IkTWqhqe24Qn2hkguY9tp8KwqsuK45dkDYRMAPanIxpiaHp64F+WDEG7PaWy4LRgm16CsPdCV2Y0EzygTGXft8mEp+nNuLGru+z9jQDPFDIcYOdYt7P1daKqQMBIvvW1rkildtt7csHMDaPWWOhg5XfF5i/cQ3Yl//9MoNlQqFK7OWEjfefXbJvKv6zfuYANgqwAvelkwFxyODkYreGwGLGbVQkMdoCsIs/yjlPhDXzAJnGz6pjh27WEc//V6kH+rnfmEFjfAV9z0oOFxCfx48MeGsfEKGt8yNnGXRSrXPR+96VUcrtKcgQeGcUcdAU4ldA"
+  "cofre": "D6Ekdhgc2QPVDeSWvZjGKkk3/eC50anIhi+ca2HdMcyzJMirKcRt9Gk/7bO/fZAvD2sn6czLz552SnZ4/7u344D3y9GvrvJ9PS+fA+/WOqEAzEwXcNZoRpNyJVgWgF5XyXpzwY+K1ETMXTz21qd3CZRALoP0q/du2U6qGozMtc8pBEgWslEjwbitAZ4T2GO+J8l01SuiWS1igURHP3Pme5C+SWKn53dTLhxgWOPoULH4zJdXrKComCOoUby6EeA6Bye1CKIelITZZUWxUKtfSbmH4IUIapnubprJ1/jqdUSBj568skEl5guGjwhUZpY+EuFWmVWMzii+Hs21Yjf13sdHSSo8Ppziq8Dk8HHPx3PyetKon0V+rYN0/7B6RiNJipvJnRdhBgLCrEEizvRRqiMUyIP/nfILcf1kozTASFDXd+VJat1kbP4jdwvQMIyTla5QW2Suo/M1A5OcnKcyM358IfHyNU8FUqVFhJcD1OzuA2rcDUiaPAOZA3HJAyyWqjg52aXLVIi+SPLtORmSPhBwomWY"
 }
