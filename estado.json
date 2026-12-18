@@ -595,7 +595,9 @@
     "shp_23698786124": 1797600638.4978383,
     "shp_16692338189": 1797601222.769281,
     "shp_58258562285": 1797601222.769281,
-    "shp_58266385053": 1797601222.769281
+    "shp_58266385053": 1797601222.769281,
+    "shp_9211748912": 1797601823.0103526,
+    "shp_23594439744": 1797601823.0103526
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -603,8 +605,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Parafusadeira Furadeira Impacto Sem Fio 21v 2 Bateria 2.000m Amarelo 127/220v": 379,
-    "Teclado Sem Fio Gamer Magnético Rapid Trigger 0,01mm 8000hz Rgb Fire Phoenix Bk-": 380,
     "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Imperm": 381,
     "Smartphone Motorola Moto G67 5g - 128gb 4gb Ram + 8gb Ram Boost, Camera 50mp Son": 382,
     "Celular Samsung Galaxy A17 Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc": 383,
@@ -902,7 +902,9 @@
     "Robo Aspirador de Pó 3 em 1 Aspira Varre e Passa Pano Agratto Bivolt": 677,
     "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito": 678,
     "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensíli": 679,
-    "Luminária UV LED para Unhas Secador de Esmalte em Gel para Manicure Profissional": 680
+    "Luminária UV LED para Unhas Secador de Esmalte em Gel para Manicure Profissional": 680,
+    "Jogo Panelas Antiaderente 5 Peças Caçarola Teflon Antiaderente com Tampa de Vidr": 681,
+    "400ML 6 Lâminas Espremedor Elétrico Mini Liquidificador Portátil De Suco De Alim": 682
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -926,7 +928,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 30,
+    "busca_idx": 33,
     "geral_pg": 3
   },
   "tiktok": {
@@ -968,5 +970,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "CbRAaIRfoWfyFwngabsoyAiyGyvCObK5VGfDa5jXqFxr9iP6KrcH6U02NZW6wvfvRZFXtFA2BGUCMOgIRXCbmsLQWhFRGcFQgkSrcGwiPYvAhGqY8sGepEEafdQNK2QE386FDkdqbbqiCp3T3+amSrJjqcviPw89+toxm5LPJUL2Jq5rpRr4a5FSfpTqRKKUulUMFJEGLAHiBP8zOLuzZj44jIAQw3q3SwCK4fv95YrvPVJ8I1bJmu9AAJ/t3Y2dNrWuUTfEb4XpXQEy6bYQkf6WPt3hgdHsRXaUHkv1n22VR+08GKLQC9eOnK6p1WPOc04sukfZhbVJSFwfcmWxBTx/bEnDc2u2wMYpy7pEujv5PezP5NCC5N9o+QRhivuBaCMQ60pIS0GMUXsxv+CZocxsjbISGjw7KUM6+GM1hqIg/Yth/oG52UINeZvDL6S/mpdcAvL85Ma4lYH/NO1f9J4OoSd0E1nV5GtZvwBvIVDjEObMY9NlJDzpagFTJwTuSXJPRGJjB0g1KYaIiMyKw3UrBgck"
+  "cofre": "uyOwuNZ2HBGmJG8OtXsKNHCJKgmC4lvOQ9fBrpaXwfyi86dvuG8XPBXNMYzkqWr1xbVkXbiHQf5Czl/WKO9VVTpv0gWqf0OoJNq6HucUx7bD2MhGIEYusaVTj6+jLNGX8YqzPRMZkklhMCdnkWjoEWwmpmPyYQxSCOCzIKA0AkmUgWFNB7MVAa+Nq0tVxipyxXjrw+wnOAP1owAIR4Gu9FoX0Z41YFGqSamVg+4lDB9hkwWPHtsVB0XxDHQAYoGg7p1BNKYYl6GaC0ZrDUQe5+tCtWnxEhMCr76w/WgAgzE8P+3qWtZ5cjwG63Nbb0yNu4r0/hOrgljFDPqwOQ2/87/SV1yp9wWtpMbWS8z8PzxENS95LHgmw2GLQdAX0bS7pagDqCbBTdK5D3/rUo389knhF8pdM87prVR75tJZ0bIDKnQxxxt1bmN7EX+we6XpiONGDIlwF/wE9FFOV8qJV159ptrom8sFfQbZBG3aQ4iZGgHjcM3P1hZzVZR2c8843NawJiXM7hMZ0TdvomI9exQUH9Y6"
 }
