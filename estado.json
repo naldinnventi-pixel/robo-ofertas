@@ -644,7 +644,8 @@
     "shp_58260042754": 1797615620.011676,
     "shp_22899372776": 1797615620.011676,
     "shp_23997716034": 1797616222.175593,
-    "shp_58207453154": 1797616222.175593
+    "shp_58207453154": 1797616222.175593,
+    "shp_45867755711": 1797616850.6221302
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -652,7 +653,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Frigideira Ceramica Antiaderente Fogão Cooktop Indução Gás Elétrico Grande Profi": 428,
     "Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestimento Amadeirado Madeira Pa": 429,
     "Dissipador de Calor de COBRE Para SSD NVME 2280 e Vídeo Game com Thermal Pad par": 430,
     "Carregador Sem Fio 5000/10000mAh iPhone": 431,
@@ -951,7 +951,8 @@
     "Mini Liquidificador Portátil De Suco De Alimentos Misturador Leite Smoothie 400M": 726,
     "Kit 3 Vasos Decorativos Preto em Espiral Decoração Moderna para Sala e Estante": 727,
     "Switch Outemu Para Teclado Mecânico 3 Pinos - Azul - Marrom - Vermelho - Linear ": 728,
-    "Mouse Pad Gamer Traxen 32x27cm / 60x30cm / 70x35cm Estampas Dragao Chines + Port": 729
+    "Mouse Pad Gamer Traxen 32x27cm / 60x30cm / 70x35cm Estampas Dragao Chines + Port": 729,
+    "Monitor TCL 25\" Gamer FHD QD MINI LED 300HZ HDR10 F-SYNC AJ ALTURA D-PORT 25G64": 730
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -985,8 +986,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 3,
-    "geral_pg": 5
+    "busca_idx": 6,
+    "geral_pg": 6
   },
   "tiktok": {
     "usados": {
@@ -1038,5 +1039,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "aWmikYzZ8D40LRyKHbKbNGuTk51pW887WVifVCqUmleZnVhVcOVU3QcVaBugFZrtDgiq45ZTuax9v/zWxvwC11wUoPD6ipZoYRHmsU2oBl7NE2FWebozCWHpz2Pl80nFXGiEbZCV9QsaeJK+jf9/4ppYXb0NoNu22hK3LbaSsRHmd/e/LZicU8EPQh7DzXmYIQiANBNlDqzBWTjkiy1dFNqSTWJKCFW9Fm1yXgSEmwzxDncNA46vfIfdjsVJyy+xWZ9+rOqIumPdpnneUdiAGsjUTjRlpdj7ZEt8nTWjSCIb7U8gKz+IXeZsY92LEOi79L9oxwbfFe50V9C8fSsZamc25iwOqn198tCdiwe2U0y3PcyvqGN7zCODMZZflMjFwJ7qthLNOyz2AN4+TFLlorFduVNI/blsMju/Ol5pmmSUaAShn+Qhrd82OvDyQM2VlyTEDbYacCc4KluvYrWDEo3pVUvpHWsvgqaDWz9v+uBWfOWwkE+X3gogvwo10TH885yQyBvXC9DftROyJiqQgSyPDAIp"
+  "cofre": "tjrZMAiq43CIqaSTpjKBamD3Rf16KCp1skPRZbdDp8OwZqnz2oVK21ECAc0dgtwdQp0hiXW3qA+G/7QfKYve/BXyWejl4PYZM06lV5omx/VJXFqzy19ekpVrbKOLnxK8EoTC6tUVpO4NFO924C1JVpiS4dr78a/rFIcOHl3jdGTfS//Y3RRYlwEfvBs7FKaWfCyVTURJNlQHiBfyb8omGEbccmls8VJgMRQ6lJ0/s6x45ovrSHZOEQ3o7B2Mhxw1W++1tiPvynBjlUfdreimdK1J6m5lVuBaYLwTQ7zO6U80cu4e8Mu4hcQg2TOoBmNA1VZCHaSm4kgLrywaAc1Y4igYlHQMZvcjanNUeu1XFoz9Ik/o7S1SllUXnXINB59oZqMGxXPxj1csU6TN9qnQjXk+hr+kaNlVYGiy9Lp4UOdVgRM6bhWkYnRFgALzrDB/TIdhrhs265qLjHqamzvWOWRvyEi6XfX1ud//+DuPytACuDire5OsPSb2PA9ywzssxMCbwA61gLGb4aS7qga6M8mZ8u0B"
 }
