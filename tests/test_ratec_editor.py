@@ -1,6 +1,7 @@
 import os
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 import ratec_editor
@@ -29,6 +30,26 @@ class LayoutTests(unittest.TestCase):
         lines = ratec_editor._wrap(draw, "Título grande que precisa caber na tela", ratec_editor.font(48), 250, 2)
         self.assertLessEqual(len(lines), 2)
         self.assertTrue(lines[-1].endswith("…") or len(lines) == 1)
+
+
+class ImageUrlSafetyTests(unittest.TestCase):
+    def test_rejects_http_and_nonstandard_ports(self):
+        self.assertFalse(ratec_editor._validate_image_url("http://example.com/photo.jpg"))
+        self.assertFalse(ratec_editor._validate_image_url("https://example.com:8443/photo.jpg"))
+
+    def test_rejects_local_hosts(self):
+        self.assertFalse(ratec_editor._validate_image_url("https://localhost/photo.jpg"))
+        self.assertFalse(ratec_editor._validate_image_url("https://127.0.0.1/photo.jpg"))
+
+    @patch("ratec_editor.socket.getaddrinfo")
+    def test_rejects_domains_resolving_to_private_networks(self, resolver):
+        resolver.return_value = [(None, None, None, None, ("192.168.1.10", 443))]
+        self.assertFalse(ratec_editor._validate_image_url("https://images.example/photo.jpg"))
+
+    @patch("ratec_editor.socket.getaddrinfo")
+    def test_accepts_public_https_host(self, resolver):
+        resolver.return_value = [(None, None, None, None, ("93.184.216.34", 443))]
+        self.assertTrue(ratec_editor._validate_image_url("https://images.example/photo.jpg"))
 
 
 class SceneTests(unittest.TestCase):
