@@ -1,4 +1,7 @@
+import tempfile
 import unittest
+from pathlib import Path
+
 import ratec_editor
 
 
@@ -25,6 +28,19 @@ class LayoutTests(unittest.TestCase):
         lines = ratec_editor._wrap(draw, "Título grande que precisa caber na tela", ratec_editor.font(48), 250, 2)
         self.assertLessEqual(len(lines), 2)
         self.assertTrue(lines[-1].endswith("…") or len(lines) == 1)
+
+
+class RenderSmokeTests(unittest.TestCase):
+    def test_generates_a_real_mp4_without_external_services(self):
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / "sample.mp4"
+            result = ratec_editor.render_offer(
+                {"title": "Produto de teste RATEC", "price": "49,90", "store": "Loja teste"},
+                output,
+            )
+            self.assertEqual(result, output.resolve())
+            self.assertTrue(output.is_file())
+            self.assertGreater(output.stat().st_size, 20_000)
 
 
 if __name__ == "__main__":
