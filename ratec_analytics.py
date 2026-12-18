@@ -6,6 +6,7 @@ Não faz chamadas de rede, não imprime credenciais e não modifica arquivos de 
 from __future__ import annotations
 import argparse
 import json
+import math
 from collections import defaultdict
 from pathlib import Path
 from statistics import median
@@ -15,7 +16,7 @@ from typing import Any
 def _number(value: Any) -> float:
     try:
         number = float(value)
-        return number if number >= 0 else 0.0
+        return number if math.isfinite(number) and number >= 0 else 0.0
     except (TypeError, ValueError):
         return 0.0
 
@@ -35,8 +36,8 @@ def valid_posts(state: dict[str, Any]) -> list[dict[str, Any]]:
         if views <= 0:
             continue
         valid.append({
-            "category": str(post.get("cat") or "sem categoria"),
-            "hook": str(post.get("gancho") if post.get("gancho") is not None else "sem gancho"),
+            "category": str(post.get("cat") or "sem categoria").replace("|", "/").replace("\n", " "),
+            "hook": str(post.get("gancho") if post.get("gancho") is not None else "sem gancho").replace("|", "/").replace("\n", " "),
             "views": views,
             "likes": _number(post.get("likes")),
             "comments": _number(post.get("comments")),
