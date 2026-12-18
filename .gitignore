@@ -20,6 +20,8 @@ venv/
 
 # Generated media and temporary output
 saida/
+relatorios/
+artifacts/
 tmp/
 temp/
 *.tmp
