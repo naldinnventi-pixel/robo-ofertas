@@ -22,6 +22,8 @@ class AnalyticsTests(unittest.TestCase):
         self.assertTrue(report["categories"][0]["eligible"])
         self.assertEqual(report["categories"][0]["median_views"], 200)
         self.assertAlmostEqual(report["engagement_rate"], 62 / 650)
+        self.assertEqual(ratec_analytics._hook_label("0"), "1")
+        self.assertEqual(ratec_analytics._hook_label("7"), "8")
 
     def test_does_not_recommend_tiny_samples(self):
         state = {"tiktok": {"posts": [{"cat": "setup", "gancho": 0, "views": 100}]}}
