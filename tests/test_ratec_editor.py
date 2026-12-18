@@ -32,6 +32,24 @@ class MoneyTests(unittest.TestCase):
                     "unused.mp4",
                 )
 
+    def test_rejects_unknown_style_before_render(self):
+        with self.assertRaisesRegex(ValueError, "Estilo inválido"):
+            ratec_editor.render_offer(
+                {"title": "Oferta", "price": "49,90", "style": "desconhecido"},
+                "unused.mp4",
+            )
+
+    def test_exposes_three_distinct_pacing_presets(self):
+        self.assertEqual(set(ratec_editor.STYLE_PRESETS), {"standard", "impact", "calm"})
+        self.assertLess(
+            sum(ratec_editor.STYLE_PRESETS["impact"]["durations"]),
+            sum(ratec_editor.STYLE_PRESETS["standard"]["durations"]),
+        )
+        self.assertGreater(
+            sum(ratec_editor.STYLE_PRESETS["calm"]["durations"]),
+            sum(ratec_editor.STYLE_PRESETS["standard"]["durations"]),
+        )
+
 
 class LayoutTests(unittest.TestCase):
     def test_wrapping_obeys_max_lines(self):
