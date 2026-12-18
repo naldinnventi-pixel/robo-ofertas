@@ -246,7 +246,18 @@ def _clip(ffmpeg, image_path, clip_path, seconds, zoom):
     subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=240)
 
 
-def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | None = None) -> Path:
+STYLE_PRESETS = {
+    "standard": {"durations": (2.8, 3.0, 2.6, 2.6), "zooms": (1.055, 1.075, 1.045, 1.05),
+                 "transition": 0.35, "effects": ("fade", "smoothleft", "fadeblack")},
+    "impact": {"durations": (2.0, 2.4, 1.9, 2.0), "zooms": (1.09, 1.12, 1.07, 1.08),
+               "transition": 0.22, "effects": ("wipeleft", "zoomin", "fade")},
+    "calm": {"durations": (3.5, 3.8, 3.2, 3.0), "zooms": (1.035, 1.045, 1.03, 1.035),
+             "transition": 0.5, "effects": ("fade", "smoothleft", "fadeblack")},
+}
+
+
+def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | None = None,
+                 style: str | None = None) -> Path:
     if not isinstance(data, dict):
         raise TypeError("A entrada precisa ser um objeto JSON.")
     title = str(data.get("title") or data.get("titulo") or "").strip()
@@ -259,11 +270,15 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
     discount = str(data.get("discount") or data.get("desconto") or "").strip()
     store = str(data.get("store") or data.get("loja") or "loja parceira").strip()
     cta = str(data.get("cta") or "O link está no grupo. Confira as condições!")
+    selected_style = style or str(data.get("style") or "standard").strip().lower()
+    if selected_style not in STYLE_PRESETS:
+        raise ValueError(f"Estilo inválido: {selected_style}. Use standard, impact ou calm.")
+    preset = STYLE_PRESETS[selected_style]
     photo = _download(data.get("image_url") or data.get("imagem_url") or data.get("imagem"))
-    scenes = [(_intro(title, store, photo), 2.8, 1.055),
-              (_price_scene(title, price, old, discount, photo), 3.0, 1.075),
-              (_value_scene(title, discount, store), 2.6, 1.045),
-              (_cta_scene(store, cta), 2.6, 1.05)]
+    scenes = [(_intro(title, store, photo), preset["durations"][0], preset["zooms"][0]),
+              (_price_scene(title, price, old, discount, photo), preset["durations"][1], preset["zooms"][1]),
+              (_value_scene(title, discount, store), preset["durations"][2], preset["zooms"][2]),
+              (_cta_scene(store, cta), preset["durations"][3], preset["zooms"][3])]
     target = Path(output).expanduser().resolve()
     target.parent.mkdir(parents=True, exist_ok=True)
     ffmpeg = _ffmpeg()
@@ -276,12 +291,12 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
             _clip(ffmpeg, png, mp4, seconds, zoom)
             clips.append(mp4)
         temp_output = work / "final.mp4"
-        transition = 0.35
+        transition = preset["transition"]
         total = sum(item[1] for item in scenes) - transition * (len(clips) - 1)
         filters = [f"[{i}:v]settb=AVTB,setpts=PTS-STARTPTS[v{i}]" for i in range(len(clips))]
         previous = "[v0]"
         elapsed = scenes[0][1]
-        transition_types = ("fade", "smoothleft", "fadeblack")
+        transition_types = preset["effects"]
         for i in range(1, len(clips)):
             offset = elapsed - transition
             label = f"[x{i}]"
@@ -322,11 +337,13 @@ def main():
     parser.add_argument("--input", required=True, help="Arquivo JSON com os dados da oferta")
     parser.add_argument("--output", default="saida/ratec_oferta.mp4", help="Caminho do MP4 final")
     parser.add_argument("--music", help="Trilha local com licença confirmada (opcional)")
+    parser.add_argument("--style", choices=tuple(STYLE_PRESETS), default="standard",
+                        help="Ritmo: standard, impact (rápido) ou calm (mais pausado)")
     args = parser.parse_args()
     try:
         with open(args.input, "r", encoding="utf-8") as file:
             data = json.load(file)
-        print("Vídeo criado:", render_offer(data, args.output, args.music))
+        print("Vídeo criado:", render_offer(data, args.output, args.music, args.style))
     except (OSError, ValueError, TypeError, RuntimeError, subprocess.SubprocessError) as exc:
         parser.exit(2, f"Erro ao gerar vídeo: {exc}\n")
 
