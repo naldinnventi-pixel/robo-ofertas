@@ -677,7 +677,11 @@
     "shp_58213432141": 1797628820.8413637,
     "shp_22592951690": 1797629425.750755,
     "shp_25745811858": 1797629425.750755,
-    "shp_23294925206": 1797629425.750755
+    "shp_23294925206": 1797629425.750755,
+    "shp_22098915849": 1797630023.1585119,
+    "shp_22297445792": 1797630023.1585119,
+    "shp_11449531351": 1797630023.1585119,
+    "shp_51905027232": 1797630023.1585119
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -685,10 +689,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Babá Eletrônica Wi-fi 4.3  1080p Ptz 4x Vox Sd Slot Olanenem 127/220v Branco": 461,
-    "Placa Mãe M-atx B450 Amd Am4 Ddr4 M.2 Nvme - Pcyes Cor Preto": 462,
-    "Celular Samsung Galaxy A08 128GB, 4GB RAM, 6.000mAh - Azul Escuro": 463,
-    "Power Bank Solar 10000mAh Carregador Portátil Bateria Externa Para Xiaomi Androi": 464,
     "Teclado Gamer Attack Shark R85 He 75% 8khz Magnético Rt Rgb Lunar Português Bras": 465,
     "Mochila Bolsa Reforçada Notebook Resistente Trabalho Faculdade Coreana": 466,
     "Smartwatch D20 relógio Colocar foto com tela hd y68 bluetooth com lembrete chama": 467,
@@ -984,7 +984,11 @@
     "Mini Lâmpada Led USB De Mesa Com Clipe Flexível UV Para Unhas Luminária LED": 760,
     "Jogo de Lençol Solteiro Casal Queen King Antialérgico 2 ou 3 Peças Liso - Várias": 761,
     "Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro": 762,
-    "Jogo de Panela Pressão Antiaderente 4,5 Litros e 3 Litros Cozillar": 763
+    "Jogo de Panela Pressão Antiaderente 4,5 Litros e 3 Litros Cozillar": 763,
+    "Calculadora Colorida Morandi De 12 Dígitos Teclado Mecânico De Ponto Grande Esco": 764,
+    "Tapete Sala 2,00 x 2,50 / 2,00 x 1,50 / 1,00 x 1,50 / 2,00 x 0,60 / 1,00 x 0,60 ": 765,
+    "Teclado Gamer Semi Mecânico Com Fio 104 Teclas LED Colorido À Prova D'água Gamer": 766,
+    "Cortina Premium De Porta Divisão De Ambientes Decoração Sala, Quarto e Sala": 767
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1018,8 +1022,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 32,
-    "geral_pg": 5
+    "busca_idx": 1,
+    "geral_pg": 6
   },
   "tiktok": {
     "usados": {
@@ -1071,5 +1075,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "UEkYWx3mJ4eVBKVFDbOFOcESbjYrpYQq7a07TNzOCmodyIQSsdDh4H/ye5ryM0VAE45tWWhi3RzfoXy2ifOAzJEwAFxFl/qilPRc+VueYFVBhp3McX0yMKXXgnex/rqJlng295eot+XSMKjD03RYdcNDp8Q71qWBHBmve3azVyy7am+WNwWqbxP2zT/kbuvVk07ReVZxAcRMoYvwPaNzmm0sMFv2M1ddBJOO00jFm4YpLXK0CjXW0gaTUgKQYzXdcSM0eVvaBMY8LCbxO02P05hWjnjhcM1eFFiD+9sBVabhA7Y651x4CL3ME6XUe0M/QPliStbgYFM8uBA2FhIAe3X6kntU78V1l0G+lEiQEvqIt8u5Sjp+F08l4YMtVX5u2Zffj1/mHRy7/S5YKgUez5X5i84AYUHQOF3DfYKVrTwHmWoq1q4ZhicfiX/elHXcXa9MBIiivspDOkJTZKwVAZZsqbCp3eyPVdUVpoF+Rk7OZdRkTe/EQuMzJ/YtCRQ0ekcFa15BoBy3QB/1cYB2ci09H00h"
+  "cofre": "9LCLAqFBfmPMoS3y/zxC1y2DrPL87t4eZfQSP0NkRYV7c6ioJuUkVBFC1hfUhNltVlL2MJQQAPzSMoemYnzAWkB3XX3Ii/TlAoXznTexi0GMow6qKims/nEhgCtDBie1IfnC3ud/KQ0kXsE4koQYo/GYfydSqoMclbBEsKE0+dcrrRxe1HYql/MTKbyVTBrwznhIKFdaQ/mmRveFSz4n29quOymKX0ewmU90YNsT96PcYaei33vSM2eHNWM3xSFBMQfyC/skt8hOQjf7gMclKEEJ2iz+z+Vbl1rXRuz39e2iroYJIy6s2kTLvq0a8+rtZPcINKBLq4Ynd7YjGlawzUIN9D3caa+N6EtCgOMZN4d8B4dySX5/36wXqpAFhTDfF7PqObtntknePbB1J/Wv+DYnvpp7dZcJvgvNwjOOOuK5jZfPoIFtKDUryUVFii38iE2CwPPoE9JemCYfLEfCxNOLN+tAtcH9mb7lv9fA1NoSFNScoQLikM939I03bMfhDkNoaBQC3WUTxTrpmDXxUZh9sMAQ"
 }
