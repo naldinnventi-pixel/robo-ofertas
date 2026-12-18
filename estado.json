@@ -548,16 +548,16 @@
     "shp_22393661739": 1797590417.1805274,
     "shp_8514428979": 1797591022.7699564,
     "shp_58250947403": 1797591022.7699564,
-    "shp_23793138623": 1797591022.7699564
+    "shp_23793138623": 1797591022.7699564,
+    "shp_23297548294": 1797591643.1573596,
+    "shp_26734497572": 1797591643.1573596
   },
-  "ultimo_update": 975740736,
+  "ultimo_update": 975740737,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Suporte para Monitor Mdf 37cm Home Office Mesa Gamer Ergonômico Base Apoio Mesin": 332,
-    "Ventilador de Teto com Luminária Controle Remoto LED 6 Pás 3 Cores de Luz Bivolt": 333,
     "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Orig": 334,
     "SSD Kingston NV3 500GB M.2 NVMe PCIe – Alta Velocidade e Desempenho": 335,
     "Processador Intel Core I5-8400 6 Núcleos 4.0ghz Lga1151": 336,
@@ -855,7 +855,9 @@
     "Microfone Condensador de mesa para PC Notebook entrada P2/USB": 628,
     "Fone De Ouvido Sem Fio E6s Bluetooth 5.0 Tws Preto": 630,
     "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável Antiderrap": 631,
-    "Controle Sem/Com Fio KTS Compatível com Console PS2 Joystick": 632
+    "Controle Sem/Com Fio KTS Compatível com Console PS2 Joystick": 632,
+    "Carregador Original Para iPhone 11 12 13 14 15 16 Fonte + Cabo 20w PD Turbo Rapi": 634,
+    "Coqueteleira Fuse com Rede 700ml Preta - Dark Lab": 635
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -879,8 +881,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 13,
-    "geral_pg": 11
+    "busca_idx": 16,
+    "geral_pg": 12
   },
   "tiktok": {
     "usados": {
@@ -921,5 +923,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "orsTZ0g9tzS9jelFI9chL/REz1CStinkGL7hLidrmbRcuuqYgseJ/5oTpQ9LBEOvtmT5jOnVcvicxgAbGgQ6cFYRbN0sRIfFgS6epPi4kn5QbOhyuJhLwexzconT450NdZyEXmlWylt/XRlD5uSgP3nR6UZQ0ljYkFXjtOK1cBR3nmhY3c1Bar6QYtuPB/Ya8z3Tsvg2nGPbn+Eill8USmhgOf6O3EY3h+m/i9AxKZg4YxOip3LBeJC9folyGOirIYxhuXIt3E6N5FkkfILD8AA6mKnkiC62wVvWAysQAmITpItGal4eDV85CDKCbODGnsUZyoq133G5MIoNJtPPyjPayKXZspy6txLjTxqtDUic4COhtfhyyIb0/gbLWbvNhJ9vROmJyuICgclHl8j0zihEENiQeMYIyiTWN+1kNfz+R//ZsvvTmz/oHxVptq32oG9vfgG8KjWglbJ/RllcXy1Z0DxYSu+5C8HLDLpLnw7mZl+Oo4K4lv11xEH4r5LQr4d45gRGULpsfbaz6Yg8Rn5FuW4e"
+  "cofre": "o52VqMr/X+U2KYaz+aEKPdNFAf8uZcPc9n6Da75k+O3EIi7tBHw66a8o84ns9KNd98MR+BJyQC5YqD1a/6Yi5rCF8YPO3X9fr1ArchXqYn2zlD/wgN45wYLAVwkoPYYlIsjJoy9/FGDOGWBniPgXsPcDd0N0T2Yakxo/UufHTU07VCa2ZSYoeJKtX+PUHgM3ap54vbEmXpLvuJX1k0eUnAFzdliE6lUYMfCaSykGmmE8bw6CSwq2ziZGYs94uUI07GzwXvKVsHGmaS7Pif1V0WZ9+bniSpJaWJQK44iTdvUIETSJiDNxP18QDcCmXeUByqo24Q8TB0tYl1rL7Xpp+ihGKIiWmOpQdZvs2OX1gBgiZe0lXEJr4G2DnGz4SN7wELAJMo/z0tSXunMNtIlA7bdk3PPMD339wyu0TPu/pIGNt+wuMu+QGZxsL2WOVeZBdmrvTCK21NzDAPWuIRRVcbUthDLTBp7GSzDXOgwIu7Vs4SMZpqa3AH/B9cS0fe6CPq1O7dirfYmvimpIjpC+gGZJR41R"
 }
