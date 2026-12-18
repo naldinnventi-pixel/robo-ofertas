@@ -642,7 +642,9 @@
     "shp_10220123465": 1797615025.6620498,
     "shp_18099658757": 1797615025.6620498,
     "shp_58260042754": 1797615620.011676,
-    "shp_22899372776": 1797615620.011676
+    "shp_22899372776": 1797615620.011676,
+    "shp_23997716034": 1797616222.175593,
+    "shp_58207453154": 1797616222.175593
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -650,8 +652,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Uniwity Mouse Gamer Sem Fio Bluetooth 2.4G RGB Recarregável 1600 DPI Estampado S": 426,
-    "Fone De Ouvido Original AK6 Para Exibição De Palco De Retorno Dinâmico Com Micro": 427,
     "Frigideira Ceramica Antiaderente Fogão Cooktop Indução Gás Elétrico Grande Profi": 428,
     "Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestimento Amadeirado Madeira Pa": 429,
     "Dissipador de Calor de COBRE Para SSD NVME 2280 e Vídeo Game com Thermal Pad par": 430,
@@ -949,7 +949,9 @@
     "Jogo de Lençol Queen 400 fios Luna 3 Peças Casal Solteiro Ponto Palito Micro Per": 724,
     "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs Cores Promo": 725,
     "Mini Liquidificador Portátil De Suco De Alimentos Misturador Leite Smoothie 400M": 726,
-    "Kit 3 Vasos Decorativos Preto em Espiral Decoração Moderna para Sala e Estante": 727
+    "Kit 3 Vasos Decorativos Preto em Espiral Decoração Moderna para Sala e Estante": 727,
+    "Switch Outemu Para Teclado Mecânico 3 Pinos - Azul - Marrom - Vermelho - Linear ": 728,
+    "Mouse Pad Gamer Traxen 32x27cm / 60x30cm / 70x35cm Estampas Dragao Chines + Port": 729
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -983,8 +985,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 0,
-    "geral_pg": 4
+    "busca_idx": 3,
+    "geral_pg": 5
   },
   "tiktok": {
     "usados": {
@@ -1036,5 +1038,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "4peiKv3BYpEl0eNDnFnfJ195F6+3QpM4qECa/sQF6v652wURRgr+Bt+P21OB9cRk5kYkrgJbLE7c6C+lW62Qbv3PfB9TWlb/kmL61oVg7J1V7YJDqCfI9iV12Rr3GJ0fOtzoGgib2xa+m94jUpi60bAiJztnv3ey19cc/tt7DYMi5W3zi4D1nB2T+BpJzwgoPwzk+lfPKkX/V//99YVPPvBv7vl7UrjmclL3gnYWfoEiPbmz91Jla0ww82Qmgrkf4hTQFmQ7cVHoxJ8EEI5Rt5bw8L3BvdGLLZP4gh4JFe1FRRg4+S8edcfTxbmBnskYbUT2xrnWUWRvjI7U+1Bw2HeJ6JCV6M9qfF9jNjwUL+2LZNsLBr61DGPQIjGQ5tEG5O+Zh6h8CbjepanHosjwcYXlKjlNx+/z6DJvn9ZJD5qi56dBM1nHpi+3+VoASYZ1U/0mZdOhNGimHPXumM0dDKaxal0w+yX3OJqd0HLIhh7JUrRO23mYsQ+Xq6T+rM2rZM6LFDl5dwGimVQs8sGHObE0U9aP"
+  "cofre": "aWmikYzZ8D40LRyKHbKbNGuTk51pW887WVifVCqUmleZnVhVcOVU3QcVaBugFZrtDgiq45ZTuax9v/zWxvwC11wUoPD6ipZoYRHmsU2oBl7NE2FWebozCWHpz2Pl80nFXGiEbZCV9QsaeJK+jf9/4ppYXb0NoNu22hK3LbaSsRHmd/e/LZicU8EPQh7DzXmYIQiANBNlDqzBWTjkiy1dFNqSTWJKCFW9Fm1yXgSEmwzxDncNA46vfIfdjsVJyy+xWZ9+rOqIumPdpnneUdiAGsjUTjRlpdj7ZEt8nTWjSCIb7U8gKz+IXeZsY92LEOi79L9oxwbfFe50V9C8fSsZamc25iwOqn198tCdiwe2U0y3PcyvqGN7zCODMZZflMjFwJ7qthLNOyz2AN4+TFLlorFduVNI/blsMju/Ol5pmmSUaAShn+Qhrd82OvDyQM2VlyTEDbYacCc4KluvYrWDEo3pVUvpHWsvgqaDWz9v+uBWfOWwkE+X3gogvwo10TH885yQyBvXC9DftROyJiqQgSyPDAIp"
 }
