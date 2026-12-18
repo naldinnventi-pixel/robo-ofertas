@@ -1,5 +1,10 @@
 """Executável de demonstração local; nunca habilita envio real."""
 import os
+import sys
+import base64
+import tempfile
+from urllib.request import Request, urlopen
+from urllib.parse import urlencode
 import threading
 import tkinter as tk
 from tkinter import messagebox
@@ -57,5 +62,43 @@ def main():
     root.mainloop()
 
 
+def self_test():
+    """QA do binário empacotado em banco temporário, sem abrir janela ou chamar APIs."""
+    tk.Tcl().eval("info patchlevel")
+    with tempfile.TemporaryDirectory(prefix="ratec-support-qa-") as temp:
+        data = Path(temp)
+        init_config(data)
+        cfg = read_config(data)
+        store = Store(data / "tickets.sqlite", cfg["key"].encode())
+        server = SupportServer(("127.0.0.1", 0), store, cfg)
+        worker = threading.Thread(target=server.serve_forever, daemon=True)
+        worker.start()
+        try:
+            origin = f"http://127.0.0.1:{server.server_port}"
+            with urlopen(origin+"/atendimento",timeout=5) as response:
+                assert b"RATEC" in response.read()
+            body = urlencode({"name":"Teste binario","description":"Notebook liga mas nao da video","consent":"yes"}).encode()
+            with urlopen(Request(origin+"/atendimento",data=body,
+                                 headers={"Content-Type":"application/x-www-form-urlencoded"}),timeout=5) as response:
+                assert response.status == 200
+            t = store.tickets()[0]
+            assert t["report"]["case"] == "sem_video"
+            auth = "Basic "+base64.b64encode(("admin:"+cfg["admin_password"]).encode()).decode()
+            with urlopen(Request(origin+"/admin/"+t["id"]+"?format=txt",
+                                 headers={"Authorization":auth}),timeout=5) as response:
+                assert b"Teste binario" in response.read()
+            assert b"Teste binario" not in (data/"tickets.sqlite").read_bytes()
+        finally:
+            server.shutdown()
+            server.server_close()
+            worker.join(5)
+
+
 if __name__=="__main__":
+    if "--self-test" in sys.argv:
+        try:
+            self_test()
+        except Exception:
+            sys.exit(1)
+        sys.exit(0)
     main()

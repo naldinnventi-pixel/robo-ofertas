@@ -16,5 +16,8 @@ New-Item -ItemType Directory -Force $dist,$work,$spec | Out-Null
 if ($LASTEXITCODE -ne 0) { throw 'Falha no empacotamento.' }
 $file = Join-Path $dist 'RATEC-Atendimento-Teste.exe'
 if (!(Test-Path $file)) { throw 'Executável não encontrado.' }
+$qa = Start-Process -FilePath $file -ArgumentList '--self-test' -Wait -PassThru
+if ($qa.ExitCode -ne 0) { throw "Teste do executavel falhou: $($qa.ExitCode)" }
+Write-Output 'Self-test do EXE: aprovado (Tcl, servidor HTTP, formulario, relatorio, SQLite/Fernet).'
 Get-Item $file | Select-Object FullName,Length
 Get-FileHash -Algorithm SHA256 $file

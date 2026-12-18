@@ -4,7 +4,7 @@ Módulo isolado do bot de ofertas, editor, publicação e Studio Passivo. A base
 
 ## Teste no Windows
 
-Compile com `powershell -ExecutionPolicy Bypass -File tools/build_ratec_support.ps1` na cópia de desenvolvimento RATEC. O comando só instala dependências no ambiente `.venv-ratec`, executa testes e gera `saida/atendimento/RATEC-Atendimento-Teste.exe`. Execute o arquivo como usuário normal. Abra o formulário, crie um chamado fictício, copie a senha do administrador no aplicativo e abra o painel (usuário **admin**). O banco e configuração ficam em `%LOCALAPPDATA%/RATEC/Atendimento`, separados de qualquer outro projeto. Fechar o aplicativo encerra o servidor de teste. O aplicativo não despacha mensagens.
+Compile com `powershell -ExecutionPolicy Bypass -File tools/build_ratec_support.ps1` na cópia de desenvolvimento RATEC. O comando executa também um autoteste do próprio binário, usando um banco temporário e HTTP local. O comando só instala dependências no ambiente `.venv-ratec`, executa testes e gera `saida/atendimento/RATEC-Atendimento-Teste.exe`. Execute o arquivo como usuário normal. Abra o formulário, crie um chamado fictício, copie a senha do administrador no aplicativo e abra o painel (usuário **admin**). O banco e configuração ficam em `%LOCALAPPDATA%/RATEC/Atendimento`, separados de qualquer outro projeto. Fechar o aplicativo encerra o servidor de teste. O aplicativo não despacha mensagens.
 
 ## Teste com Python
 
