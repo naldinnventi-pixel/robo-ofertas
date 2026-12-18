@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 22
+    "vitrine_idx": 26
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -415,7 +415,12 @@
     "MLB4918684465": 1797573018.9933665,
     "shp_58257090824": 1797573018.9933665,
     "shp_18799676156": 1797573018.9933665,
-    "shp_21599248399": 1797573018.9933665
+    "shp_21599248399": 1797573018.9933665,
+    "MLB4644239047": 1797573627.4974818,
+    "MLB5124789077": 1797573627.4974818,
+    "MLB8133294134": 1797573627.4974818,
+    "shp_58214913448": 1797573627.4974818,
+    "shp_58260597282": 1797573627.4974818
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -423,11 +428,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto": 169,
-    "Notebook Acer Aspire Go 15 AG15-51P-59SM Intel Core I5 120U 8GB RAM 256GB SSD Li": 170,
-    "Placa De Vídeo Nvidia Geforce Palit Rtx5060 8gb Infinity2 Oc": 171,
-    "Luminária Kit 3 Lâmpada Led Spot Sem Fio Controle Remoto Lâmpada Led Sem Fio": 172,
-    "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Androi": 173,
     "Tripé Selfie Stick Extensível com Controle Remoto Sem Fio para Grupos de Selfies": 174,
     "TWS Bluetooth 5.3 Fones De Ouvido Sem Fio Com Controle De Toque Fone Redução De ": 176,
     "Fonte De Alimentacao 750w Gp750 80 Plus Bronze Gamemax Cor Preto": 177,
@@ -722,7 +722,12 @@
     "Ventilador de Teto com Luz para Pequenos Espaços Controle Remoto Instalação Fáci": 484,
     "Notebook Positivo Vision C15M Intel Celeron N4500 Windows 11 Home 4GB RAM 128GB ": 485,
     "Fonte MSI MAG A650GN II 650W 80 Plus Gold ATX 3.1": 486,
-    "Pen Drive De Alta Velocidade De Metal À Prova D'água , 2TB , 64GB , 128GB , 256G": 487
+    "Pen Drive De Alta Velocidade De Metal À Prova D'água , 2TB , 64GB , 128GB , 256G": 487,
+    "25/ 50 / 100 Etiqueta Adesiva Feliz Natal | Adesivo Natalino | 4x4 redondo | Lem": 488,
+    "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha": 489,
+    "Monitor Curvo Gamer 27 Polegadas 144hz 1ms Com Alto-falante Preto 127/220v": 490,
+    "Alexa Echo Dot 5ª Geração Som Speaker Controle Voz": 491,
+    "Notebook Intel Core i7-6500U 16GB 512GB SSD 15,6\\": 492
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -746,7 +751,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 0,
+    "busca_idx": 3,
     "geral_pg": 2
   },
   "tiktok": {
@@ -778,5 +783,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "1dGbClAE+oqNyEBkJ1gQs1ODtHvAu5LB5NDkKloaUaxG+qDj8eWtttvUNUNHSKhknZoRCkBrMLh5XPKqorLLsG6Rls8x7bVC+vk7WcatvthsljPjnDcgq9eontqg/jQvXXMKX9ouJaT/BB4JQ38CaMHAuB3iWa0Sr1C+PNniomKmNKqnWpWUL/YbwYPW35bv5hC6j2GeBMn36hrxYw+k0uD+uysGP6QmWgZXGGgLBAenVaZ3j7S+kz1RipbRO971/Ba8smabaU6pv/gNfyGLxUOwX13jiU1f8v7wwQ3Hhe0dqFEu0eSHPU0Gd19C7wYYxWewd8L0EmFl5gALLakLxi0B8SS9Eq3m5YnJl8DFmMvInen2q75D/HqYNkq10qv0H4Jz47PFMyHkXeEXRc/w/UoGuMAQF6HgzW9lIa3+Ju33B1GXZD0Ul5Hxq2/8HMin6SY/MB3ZYuYEobhx857KTTWJ+tUmLYWUb4qHGA7gVk7MTCTwt1x1ecz5tyjqQ0sU1vTGS2AgSoklcOGZcUZrjbOxdmcA"
+  "cofre": "ww2KpY9pqPS2HGa7inGEGr86y6ZkskDSMK37a42MSjIAEL9OjTnS+vQUx+BFa+97+uMBAacFceAEr4Du1SOImGGuqmRpHrVQ8qEorOn8M1pDRLcDdRiJZFeX33b27JIjv4/xgi6eyXtiXKzmjkZdYkv72k65/+nWAeBzj1Q/oawOGi/PHG4WZD3MQB7C65mSbWPTY+hh5TvBKsqA8RNyo6YbZ3Wu1thiq+BkKYtpqPthCa86ZYbaChB56qI6/RhrUpfpxj3k3gqPhJHcQ1ooS0LlYDgnnlUgnvyiuaY4JGaXIaZx1YsZVqYziYpWCS7LI5fd4KkX0cRRywM7+NHyFAJv6/MXHD8FWSSBl6nWaoxYEf78vOVNxyy5hzlQOSuIeyP35BSE426kHEv/E3qRYy7ctJX3PCEOTbgTjGtSVqjfTRobdbFtaBB0AhhUetLN2Joqx2Zrsr52qH8FciE4jpsrR+lmgHvN6QHxp1WoBPTp3mZ9qQAtsR0aOxujlN0/FiyaGks0vXRDMAQVEkngKzpJrqIY"
 }
