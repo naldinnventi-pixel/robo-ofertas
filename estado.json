@@ -539,7 +539,8 @@
     "shp_17240531291": 1797588029.5674734,
     "shp_58200362396": 1797588623.1754928,
     "shp_22597699817": 1797588623.1754928,
-    "shp_21099722220": 1797588623.1754928
+    "shp_21099722220": 1797588623.1754928,
+    "shp_23794962868": 1797589225.8026068
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -547,11 +548,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Ventilador 100w Turbo de Teto Silencioso Oval 6 Pás LED 3 Cores E27 Controle Fun": 318,
-    "Luminária de Mesa Abajur Cabeceira Escrivaninha LED 3 em 1 Recarregável Tipo C P": 319,
-    "Fonte Atx 2.52 650w DXFOPRO650WBFSE+ Full Modular Pfc Ativo - Duex Preto": 320,
-    "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos": 321,
-    "FADVAN 8D W Cílios Dupla Camada 4D Extensões De Forma Ventilador De Volume Macio": 322,
     "Babá Eletrônica 3,5” Sem Wi-Fi Áudio Bidirecional Visão Noturna Temperatura Dete": 323,
     "Pasta Sanfonada Com 12 Divisórias ou Pasta Prancheta Tamanho A4 Escritório Escol": 324,
     "MousePad Grande Rosa Desk Pad Couro Gamer Office": 325,
@@ -846,7 +842,12 @@
     "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Es": 614,
     "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Androi": 615,
     "Teclado Mecanico TGT Sherman Compacto V2, Rainbow, ABNT2, Switch Huano Azul, Bra": 616,
-    "Lampião Luminária Carregador Solar Camping Usb Led Lanterna": 617
+    "Lampião Luminária Carregador Solar Camping Usb Led Lanterna": 617,
+    "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Quee": 618,
+    "1/2/3 Forma De Silicone Para Air Fryer Forno Microondas Fritadeira Assadeira Reu": 619,
+    "Fone de Ouvido Gamer Tipo-C Estéreo com Microfone Grave HD Controle ON-1002": 620,
+    "Kit Lencol Jogo de Cama Berço Solteiro Casal Queen King 400 fios Toque Macio com": 621,
+    "Jogo De Cama Extra Macio Lençol Elástico Com Fronhas 400 fios Micropercal": 622
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -870,7 +871,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 1,
+    "busca_idx": 4,
     "geral_pg": 10
   },
   "tiktok": {
@@ -912,5 +913,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "wxuk3rhEDUn7ipDFOt60etMs6uIzLC9fqPZ/7gB/BD+C/dab4yYqSh5RZ07CLEsQLop719r/8v6HkniAZfZlewtTFPu0j2fLghE0CiHjIxQzQvVj5BJUdizlPou0/eoc4SknnW7T9CvjfMrqn6ZA2AK4u69Fl5mcQmMogqKRp9A48fUOZvkGQdGCDjiAWEfjlXokAoZzGqq3biSvnBUSgqePCde2SAuR0/sQj5XLqWZ11fjlN2r2Xx6Nhu3z3Sf+Yq1Fl3y3f5eu17lFtzDxGp55yx10gvU4Qms81wFbVR9q3P5lBW5F0Tkd3INebsp7unbrC5wN9tq3aw6qkeIdkXpWUhzE+/g9SKuWOAYpwlouHET3YWFTxXHTBtwgma3WzT8EcuW3bRG/RVMsmYh3q50pzzT/wAkdo4QwWbjHJmDrFQKzIc6iDrVSSu/Pfi5Ef8nK8ceZn4IJAELarJzSb3NHcsk5njpjal5bAaBNYfPJUZbvkUz78zqL1WDP38FToklyZuLzskVBeBQOYdwUPRrDD1zU"
+  "cofre": "Am4hExSou4scru6HZIB5pT1oQHQ7I3LY0uNY4uZZMT4GEZdOB/eBZif/EBXz2zU9BfN/iSOrXjtfVijVnd2SgQwoG8lUZJYcr9jynsb/MKkk3ouPujsntUuPPOB2M50679PL5aLDlCmHyDCt2Akde8m55IKekW/d5PiTX4pDuETG/7zwmZVecjTfbkYpm62Og7LWswerqHX+SU73f2ShzcJscK4ePUuxM2iLcpfm6ZRBR9yiXJywu894UYOyzFOkxzE/7ZZFsPpu1u5o9jsbABYgZzg6WtGWqGgGdTNZQG4OrtxIljbNLkxtYpNiiJW8MeUIoQ2EXfA3rjBod2Hbjflz4HpzYLZpYCSqHZx/lDLSrPhkMhevUoXf3f/aInmnAwU9QtFnS60WQWDJsoeN5xeNbc0twPgDUi+Z5o47H/qBaYOnXNmBwo9NRZ0m6VVP1K5sCQiD26ZoiPn/BO4XXKBB5fU5BmeEsI3v6SwMWIeDBX+PI0CiqTTI9/tCJBaeAZcNCuI5CkIdA2lOMJVpZzC9eho5"
 }
