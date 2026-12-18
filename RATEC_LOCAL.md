@@ -67,3 +67,27 @@ portuguesa já instalada no próprio Windows:
 Para validar uma instalação Piper existente, use `--modo piper --piper-exe caminho-do-executavel --piper-modelo caminho-do-modelo.onnx`. Verifique a licença e o idioma do modelo antes de testar. O diagnóstico não instala vozes nem serviços.
 
 Nenhum desses comandos agenda ou publica vídeos.
+
+## Aplicativo Windows de teste
+
+O arquivo `ratec_desktop.py` oferece um formulário de oferta com imagem local,
+clipe, preço atual/anterior, estilo, gancho, texto de narração e trilha opcional.
+O desconto é calculado a partir dos preços. É possível gerar uma demonstração
+sintética, claramente identificada como **não publicar**. O programa não usa
+contas, APIs de publicação ou serviços pagos. Valida o arquivo final com FFprobe
+e decodificação integral, e abre o resultado no player do Windows.
+
+O pacote de teste usa a instalação do RATEC na própria máquina, não é um
+instalador autônomo para outro PC. Mantenha `saida/RATEC-Teste.exe` ao lado
+da pasta `ratec-runtime` e da cópia do projeto. Requer:
+
+- `.venv-ratec/Scripts/python.exe`, Pillow, PyInstaller e Piper TTS para voz local;
+- `saida/ratec-runtime/ffmpeg/ffmpeg.exe` e `ffprobe.exe`;
+- modelo e configuração `pt_BR-faber-medium.onnx` na pasta
+  `saida/ratec-runtime/vozes/`; obtenha do repositório oficial Piper Voices e
+  preserve o cartão do modelo. Alternativamente use sua própria voz gravada.
+
+Compile com `tools/build_ratec_desktop.ps1` e use `-SelfTest` para um MP4
+de demonstração e relatório em `saida/ratec-desktop-smoke.json`.
+O executável roda um único render RATEC por vez, com prioridade inferior,
+sem GPU obrigatória. Aguarde o Studio Passivo estar ocioso antes de renderizar.

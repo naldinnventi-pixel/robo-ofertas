@@ -9,6 +9,8 @@ on:
       - "ratec_verify.py"
       - "ratec_local.py"
       - "ratec_local_check.py"
+      - "ratec_desktop.py"
+      - "tools/build_ratec_desktop.ps1"
       - "ratec_queue.py"
       - "ratec_publish.py"
       - "ratec_schedule.py"
@@ -30,6 +32,8 @@ on:
       - "ratec_verify.py"
       - "ratec_local.py"
       - "ratec_local_check.py"
+      - "ratec_desktop.py"
+      - "tools/build_ratec_desktop.ps1"
       - "ratec_queue.py"
       - "ratec_publish.py"
       - "ratec_schedule.py"
@@ -74,7 +78,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Verificar sintaxe
-        run: python -m py_compile ratec_editor.py ratec_batch.py ratec_verify.py ratec_queue.py ratec_publish.py ratec_hub.py ratec_local.py ratec_local_check.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py tests/test_ratec_local.py tests/test_ratec_local_check.py
+        run: python -m py_compile ratec_editor.py ratec_batch.py ratec_verify.py ratec_queue.py ratec_publish.py ratec_hub.py ratec_local.py ratec_local_check.py ratec_desktop.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py tests/test_ratec_local.py tests/test_ratec_local_check.py tests/test_ratec_desktop.py
 
   windows:
     runs-on: windows-latest
@@ -103,7 +107,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          foreach ($file in @("tools/setup_ratec_windows.ps1", "tools/narrar_windows.ps1")) {
+          foreach ($file in @("tools/setup_ratec_windows.ps1", "tools/narrar_windows.ps1", "tools/build_ratec_desktop.ps1")) {
             $tokens = $null
             $errors = $null
             [System.Management.Automation.Language.Parser]::ParseFile((Join-Path $PWD $file), [ref]$tokens, [ref]$errors) | Out-Null
