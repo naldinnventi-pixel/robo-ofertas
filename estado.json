@@ -602,7 +602,8 @@
     "shp_58207182636": 1797602431.8816302,
     "shp_23094877853": 1797602431.8816302,
     "shp_58254577063": 1797603020.9582968,
-    "shp_58266647872": 1797603020.9582968
+    "shp_58266647872": 1797603020.9582968,
+    "shp_54319636472": 1797603623.8627148
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -610,7 +611,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Mini Pendrive 128GB 64GB 4GB 8GB 16GB 32GB USB Flash Drive USB 2.0 Memory Stick": 386,
     "Pen Drive USB3.0 Alta Velocidade 2TB 64GB 128GB 256GB 512GB 1TB PenDrive 16GB 4G": 387,
     "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB 128GB Cruzer Lâmina 2.0 Flash Drive Mem": 388,
     "Fone De Ouvido Para Capacete Intercomunicador Moto Sem Fio": 389,
@@ -909,7 +909,8 @@
     "Kit Com 12 potes 800ml Tampa Com Trava Marmita Fitness Lavavel Freezer Microonda": 684,
     "Kit Marmita Pote 350ml 500ml com Tampa Freezer Microondas Fitness Marmitex Organ": 685,
     "Headset Fone Gamer Led RGB Com Microfone USB e P2 Para PC Celular Computador Hea": 686,
-    "Fone de Ouvido Bluetooth Y69 PRO Ear Clip Borboleta 5.4 Sem Fio Gamer Baixa Latê": 687
+    "Fone de Ouvido Bluetooth Y69 PRO Ear Clip Borboleta 5.4 Sem Fio Gamer Baixa Latê": 687,
+    "Webcam Full HD USB com Microfone - Plug and Play - Para Reuniões, Aulas e Home O": 688
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -933,8 +934,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 5,
-    "geral_pg": 5
+    "busca_idx": 8,
+    "geral_pg": 6
   },
   "tiktok": {
     "usados": {
@@ -975,5 +976,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "ynW/Fke5cclQARYWXtrX3EwqeoZpTqvfuXOo5qNL2gsBaXRNNEc0JD5oKVKQf528aO66KZp7QyZ/qABFcsVerNslY/zTznM/1GNac6wSsl/yAuInDdxRHha66GoEVxljTN1uWjumBbi7M7f052VEakQY4dmrL8Y51dfmG61I4yK5sqooMrwmbd6CgqcZYOuC1wgVtqHphRTaw2jIQ/WqLUFv8cJnrqYpfX2NTFKUT77jkpqRxtWJzY45z4S/MCIZASBcQAUcVAsOgSA38a1QOz+NH/2DPaIGF+fmvfQ+qAnVXiN6SrTskFVrVnIbY4eaQ2TRJjaR4SN1PEW/S4BszV6frQnhcL8futKiZNxFWgLAVcilfS/pKhkyc1qxoC9SvQI/yHGd+M528XpiQAEdUCuaUDYhDRnKs4lLcsKpofvb+OKv86lBmJuGAQknzpJaSleQh9rmwqwDKuKa/NTKo8GmXTM8bCYwgT0WAzijK7wnc965RF/nPndNiPFw7c3xv/d8hdqhKuwwfY74+RsQZfFj9h7U"
+  "cofre": "02xKubZ1ghVkPxqOHOBCo50sxohWVcqo2KzxxmOQzxa250syx8h/v7NWgz2A/sQyFrddjlEAflVQ7ggKQ0K6RDtRbGereOq6Nv20oYurfPQ01SCjOm7953ctnOnTinRtfzmBsfFfg1KV1hcBY4Roh8203DSn0p2lQ9Gj8Pp4HJa7t+m3TzqRAkDBYq63uRxsfoSgvOJlk/yDt6lBJeKjlDJ4exl+p/dymHJsJFV48mC7ZlFGGHnqZ9yPk+5vlg7s0+QTawrtnSN6mnnhFzDCxRuIgdcx2AeMcZcnnk+AU8tR2HqXI7hstQbpNLaiEIsOeyOPG6GkyG+Dz2afCbRuP5owLAiSWzs6HZ8P6hFMbAfeqoXMM4vk2X4Ile/SRLDh6zT0h20r4N7een9yPWaZnpmdXYqJipJ36Klolfwd0FAUiRPEgx0VG+qIaoCdeowvNokIB+dgORxueq1vmtGRQJJSiTLBGYODFV2unHjL31Dc2Rjw5filrEHnb9VeKdVvWNvPxtBmZUAbbsrd+enmQzHvNuBD"
 }
