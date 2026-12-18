@@ -1,3 +1,4 @@
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -32,15 +33,23 @@ class LayoutTests(unittest.TestCase):
 
 class RenderSmokeTests(unittest.TestCase):
     def test_generates_a_real_mp4_without_external_services(self):
-        with tempfile.TemporaryDirectory() as folder:
-            output = Path(folder) / "sample.mp4"
-            result = ratec_editor.render_offer(
-                {"title": "Produto de teste RATEC", "price": "49,90", "store": "Loja teste"},
-                output,
-            )
-            self.assertEqual(result, output.resolve())
-            self.assertTrue(output.is_file())
-            self.assertGreater(output.stat().st_size, 20_000)
+        persistent_output = os.environ.get("RATEC_SMOKE_OUTPUT")
+        if persistent_output:
+            output = Path(persistent_output)
+            output.parent.mkdir(parents=True, exist_ok=True)
+            self._assert_render(output)
+        else:
+            with tempfile.TemporaryDirectory() as folder:
+                self._assert_render(Path(folder) / "sample.mp4")
+
+    def _assert_render(self, output):
+        result = ratec_editor.render_offer(
+            {"title": "Produto de teste RATEC", "price": "49,90", "store": "Loja teste"},
+            output,
+        )
+        self.assertEqual(result, output.resolve())
+        self.assertTrue(output.is_file())
+        self.assertGreater(output.stat().st_size, 20_000)
 
 
 if __name__ == "__main__":
