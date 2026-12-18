@@ -529,7 +529,11 @@
     "shp_58251456248": 1797586226.48582,
     "shp_23994798337": 1797586820.875975,
     "shp_58203357350": 1797586820.875975,
-    "shp_58265602117": 1797586820.875975
+    "shp_58265602117": 1797586820.875975,
+    "shp_58268277624": 1797587422.2322114,
+    "shp_21797631048": 1797587422.2322114,
+    "shp_23093960843": 1797587422.2322114,
+    "shp_21399839116": 1797587422.2322114
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -537,11 +541,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "1200Mbps Repetidor Wifi Sem Fio 2.4G Amplificador De Sinal Extensor Roteador Boo": 303,
-    "Borrifador Spray de Azeite 220ml em Vidro Óleo Vinagre Shoyu Pulverizador Air Fr": 304,
-    "Fone de Ouvido para Capacete DUOSEG Y10 Bluetooth 5.3 com Microfone e Redução de": 305,
-    "Placa de vídeo Geforce Rtx3060 Gaming Oc 8gb Gdr6 Nnet Nx": 306,
-    "Pen Drive Tipo c/Micro OTG De Alta Velocidade 64GB 128GB 256GB 2TB USB 2.0 512GB": 307,
     "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carr": 308,
     "Fone Bluetooth Capacete Tora Zenkai 5.3 Voz Resistente Água 36h": 309,
     "Cafeteira Italiana Moka Inox 600ml 12 Xícaras para Fogão Café Expresso Tradicion": 310,
@@ -836,7 +835,12 @@
     "Fone de Ouvido Gearelec DK02 Bluetooth 5.2 para Capacete, Com Redução de Ruído e": 599,
     "Teclado Membrana Abnt2 Português Brasil RGB Com 12 Efeitos Cinza Gradiente Keyca": 600,
     "Escova Limpador De Ventilador Espanador De Pó Flexível Para Limpar Ar Condiciona": 601,
-    "Kit Pilhas Clacier Recarregável 4700mAh ou 2700mAh": 602
+    "Kit Pilhas Clacier Recarregável 4700mAh ou 2700mAh": 602,
+    "Parafusadeira Furadeira Sem Fio A Bateria 12v 3\\u002F8\\": 603,
+    "Controle Remoto Smart TV Universal Compatível Samsung": 604,
+    "Suporte Universal Fixo Para Smart TV LED LCD TV 4K Parede Painel 10 24 32 43 50 ": 605,
+    "Kit 100 Forma Airfryer Quadrada Descartável Grande": 606,
+    "Lavadora De Alta Pressão Philco Plp2600 1600w Cor Azul Frequência 60Hz": 607
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -860,7 +864,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 26,
+    "busca_idx": 29,
     "geral_pg": 9
   },
   "tiktok": {
@@ -892,5 +896,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "FfP8Y+goli2hkVpV0udJVHiCw+oOHU051q/KHOvVOZ8lp4/4/2Bfefle3whtSI2ptDIhTiCUb/IIjX6I8baR3eg2cts71e6T9hTGJtdVDanv+7Pr2MG9Qsmv44IIM67vHxicZt8wuaQEQyuzHxOC+6QE3Y6IiubW5cG0p8/sRROLmwoIkXSEdOoUE+4sbVjuLyLjm4yPsXNNJc0BNmIsF4iL6oaCBcRkssJJKPmNHeI/enu3Z3BmwkN4DS664yc3T84/G7b1nFNZoKIrsYhVrTBEXjjZNlsmWSJgx+Qf5aqmhK/z2JftHsnsniibbLz1RDhe+u0q7p6d2oltJ6Ly4328s0+f0jIOe14/hqNMmIGMCRsRTZvvKDl9IkmNcRcj14swm5Rqlybw8QNZR6rJNHiCRy/x4aAWIcV4/WF0Tiu3fkY/OGb1z7KApmfaF71WDHANuABREOmP7BPTuwKCq+9ydVIi+mghXmk8EY3B1+HjXRwOjgCLYyInKpADKBN3ipwh2cpxdpHnauzzeRj78r7ka0GS"
+  "cofre": "G4MNd1xj5bc8xd4a5J87ZQ6OM29AqzSUDpnt8ZP+ycZhPhUgm1YUAYFj5ZtCl6i8J2OGKafV6ttmOUzVCJZCqr/p08qccP0i3KhcUY2P9jg71sqUQMkxcoIsRywYXC6C8ov8fsYRas5vXoUQXDA4hW0Z5eibwE+HNosc0v/bFwbs0OctiUGoU5v49D0kua/0vMjpDl+PUJKydmiCMUx5hanHR7I8ld8HgN0yqyF51I8tqPomtSTTiBNHfIdFSWRQ3l/pkrQtwq1zC22N9qbMUeN34vZQty0t0B/7X0wNvre5kXFFuw2gFPjvCjahZRhJaQ3QzfJOQENgQDGSqQwlU1NuKWAROJ5Wm47FjFPpe5co8CRPLErA8Dzwm0To3D5y59WGs8FkMrs7RUI38WAuPeb3g5QKV9Qzr+z1sxmUzcgqvhW0QXXFsoIq4IiE5i1et4a6kmCehsoyPMJwSYrPXAIcV/sdZFeCJioI7UvrrZf2p6ubqZbIC9ZKEKTJ35IlW0Xnbnlx8/lMu+X5LyMsawWkKl+Q"
 }
