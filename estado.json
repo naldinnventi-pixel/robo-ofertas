@@ -589,7 +589,10 @@
     "shp_58258835199": 1797599422.1680484,
     "shp_23013528406": 1797599422.1680484,
     "shp_20497679378": 1797599422.1680484,
-    "shp_23698804974": 1797600022.0387833
+    "shp_23698804974": 1797600022.0387833,
+    "shp_56018568715": 1797600638.4978383,
+    "shp_20131573043": 1797600638.4978383,
+    "shp_23698786124": 1797600638.4978383
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -597,9 +600,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Pulseira de silicone para Smartwatch 44mm 40mm 38mm 42mm cinto de borracha smart": 373,
-    "HUB 7 em 1 Tipo C USB HDTV 4K 30Hz Vídeo USB 3.0 USB 2.0 SD TF Cartão Slot Leito": 374,
-    "Kit Gamer Celular Mobilador Completo Teclado RGB Mouse Gamer Hub Usb C Mouse Pad": 375,
     "Suporte Roteador Modem Parede Sem Furo Fita 3M Adesivo Universal Organizador WiF": 376,
     "Adaptador Tipo-C USBC e Leitor de Cartão de Memória SD, TF E USB OTG Hub Android": 377,
     "Fone Ouvido Bluetooth 5.3 Tws M10 resistente a agua Microfone-Powerbank": 378,
@@ -896,7 +896,10 @@
     "Suporte Roteador Parede Sem Furo Fita 3M Organizador WiFi Universal": 671,
     "Kit Gamer Teclado Semi Mecânico Com Mouse 1200 DPI E Headset Microfone Fone Ouvi": 672,
     "Creatina Monohidratada Pura Refil 500g Dark Lab - Creatina 100% Pura": 673,
-    "Papel Fotográfico 180g Glossy A4 Brilhante à Prova D'água MASTERPRINT": 674
+    "Papel Fotográfico 180g Glossy A4 Brilhante à Prova D'água MASTERPRINT": 674,
+    "Cafeteira Elétrica Com Jarra Moderna 600ML15 Xícaras 550w": 675,
+    "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante": 676,
+    "Robo Aspirador de Pó 3 em 1 Aspira Varre e Passa Pano Agratto Bivolt": 677
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -920,8 +923,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 24,
-    "geral_pg": 2
+    "busca_idx": 27,
+    "geral_pg": 3
   },
   "tiktok": {
     "usados": {
@@ -962,5 +965,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "nayHXT5kR1Yj2rJT3Eacg/EYoAOA+mtgNHbLMq1LQUh4ZLmp//Hsylqu4es1Ocu0kgCYMo0TopvWq4LNznWkhccfwonGJTUgDfE+eHps6hJzSEJi9BY2424PbGLloSQxXthn2+NYvkY9h/+iLfDJmdYaj8p9LJnQW1C/EJrBXOQdBA/mLlh4WELIh5W3VoZ+FIAyqcJ3o1iXT2KRTns5dCWlWEsDv5KluWgn+nT0LjLIaDasYRGCqIt2CEOgo/kTpW9DpBpAKw5AbXtk5ZWUBOnU3YOvIkF71r1fMqmz4pywnBPIs/L42/tRCWCyHGvUPbf9mSFrnVLs8JN4IeG6qabI47SOnaG7QHSpo9mz7r6tGx1R4yYhn5vMvYx7qAAxyx1LqilJulW5limh2K70mWeuYJU62pNo6apk2YRY3iwvqMzx/Z4UWQ7zJdS5u+xN4U3R3wCeQLNxLEqKVa1sPDfGIlttSuG0eUElwJYX/q1VzBcSiHjw+tSDtmpOzLUazrOYnHYiwIo1SqZ7yGA3fwEz7/ZA"
+  "cofre": "dNFiKFX4w3rJHsL1849i5uD6WQl14PuPUv+jm3abMzX4BHcaUSOxRKClpiWyR9d9lerLB0aTmz2SSzB1Xb1FnX71UTxxyq/goqz6KE2Qekl35agzrb8El/EO+IOSf/jQF6L2ADip9HVysV94Gh7HkaUJo3Q6NyjTTtfFMga9moYJpYKZoWwPrrmZ25twrE2LsRwcQvJ0zzVF5/s+JnD3UWFJnqxOgSzkPc7jt9B2/s6jM8j0O/O3AU41jr+X/kjLPuOjlTKhYc2jC1ro0l//7ZOmwrJdoBkDz5iDTa4Bv2DHFJwVawAHlOZHq7cwphCJTqIoy7hjmSushd8ukHMJzUs5dAxtXQUUy403yA+MQWPOxAwjWCiAkLFq/ReDRYFmioSBtuCxudG6YbR+7IdjIzlR7YDArsveC0G0/Na7YAl+szuk3yl0EE0j7hQPhrqerbHjy8i9qIscQJV6M61CTCzUR9PlfQC0fKKSIMIBWa92T8ZZIcfveM+4d6rewPBAANLTp7rLb/K3HZOFWbfgcb28PhsR"
 }
