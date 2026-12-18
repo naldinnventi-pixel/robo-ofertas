@@ -250,7 +250,7 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
     if not isinstance(data, dict):
         raise TypeError("A entrada precisa ser um objeto JSON.")
     title = str(data.get("title") or data.get("titulo") or "").strip()
-    price = money(data.get("price", data.get("preco_por")))
+    price = money(data.get("price", data.get("preco", data.get("preco_por"))))
     if not title:
         raise ValueError("Informe title/titulo no JSON.")
     if not price:
@@ -259,7 +259,7 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
     discount = str(data.get("discount") or data.get("desconto") or "").strip()
     store = str(data.get("store") or data.get("loja") or "loja parceira").strip()
     cta = str(data.get("cta") or "O link está no grupo. Confira as condições!")
-    photo = _download(data.get("image_url") or data.get("imagem_url"))
+    photo = _download(data.get("image_url") or data.get("imagem_url") or data.get("imagem"))
     scenes = [(_intro(title, store, photo), 2.8, 1.055),
               (_price_scene(title, price, old, discount, photo), 3.0, 1.075),
               (_value_scene(title, discount, store), 2.6, 1.045),
