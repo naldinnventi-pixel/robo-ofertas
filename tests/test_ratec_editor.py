@@ -31,6 +31,12 @@ class LayoutTests(unittest.TestCase):
         self.assertTrue(lines[-1].endswith("…") or len(lines) == 1)
 
 
+class SceneTests(unittest.TestCase):
+    def test_intro_scene_uses_vertical_canvas(self):
+        scene = ratec_editor._intro("Oferta de teste", "Shopee", None)
+        self.assertEqual(scene.size, (1080, 1920))
+
+
 class RenderSmokeTests(unittest.TestCase):
     # CI keeps this rendered sample as a short-lived artifact for visual review.
     def test_generates_a_real_mp4_without_external_services(self):
