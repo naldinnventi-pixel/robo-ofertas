@@ -607,7 +607,9 @@
     "shp_20198296844": 1797604228.5797396,
     "shp_23594243643": 1797604228.5797396,
     "shp_22892686035": 1797604844.1609342,
-    "shp_21297968280": 1797604844.1609342
+    "shp_21297968280": 1797604844.1609342,
+    "shp_23899017576": 1797605424.4538062,
+    "shp_21032420237": 1797605424.4538062
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -615,8 +617,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Babá Eletrônica 2.8  Hd 4x Vox Zoom Sem Internet Olanenem 127/220v Branco": 391,
-    "Unidade Flash USB SD CZ50 256GB 128GB 64GB 32GB 16GB 8GB 4GB Pen Drive 2.0 Disco": 392,
     "Amplificador de sinal Wi-Fi repetidor e roteador sem fio rede sem fio através da": 393,
     "Antena Digital Interna Amplificada HD Portátil Cabo 5 Metros Sinal TV Digital Al": 394,
     "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha": 395,
@@ -914,7 +914,9 @@
     "Microfone Gamer TGT Anzer V2 , USB Condensador Cardioide RGB Plug & Play , Preto": 689,
     "MousePad Grande Caramelo Desk Pad Couro Gamer Office": 690,
     "Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth": 691,
-    "Smartwatch Original X10 T900 T900 Ultra Série 9 Bússola 45mm Esportivo Fitness R": 692
+    "Smartwatch Original X10 T900 T900 Ultra Série 9 Bússola 45mm Esportivo Fitness R": 692,
+    "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh": 693,
+    "Bateria Portátil Power Bank 10.000mah e 5000mah Universal": 694
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -938,8 +940,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 14,
-    "geral_pg": 8
+    "busca_idx": 17,
+    "geral_pg": 9
   },
   "tiktok": {
     "usados": {
@@ -980,5 +982,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "XsCj2EINdmYYbwgV1DPAaXnRlqJRsUyUfpowFsnDWYkbc/cZMoEiSUdp7Pg4JysadYJNuLSQKkoQMa7m27gqpZ80htWIXvxKHG4VUadV1IC9BIFyp5ePI6dlbqGI+7n13hmDQsmUzdy51d9LMZiLvbScpo1XrgjWoSNW40vlfj/MralxNyLlYeLDZDb5Z/WQn6frhi1STswAGEw7kBg0Wgmc1kr7khsvdQmaFsA7Vw7Mr2W9c9NjSgGfAwnwKXoJ5av73EwCxMarSHh28BgfXySOHgFRMvZwv8+y5OkiroB6cFQ8MC5JVzGh/K353OHYXbu1gyiwBHavd0vD0LBOmBBVyeRxFBVDysYleUle52T2f652k41OaOTiWzWvIrIG1jy8Ck+JE/sFB7+uofQfum+pIcePPt5HBGambSZrQUxE6u+CsLx6eedHy6czMznzndWc9i/hHA/LyFSvOBQ+rBkBMADnSqgT/pCG+uOGaO1j0KCB/GM3TmIv9un6DuYEMU4Xndq/SnW+56EPWL3SG82Z+Rg+"
+  "cofre": "bh60z8IjFr7kG/0KqtpI5YD09h5ZBLmiiy+StM99di46uccfbaVFTjrLlT+j3lsnQetr1sQ4EUfhxwCIGqzqTnTCHTMA7oyU54iUDnmo0HTDlgpeuI4ndMo7TPVH4gBnC1g7viRyFbH8YwudcgyXc6HCNYpM+/qxBhcdvZwAflLzn5w5BeRru7epVAc9nzNoU/BCTz7d1KwdsKvmlI/AnLMX9U/OfNv0uPaHKkJ1u37gAh9o4B5Sa8miy2U7W/eDvpC0EmNmtVdZY6anjK4Ge3fFuEvqunaw+wk7N4Ua1GrNuZkXR3HvszibNQmql0YuymPuIcJs2ZI3oTDZTXmGJqkePmWv4uBvHT5Kib6pWzDGXDM7qqlKkKmIdkcD8VrwFpbZMXHs7KjTZRQetC5VzpQqFpxacHW4SFj3driIJyeEZ20u6qhHdE1fScSO4UFXqEBC3YTDp7F9QkkJDp67ApJtHHKKl8yNyPPHTAG9v1UTj7GcsiazEV8KkdGRBymKoTqielXUPyt3HfJROfliBbNBs6ji"
 }
