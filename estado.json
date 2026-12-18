@@ -552,7 +552,9 @@
     "shp_23297548294": 1797591643.1573596,
     "shp_26734497572": 1797591643.1573596,
     "shp_22693976865": 1797592221.3581936,
-    "shp_22293667458": 1797592221.3581936
+    "shp_22293667458": 1797592221.3581936,
+    "shp_23194308436": 1797592823.5700116,
+    "shp_45817702405": 1797592823.5700116
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -560,8 +562,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Processador Intel Core I5-8400 6 Núcleos 4.0ghz Lga1151": 336,
-    "Fonte De Alimentacao 600w Gs600 80 Plus White Gamemax Cor Preto": 337,
     "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB": 338,
     "Fone Q71 Bluetooth Sem Fio para Gamer e Esporte, Baixa Latência e Fixação Segura": 339,
     "Notebook Positivo Vision C14 Lumina BAR Celeron 8GB RAM 128GB eMMC Windows 11 Te": 340,
@@ -859,7 +859,9 @@
     "Carregador Original Para iPhone 11 12 13 14 15 16 Fonte + Cabo 20w PD Turbo Rapi": 634,
     "Coqueteleira Fuse com Rede 700ml Preta - Dark Lab": 635,
     "Suporte De TV Universal Fixo Parede LED LCD 10 a 80 Polegadas Compatível Monitor": 636,
-    "Kit calças jeans masculina skinny com elastano original direto da fabrica NF": 637
+    "Kit calças jeans masculina skinny com elastano original direto da fabrica NF": 637,
+    "Papel Fotográfico Adesivo 130G A4 Glossy 20 a 100 Folhas MASTERPRINT (PAPEL ADES": 638,
+    "Luminária Gamer RGB – Monster / Call of Duty Warzone LED Setup Gamer Decoração": 639
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -883,8 +885,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 19,
-    "geral_pg": 13
+    "busca_idx": 22,
+    "geral_pg": 14
   },
   "tiktok": {
     "usados": {
@@ -925,5 +927,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "NSttnpOdvgSBZR9E+0PzpPA6GtvHctlpTGjRW59S7BU3zJdB/EN+ZeDGxKlYxUOC/u/2gm3KpQWRuCI3RUtsVqN5mhKlBUMTWHNshVQv6Ia1/8U2bN1h4XMU8q5PDmwji8x5yD5Cy/rkmgNPv4NAovRPgQiyUFFLVMnwoN0ndqgYXORTsZYVMM+gAd6nmiUI5Tp9yQ5VXzklgTPHYvKOK5NNUD0O66PNnYWgj8tnyyHIi09X/AC6xFGgisq7xZksYyBMnv2BLiTfbKwsF0N6wYalwips5fxuAF7DNOz3VY3afx8EF6RRo/EGhTvAz3M2VEL0meuHOta6LwUmQeaRgzTSOiYljiP8bcz31lJN53FXuLxAObU645uTAfHLQqgjrahe6hwPLd15S30Gmp9fzUmYwNvMDNyDi0K30ICAcC/PS8MLIUNfwigj/doQQLz2XXnQTsKF3GJnFny7OufWCwsVDpPABFUa+nmDEO5LGcww6BeHmdpa1gkFpPIth2+cweqCy68T4sy8hsDxJz5q/WzjvNXI"
+  "cofre": "bEzLhL6rbmZeqiNntefKMWVAqaunNmYawR1xdFaXzlak55ARB9mHa4fXFA4UoBY6ciUnpHcQaj/rQQ26HN169t66nO62r5pSpHtnS4a3hYOHv9a+BU3CrD4a5xX852Ezlan6fRlVKytiTJ/5aVAHwQPaSPIbKfN4ICtNX3TKgHRocNscIY1Kw/3J7yZuPXczQP4l2tYwWLEoLguORtWY6s1y7uVMO6DfLO6D9zDqGxKos7AFeKqmibPKqGzIYePqlY+90KlC1ZxhZF4tBzTopwp2+UVF2YCqLccqPp9FsL+ceO8CxNUzXkDeShaWDe/TBXGJe9lDyRlWyFRtjLH97+V5kPVYQnnBNB1QChvj8OZCqzMJ4ew7/HHUf62VOPL2u+AqeONpxi3EYLE2Dc8OdIuC5QWPXjaC5JsIDjhag5W9d/bfGx6toliwkGdJA1u1w9UmDzba2vDEdvLGFbuiik1whQaJeKTkKBTkaHQGEpZKEG3Z00o0Mr0z3da/AZBA3JxI7NAZD5405YkJsvhMW59l3fZ3"
 }
