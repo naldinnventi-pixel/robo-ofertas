@@ -52,6 +52,15 @@ class MoneyTests(unittest.TestCase):
 
 
 class LayoutTests(unittest.TestCase):
+    def test_long_unbroken_title_never_exceeds_width(self):
+        from PIL import Image, ImageDraw
+        draw = ImageDraw.Draw(Image.new("RGB", (1080, 1920)))
+        fnt = ratec_editor.font(72)
+        lines = ratec_editor._wrap(draw, "X"*80, fnt, 900, 3)
+        self.assertLessEqual(len(lines),3)
+        self.assertTrue(all(draw.textbbox((0,0),line,font=fnt)[2]<=900 for line in lines))
+        self.assertTrue(lines[-1].endswith("…"))
+
     def test_wrapping_obeys_max_lines(self):
         from PIL import Image, ImageDraw
         draw = ImageDraw.Draw(Image.new("RGB", (1080, 1920)))
@@ -102,7 +111,8 @@ class RenderSmokeTests(unittest.TestCase):
 
     def _assert_render(self, output, style):
         result = ratec_editor.render_offer(
-            {"title": "Produto de teste RATEC", "price": "49,90", "store": "Loja teste"},
+            {"title": "Produto de teste RATEC", "price": "49,90", "old_price": "69,90", "discount": 28,
+             "store": "Loja teste", "hook": {"standard":"product","impact":"price","calm":"saving"}[style]},
             output,
             style=style,
         )

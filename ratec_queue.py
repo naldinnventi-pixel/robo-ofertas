@@ -24,6 +24,11 @@ CREATE TABLE IF NOT EXISTS jobs (
   UNIQUE(platform, account, digest)
 );
 CREATE INDEX IF NOT EXISTS due_jobs ON jobs(state, due);
+CREATE TABLE IF NOT EXISTS offer_jobs (
+  job_id TEXT PRIMARY KEY, platform TEXT NOT NULL, account TEXT NOT NULL,
+  source_key TEXT NOT NULL, expires_at TEXT NOT NULL,
+  UNIQUE(platform,account,source_key), FOREIGN KEY(job_id) REFERENCES jobs(id)
+);
 CREATE TABLE IF NOT EXISTS events (
   seq INTEGER PRIMARY KEY AUTOINCREMENT, job_id TEXT NOT NULL,
   occurred TEXT NOT NULL, state TEXT NOT NULL, detail TEXT NOT NULL,
@@ -85,7 +90,7 @@ class Queue:
                    (job_id, now, state, detail))
 
     def enqueue(self, video, title, caption, destinations, due, *, rights_confirmed,
-                privacy="private", made_for_kids=None):
+                privacy="private", made_for_kids=None, source_key=None, expires_at=None):
         if rights_confirmed is not True:
             raise ValueError("Confirme que tem direitos de uso do vídeo, imagem e áudio.")
         if privacy not in ("private", "public"):
@@ -102,6 +107,14 @@ class Queue:
         if any(p == "youtube" for p, _ in destinations) and made_for_kids is None:
             raise ValueError("Classifique o público do vídeo do YouTube (infantil: sim/não).")
         due, now = utc(due), utc()
+        if (source_key is None) != (expires_at is None):
+            raise ValueError("Oferta requer chave de origem e validade juntas.")
+        if source_key is not None:
+            if not re.fullmatch(r"[a-f0-9]{64}", source_key):
+                raise ValueError("Chave de oferta inválida.")
+            expires_at = utc(expires_at)
+            if expires_at <= max(due, now):
+                raise ValueError("A oferta expira antes do envio.")
         src = Path(video).resolve()
         if src.suffix.lower() != ".mp4" or not src.is_file() or not 0 < src.stat().st_size <= MAX_BYTES:
             raise ValueError("Use MP4 local de até 64 MiB.")
@@ -130,8 +143,13 @@ class Queue:
             with self.connect() as db:
                 db.execute("BEGIN IMMEDIATE")
                 for platform, account in destinations:
-                    old = db.execute("SELECT id FROM jobs WHERE platform=? AND account=? AND digest=?",
-                                     (platform, account, digest)).fetchone()
+                    old = None
+                    if source_key:
+                        old = db.execute("SELECT job_id AS id FROM offer_jobs WHERE platform=? AND account=? AND source_key=?",
+                                         (platform,account,source_key)).fetchone()
+                    if not old:
+                        old = db.execute("SELECT id FROM jobs WHERE platform=? AND account=? AND digest=?",
+                                         (platform, account, digest)).fetchone()
                     if old:
                         results.append({"id": old["id"], "platform": platform, "account": account, "created": False})
                         continue
@@ -141,11 +159,26 @@ class Queue:
                             created,updated) VALUES(?,?,?,?,?,?,?,?,?,?,?)""",
                         (jid, platform, account, digest, title, caption, due, privacy,
                          None if made_for_kids is None else int(made_for_kids), now, now))
+                    if source_key:
+                        db.execute("INSERT INTO offer_jobs VALUES(?,?,?,?,?)",
+                                   (jid,platform,account,source_key,expires_at))
                     self._event(db, jid, "queued", "scheduled", now)
                     results.append({"id": jid, "platform": platform, "account": account, "created": True})
             return results
         finally:
             tmp.unlink(missing_ok=True)
+
+    def existing_offer(self, source_key, destination):
+        platform, account = target(destination)
+        with self.connect() as db:
+            row = db.execute("SELECT job_id FROM offer_jobs WHERE platform=? AND account=? AND source_key=?",
+                             (platform,account,source_key)).fetchone()
+            return row[0] if row else None
+
+    def offer_expiry(self, jid):
+        with self.connect() as db:
+            row = db.execute("SELECT expires_at FROM offer_jobs WHERE job_id=?", (jid,)).fetchone()
+            return row[0] if row else None
 
     def list(self, state=None, limit=100):
         if state is not None and state not in STATES:
@@ -202,6 +235,9 @@ class Queue:
 
     def retry_blocked(self, jid):
         now = utc()
+        expiry = self.offer_expiry(jid)
+        if expiry and expiry <= now:
+            raise ValueError("Oferta vencida não pode ser retomada; confira preço e condições.")
         with self.connect() as db:
             if not db.execute("UPDATE jobs SET state='queued',detail=NULL,updated=? WHERE id=? AND state='blocked'",
                               (now, jid)).rowcount:

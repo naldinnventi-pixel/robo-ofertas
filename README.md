@@ -22,6 +22,9 @@ Guia: [RATEC_EDITOR.md](RATEC_EDITOR.md).
 ### Produção audiovisual no próprio computador
 Use o worker ratec_local.py para renderizar com imagem local, narração em português (Windows/Piper ou gravação) e trilha opcional. Confira [RATEC_LOCAL.md](RATEC_LOCAL.md). O worker não publica.
 
+### Produção em lote da planilha de ofertas
+O módulo `ratec_batch.py` lê a planilha existente, seleciona ofertas com preço, validade e mídia previamente conferidos, varia ganchos e gera vídeos locais para a fila. Por padrão apenas simula o planejamento. Veja [RATEC_LOTE.md](RATEC_LOTE.md).
+
 ### Fila e painel de publicação
 A fila SQLite e o painel web local permitem renderizar, agendar, simular e acompanhar os vídeos por conta. O envio real exige configuração das APIs e modo live explícito. Confira [RATEC_PUBLICACAO.md](RATEC_PUBLICACAO.md).
 

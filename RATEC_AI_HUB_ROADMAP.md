@@ -15,7 +15,8 @@ Este documento descreve a evolução incremental do Robô de Ofertas. O objetivo
 - Produção local: voz Windows/Piper opcional, gravação, filmagem de produto, mixagem e verificação de áudio/vídeo. Voz neural e dispositivo real ainda não homologados.
 - Fila SQLite e painel local em `ratec_hub.py`: backups testados, deduplicação por conta/rede/hash, horários experimentais ou sugeridos por métricas locais, visibilidade explícita e conectores oficiais com testes simulados. `produce` integra edição local ao agendamento. Testes de publicação não enviam a redes reais.
 - CI inclui Windows hospedado, além do Ubuntu. Não representa teste no computador pessoal do responsável.
-- Pendências: homologação OAuth e identidade/renovação de tokens, monitoramento de processamento remoto, TikTok direto aprovado, coleta de métricas multicanal, integração com seletor de ofertas existente, atendimento WhatsApp Business, páginas de divulgação e evolução visual do editor.
+- Produção em lote: leitura não destrutiva de ofertas.csv, conferência de preço/validade e mídia local, alternância por categoria, três aberturas visuais, horários da fila e proteção por chave original de oferta/preço. O worker bloqueia ofertas fora da validade. A conferência real e a obtenção de mídias autorizadas pelo coletor ainda precisam ser ligadas ao manifesto de produção. Consulte RATEC_LOTE.md.
+- Pendências: homologação OAuth e identidade/renovação de tokens, monitoramento de processamento remoto, TikTok direto aprovado, coleta de métricas multicanal, alimentação automática do manifesto de conferência pelo seletor de ofertas existente, atendimento WhatsApp Business, páginas de divulgação e evolução visual do editor.
 
 ## Princípios
 1. **Não interromper o robô atual:** Mercado Livre, Shopee e Telegram continuam sendo a referência até que cada substituição seja testada.

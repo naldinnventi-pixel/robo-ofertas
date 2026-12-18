@@ -10,7 +10,7 @@ import uuid
 from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from ratec_queue import target
+from ratec_queue import target, utc
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -190,8 +190,11 @@ def run_due(queue, *, live=False, env=None, publisher=None, now=None, limit=20):
         job = queue.claim(candidate["id"], now)
         if not job:
             continue
+        expiry = queue.offer_expiry(job["id"])
         c, reason = config(job, env)
-        if reason:
+        if expiry and expiry <= utc(now):
+            state, detail, rid = "blocked", "offer_expired", None
+        elif reason:
             state, detail, rid = "blocked", reason, None
         else:
             try:
@@ -204,7 +207,10 @@ def run_due(queue, *, live=False, env=None, publisher=None, now=None, limit=20):
             except (OSError, ValueError):
                 state, detail, rid = "blocked", "invalid_media", None
             else:
-                state, detail, rid = publisher.send(job, c, video)
+                if expiry and expiry <= utc(now):
+                    state, detail, rid = "blocked", "offer_expired", None
+                else:
+                    state, detail, rid = publisher.send(job, c, video)
         queue.complete(job["id"], state, detail, rid)
         results.append({"id": job["id"], "state": state, "platform": job["platform"], "detail": detail})
     return results

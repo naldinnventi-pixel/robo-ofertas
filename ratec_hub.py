@@ -17,7 +17,7 @@ from ratec_schedule import BRT, next_slot
 
 LABELS = {"queued": "Agendado", "processing": "Em envio", "submitted": "Recebido pela plataforma",
           "published": "Publicado", "blocked": "Bloqueado", "needs_review": "Revisar envio", "cancelled": "Cancelado"}
-REASONS = {"target_not_enabled": "Destino não habilitado", "missing_token": "Credencial ausente",
+REASONS = {"offer_expired": "Oferta vencida: preço precisa de nova conferência", "target_not_enabled": "Destino não habilitado", "missing_token": "Credencial ausente",
            "public_delivery_not_authorized": "Visibilidade incompatível", "missing_chat_id": "Chat não configurado",
            "invalid_bot_token": "Token do bot inválido", "telegram_caption_too_long": "Legenda excede limite",
            "missing_meta_id_or_version": "Conta ou versão Meta ausente", "invalid_media": "Mídia inválida",
@@ -50,11 +50,16 @@ def render(queue, state="", platform="", search=""):
     where = " WHERE " + " AND ".join(clauses) if clauses else ""
     with queue.connect() as db:
         total = db.execute("SELECT COUNT(*) FROM jobs" + where, params).fetchone()[0]
-        jobs = list(db.execute("SELECT title,account,platform,due,state,detail,remote_id FROM jobs" + where +
+        jobs = list(db.execute("SELECT title,account,platform,due,state,detail,remote_id,(SELECT expires_at FROM offer_jobs WHERE job_id=jobs.id) AS expiry FROM jobs" + where +
                                " ORDER BY due DESC,id LIMIT 200", params))
+    def expiry_label(job):
+        if not job["expiry"]:
+            return ""
+        local = datetime.fromisoformat(job["expiry"]).astimezone(BRT).strftime("%d/%m/%Y %H:%M")
+        return f"<small>Válida até {e(local)}</small>"
     rows = "".join('<tr>' +
         f'<td><b>{e(j["title"])}</b><small>{e(j["account"])}</small></td><td>{e(j["platform"])}</td>' +
-        f'<td>{e(datetime.fromisoformat(j["due"]).astimezone(BRT).strftime("%d/%m/%Y %H:%M"))}</td>' +
+        f'<td>{e(datetime.fromisoformat(j["due"]).astimezone(BRT).strftime("%d/%m/%Y %H:%M"))}{expiry_label(j)}</td>' +
         f'<td><span class="pill {e(j["state"])}">{e(LABELS.get(j["state"], j["state"]))}</span></td>' +
         f'<td>{e(REASONS.get(j["detail"], "—"))}<small>{e(j["remote_id"] or "")}</small></td></tr>' for j in jobs)
     if not rows:

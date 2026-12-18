@@ -43,23 +43,46 @@ def font(size: int, weight: str = "bold"):
 
 
 def _wrap(draw, text, fnt, max_width, max_lines=3):
+    def width(value):
+        box = draw.textbbox((0, 0), value, font=fnt)
+        return max(box[2], box[2] - box[0])
     lines, current = [], ""
     for word in str(text or "").replace("\n", " ").split():
         candidate = (current + " " + word).strip()
-        if draw.textbbox((0, 0), candidate, font=fnt)[2] <= max_width:
+        if width(candidate) <= max_width:
             current = candidate
-        else:
-            if current:
-                lines.append(current)
-            current = word
-    if current:
+            continue
+        if current:
+            lines.append(current)
+            current = ""
+        while word and width(word) > max_width:
+            # Um SKU ou palavra sem espaços também precisa caber na linha.
+            low, high = 0, len(word)
+            while low < high:
+                mid = (low + high + 1) // 2
+                if width(word[:mid]) <= max_width:
+                    low = mid
+                else:
+                    high = mid - 1
+            if not low:
+                lines.append("…" if width("…") <= max_width else "")
+                word = word[1:]
+            else:
+                lines.append(word[:low])
+                word = word[low:]
+            if len(lines) > max_lines:
+                break
+        if len(lines) > max_lines:
+            break
+        current = word
+    if current and len(lines) <= max_lines:
         lines.append(current)
     if len(lines) > max_lines:
         lines = lines[:max_lines]
         last = lines[-1]
-        while last and draw.textbbox((0, 0), last + "…", font=fnt)[2] > max_width:
+        while last and width(last + "…") > max_width:
             last = last[:-1]
-        lines[-1] = last.rstrip() + "…"
+        lines[-1] = last.rstrip() + ("…" if width("…") <= max_width else "")
     return lines
 
 
@@ -184,34 +207,51 @@ def _product_card(photo):
     return card
 
 
-def _intro(title, store, photo):
-    img = _background()
+HOOKS = ("product", "price", "saving")
+INTRO_CARD = (90, 670, 900, 820)
+PRICE_CARD = (90, 500, 900, 820)
+
+
+def _intro(title, store, photo, *, hook="product", price="", discount=""):
+    # Aberturas diferentes, sem inventar escassez ou benefícios.
+    accent = C["cyan"] if hook == "product" else C["green"] if hook == "price" else C["yellow"]
+    img = _background(accent)
     d = ImageDraw.Draw(img)
-    _pill(d, "ACHADO DO DIA", 180, C["cyan"])
-    _center(d, title, 350, 76, C["white"], "black", 930, 3, 2)
-    img.paste(_product_card(photo), (90, 770))
+    if hook == "price":
+        _pill(d, "PREÇO DA OFERTA", 180, accent)
+        _center(d, price, 295, 100, accent, "black", 930, 1, 2)
+        _center(d, title, 440, 58, C["white"], "bold", 920, 2)
+    elif hook == "saving" and discount:
+        _pill(d, "ECONOMIA SOBRE O PREÇO DE REFERÊNCIA", 180, accent, size=27)
+        _center(d, f"{discount}% OFF", 295, 108, accent, "black", 930, 1, 2)
+        _center(d, title, 440, 58, C["white"], "bold", 920, 2)
+    else:
+        _pill(d, "ACHADO DO DIA", 180, accent)
+        _center(d, title, 315, 72, C["white"], "black", 930, 3, 2)
+    x,y,w,h = INTRO_CARD
+    img.paste(_product_card(photo), (x,y))
     d = ImageDraw.Draw(img)
-    d.rounded_rectangle((70, 740, 1010, 1620), radius=46, outline=C["cyan"], width=5)
-    _center(d, f"OFERTA NA {store}".strip().upper(), 1700, 36, C["muted"], "bold", 900, 1)
+    d.rounded_rectangle((x-10,y-10,x+w+10,y+h+10), radius=25, outline=accent, width=5)
+    _center(d, f"OFERTA NA {store}".strip().upper(), 1530, 36, C["muted"], "bold", 900, 1)
     return img
 
 
 def _price_scene(title, price, old, discount, photo):
     img = _background(C["green"])
     d = ImageDraw.Draw(img)
-    _pill(d, "PREÇO QUE CHAMA ATENÇÃO", 160, C["green"])
-    _center(d, title, 320, 58, C["white"], "black", 920, 2, 2)
-    img.paste(_product_card(photo), (90, 590))
+    _pill(d, "CONFIRA O PREÇO", 160, C["green"])
+    _center(d, title, 285, 58, C["white"], "black", 920, 2, 2)
+    img.paste(_product_card(photo), PRICE_CARD[:2])
     d = ImageDraw.Draw(img)
     if old:
         label = f"DE {old}"
-        _center(d, label, 1460, 48, C["muted"], "bold", 900, 1)
+        _center(d, label, 1340, 48, C["muted"], "bold", 900, 1)
         f = font(48, "bold")
         width = d.textbbox((0, 0), label, font=f)[2]
-        d.line(((W-width)//2, 1490, (W+width)//2, 1490), fill=(255, 93, 105), width=8)
-    _center(d, f"POR {price}", 1530, 100, C["yellow"], "black", 1000, 1, 3)
+        d.line(((W-width)//2, 1370, (W+width)//2, 1370), fill=(255, 93, 105), width=8)
+    _center(d, f"POR {price}", 1410, 94, C["yellow"], "black", 1000, 1, 3)
     if discount:
-        _pill(d, f"{discount}% OFF", 1710, (255, 93, 105), C["white"], 42)
+        _pill(d, f"{discount}% OFF", 1540, (255, 93, 105), C["white"], 42)
     return img
 
 
@@ -238,7 +278,7 @@ def _cta_scene(store, cta):
     d.rounded_rectangle((100, 1100, 980, 1320), radius=42, fill=C["panel"], outline=C["green"], width=4)
     _center(d, "VER OFERTA NO GRUPO", 1170, 50, C["green"], "black", 820, 2)
     _center(d, "Siga a RATEC PROMOS para mais achados", 1500, 38, C["muted"], "bold", 900, 1)
-    _center(d, "OFERTAS • TECNOLOGIA • OPORTUNIDADES", 1650, 28, C["white"], "medium", 1000, 1)
+    _center(d, "OFERTAS • TECNOLOGIA • OPORTUNIDADES", 1580, 28, C["white"], "medium", 1000, 1)
     return img
 
 
@@ -317,6 +357,11 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
     selected_style = style or str(data.get("style") or "standard").strip().lower()
     if selected_style not in STYLE_PRESETS:
         raise ValueError(f"Estilo inválido: {selected_style}. Use standard, impact ou calm.")
+    hook = str(data.get("hook") or "product").strip().lower()
+    if hook not in HOOKS:
+        raise ValueError("Gancho inválido. Use product, price ou saving.")
+    if hook == "saving" and not discount:
+        hook = "price"
     preset = STYLE_PRESETS[selected_style]
     footage = Path(footage_path).expanduser().resolve() if footage_path else None
     if footage and not footage.is_file():
@@ -330,7 +375,7 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
         if sum(durations) < needed:
             scale = needed / sum(durations)
             durations = tuple(math.ceil(d * scale * FPS) / FPS for d in durations)
-    scenes = [(_intro(title, store, photo), durations[0], preset["zooms"][0]),
+    scenes = [(_intro(title, store, photo, hook=hook, price=price, discount=discount), durations[0], preset["zooms"][0]),
               (_price_scene(title, price, old, discount, photo), durations[1], preset["zooms"][1]),
               (_value_scene(title, discount, store), durations[2], preset["zooms"][2]),
               (_cta_scene(store, cta), durations[3], preset["zooms"][3])]
@@ -343,7 +388,7 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
         for i, (scene, seconds, zoom) in enumerate(scenes):
             png, mp4 = work / f"scene_{i}.png", work / f"clip_{i}.mp4"
             scene.save(png, format="PNG", optimize=True)
-            card = ((90, 770, 900, 820), (90, 590, 900, 820))[i] if i < 2 else None
+            card = (INTRO_CARD, PRICE_CARD)[i] if i < 2 else None
             _clip(ffmpeg, png, mp4, seconds, zoom, card_region=card, footage=footage if card else None)
             clips.append(mp4)
         temp_output = work / "final.mp4"
