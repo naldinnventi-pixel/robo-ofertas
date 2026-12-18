@@ -458,11 +458,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Ssd 120 Gb Omnixor Disco Sólido Interno 2.5 Sata3 Hd Preto Pc Notebook Computado": 200,
-    "Pen Drive Tipo c/Micro OTG 64GB 128GB 256GB 2TB USB2.0 512GB 1TB PenDrive Armaze": 201,
-    "Monitor 22 Polegadas C/ Som E Câmera Integrados, Full Hd Preto 127/220v": 202,
-    "Processador Amd Ryzen 7 5700x 8 Núcleos E 4.6ghz + Vendido": 203,
-    "Robô 3 Em 1 Varredora/Aspirador De Pó Automática Limpeza Doméstica Robótico Inte": 204,
     "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera Tripla 50MP, Super AMOLED 6": 205,
     "Ssd 240gb Adata Su650 2.5 Sata Iii 520mb/s Upgrade Pc Notebook Preto": 206,
     "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inte": 207,
@@ -757,7 +752,12 @@
     "Microfone Celular Lapela Sem Fio Iphone Profissional Karaokê1/ 2 Microfone Para": 514,
     "Cooktop de Indução Britânia Portátil Painel Touch BCTE10A 127V": 515,
     "Cadeira Gamer Reclinável com Almofadas de Apoio Lombar e Cervical Altura Ajustáv": 516,
-    "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequa": 517
+    "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequa": 517,
+    "Papel Adesivo Madeira Escura Varias Cores 5 Metros x 45cm para Decoração de Sala": 518,
+    "Webcam Câmera Full Hd 1080p Microfone Pc Notebook Home Office": 519,
+    "Free Wolf K68 Teclado Mecânico Sem Fio Gamer Bluetooth Pc Cinza Português Brasil": 520,
+    "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida": 521,
+    "Mesa de Cabeceira Retrô Compacta com Nicho para Quarto Sala Casal ou Solteiro Pa": 522
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -813,5 +813,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "hUvKbUS+8CF34cttnHefevOePzGvjjaagjgAP28Jd67YiFo8Xx8VTtcPMHuzxUTOts9sTqqw7t7is3UFgQGKE2rTvd7zixerXt7wFcphBbMOtnvdINuUxq20o8/OTEpXN5ATY/jqhzIF4tsUE/SQFHHm0fIbDLlWevMYATgJAi85ksvvjOGJWm/Vb23kyFpwk/O8TctQFTaT3ebbj1ORM7x5tAN7dwYwlW4qZe5dAhmBlJmXbuLeOz1/vp3XlfJ+b8TwkV/j6KWjERCZqhAnLKl2+6yyFQDALajqFgjileDeahbDnilo5ehQrzC/g1cn7SHVNWMk40z4k8wZkpGgDd2BTlAdix626RorLEbf/pqTQdszqMpwW+Ftto8yw/eyj8QQB1mxaEz75xmdRh0KJABlilzfmcJl/g4wgonoKCW8s7fYkRZ13OErtEoBotvKb6H/QIAyL7e9yeYGoOHbwBIHgJDYmgA/glZbTlCVldSwcB3tFVCEQ2Uh9g0wJFmZu16JoG6PM9F61Z/PsZDTYXqKvNBX"
+  "cofre": "aSom3Mw0xcjTlCvOBR8iekgAzgw9QAstHWjuz/+toqOkRCuBpzLzYgSpgBi5a3W6OOE0CQFH/+IbafF37xS/EGUlhsQUwvOqh62Ktht3gK622zHpXJ/AN/tNbCQFZ9/YakEhyCrUZpDZ5YDTxBgfSS7pujgJEgsSnkwMxTzrPHRfCPY4yldcK4CpRub4ep4GDa02jOXQGIkjxsbA/jNx2/ocD3uK2f0rMiDb86bz7Gz+9lymvLSE2+zBcx+vhvpAaLd7r3UpRJGMeO80RWPlvAWqwLkPis7QYVUmpFER6vd0PlwM5WRBI43R0S0ZQkf0mHDbgRsU/fQhrorMzdGxzTQHp7O5HWU1IbwQPYISRpSh/QntQmjtCjyG4AqsdSQYsgp0X3A8r+S8LWkCzArH8IO0qO22VL/0qdytyOImSb94/wtG8uM4Kv0hpe7oILf7cTa01Q0vSru63h5dcN8FnJokX1fTqX8vgGyb6QrzxQlsV6uw4Rh0aCBpH8mxbnOgU43m7/XWltzo4FjR24xS5RvrdUso"
 }
