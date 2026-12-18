@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 import shutil
 import sqlite3
@@ -28,6 +29,10 @@ CREATE TABLE IF NOT EXISTS offer_jobs (
   job_id TEXT PRIMARY KEY, platform TEXT NOT NULL, account TEXT NOT NULL,
   source_key TEXT NOT NULL, expires_at TEXT NOT NULL,
   UNIQUE(platform,account,source_key), FOREIGN KEY(job_id) REFERENCES jobs(id)
+);
+CREATE TABLE IF NOT EXISTS offer_verifications (
+  job_id TEXT PRIMARY KEY, record TEXT NOT NULL,
+  FOREIGN KEY(job_id) REFERENCES jobs(id)
 );
 CREATE TABLE IF NOT EXISTS events (
   seq INTEGER PRIMARY KEY AUTOINCREMENT, job_id TEXT NOT NULL,
@@ -90,7 +95,7 @@ class Queue:
                    (job_id, now, state, detail))
 
     def enqueue(self, video, title, caption, destinations, due, *, rights_confirmed,
-                privacy="private", made_for_kids=None, source_key=None, expires_at=None):
+                privacy="private", made_for_kids=None, source_key=None, expires_at=None, verification=None):
         if rights_confirmed is not True:
             raise ValueError("Confirme que tem direitos de uso do vídeo, imagem e áudio.")
         if privacy not in ("private", "public"):
@@ -115,6 +120,14 @@ class Queue:
             expires_at = utc(expires_at)
             if expires_at <= max(due, now):
                 raise ValueError("A oferta expira antes do envio.")
+        if verification is not None:
+            if not source_key or not isinstance(verification,dict) or set(verification)!={"store","item_id","title","link","price","old_price"}:
+                raise ValueError("Registro de conferência inválido.")
+            if any(not isinstance(verification[k],str) or not verification[k] or len(verification[k])>1024
+                   for k in ("store","item_id","title","link","price")):
+                raise ValueError("Registro de conferência inválido.")
+            if verification["old_price"] is not None and (not isinstance(verification["old_price"],str) or len(verification["old_price"])>30):
+                raise ValueError("Preço de referência inválido.")
         src = Path(video).resolve()
         if src.suffix.lower() != ".mp4" or not src.is_file() or not 0 < src.stat().st_size <= MAX_BYTES:
             raise ValueError("Use MP4 local de até 64 MiB.")
@@ -162,6 +175,9 @@ class Queue:
                     if source_key:
                         db.execute("INSERT INTO offer_jobs VALUES(?,?,?,?,?)",
                                    (jid,platform,account,source_key,expires_at))
+                    if verification is not None:
+                        db.execute("INSERT INTO offer_verifications VALUES(?,?)",
+                                   (jid,json.dumps(verification,ensure_ascii=True,separators=(",",":"))))
                     self._event(db, jid, "queued", "scheduled", now)
                     results.append({"id": jid, "platform": platform, "account": account, "created": True})
             return results
@@ -179,6 +195,11 @@ class Queue:
         with self.connect() as db:
             row = db.execute("SELECT expires_at FROM offer_jobs WHERE job_id=?", (jid,)).fetchone()
             return row[0] if row else None
+
+    def offer_verification(self, jid):
+        with self.connect() as db:
+            row = db.execute("SELECT record FROM offer_verifications WHERE job_id=?", (jid,)).fetchone()
+            return json.loads(row[0]) if row else None
 
     def list(self, state=None, limit=100):
         if state is not None and state not in STATES:

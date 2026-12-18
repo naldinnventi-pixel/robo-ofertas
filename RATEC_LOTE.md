@@ -9,8 +9,9 @@ ritmos diferentes, cards reposicionados e ajuste de texto para nomes longos.
 ## 1. Conferência de origem
 
 Uma oferta precisa corresponder a uma entrada de um manifesto JSON local.
-Esse arquivo pode futuramente ser alimentado pelo coletor autorizado;
-nesta etapa não há nova consulta em tempo real às lojas. Não utilize um
+O manifesto pode ser criado automaticamente pelo novo verificador de preço upstream,
+conforme [RATEC_VERIFICACAO.md](RATEC_VERIFICACAO.md), ou manualmente. O lote
+sozinho não consulta as lojas. Não utilize um
 preço verificado em outro dia, nem declare licença de mídia que não possui.
 
 Exemplo fictício (substitua link, preço e datas pelos dados conferidos):

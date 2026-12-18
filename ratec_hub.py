@@ -17,7 +17,16 @@ from ratec_schedule import BRT, next_slot
 
 LABELS = {"queued": "Agendado", "processing": "Em envio", "submitted": "Recebido pela plataforma",
           "published": "Publicado", "blocked": "Bloqueado", "needs_review": "Revisar envio", "cancelled": "Cancelado"}
-REASONS = {"offer_expired": "Oferta vencida: preço precisa de nova conferência", "target_not_enabled": "Destino não habilitado", "missing_token": "Credencial ausente",
+REASONS = {"price_changed":"Preço mudou na loja", "reference_price_changed":"Preço de referência mudou",
+           "missing_ml_token":"Token de conferência Mercado Livre ausente",
+           "missing_shopee_credentials":"Credenciais de conferência Shopee ausentes",
+           "stock_not_confirmed":"Estoque não confirmado", "inactive_or_not_new":"Produto indisponível ou alterado",
+           "verification_unavailable":"Reconsulta à loja não disponível",
+           "product_identity_mismatch":"Identidade do anúncio alterada", "title_changed":"Título do anúncio mudou",
+           "ambiguous_variations":"Produto com variações sem seleção", "ambiguous_price_range":"Faixa de preço ambígua",
+           "product_link_mismatch":"Link não corresponde ao produto", "shopee_product_not_found":"Produto não encontrado",
+           "shopee_api_error":"Shopee não confirmou a oferta", "currency_mismatch":"Moeda incompatível",
+           "verification_mismatch":"Dados de conferência incompatíveis","offer_expired": "Oferta vencida: preço precisa de nova conferência", "target_not_enabled": "Destino não habilitado", "missing_token": "Credencial ausente",
            "public_delivery_not_authorized": "Visibilidade incompatível", "missing_chat_id": "Chat não configurado",
            "invalid_bot_token": "Token do bot inválido", "telegram_caption_too_long": "Legenda excede limite",
            "missing_meta_id_or_version": "Conta ou versão Meta ausente", "invalid_media": "Mídia inválida",

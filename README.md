@@ -22,6 +22,9 @@ Guia: [RATEC_EDITOR.md](RATEC_EDITOR.md).
 ### Produção audiovisual no próprio computador
 Use o worker ratec_local.py para renderizar com imagem local, narração em português (Windows/Piper ou gravação) e trilha opcional. Confira [RATEC_LOCAL.md](RATEC_LOCAL.md). O worker não publica.
 
+### Conferência automática no Mercado Livre e Shopee
+O módulo `ratec_verify.py` liga a planilha existente ao manifesto de produção. Usa cadastro de mídias autorizado, consulta preço pela API, pode gerar o MP4 e agendar sem enviar, reconsultando preços de tarefas automáticas antes de publicação real. Veja [RATEC_VERIFICACAO.md](RATEC_VERIFICACAO.md).
+
 ### Produção em lote da planilha de ofertas
 O módulo `ratec_batch.py` lê a planilha existente, seleciona ofertas com preço, validade e mídia previamente conferidos, varia ganchos e gera vídeos locais para a fila. Por padrão apenas simula o planejamento. Veja [RATEC_LOTE.md](RATEC_LOTE.md).
 

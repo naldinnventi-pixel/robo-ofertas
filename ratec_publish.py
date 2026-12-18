@@ -179,7 +179,7 @@ class Publisher:
             return "needs_review", "remote_result_uncertain", rid
 
 
-def run_due(queue, *, live=False, env=None, publisher=None, now=None, limit=20):
+def run_due(queue, *, live=False, env=None, publisher=None, now=None, limit=20, verifier=None):
     env = os.environ if env is None else env
     publisher = publisher or Publisher()
     results = []
@@ -207,8 +207,28 @@ def run_due(queue, *, live=False, env=None, publisher=None, now=None, limit=20):
             except (OSError, ValueError):
                 state, detail, rid = "blocked", "invalid_media", None
             else:
+                record = queue.offer_verification(job["id"])
+                verified, verify_reason = True, None
+                if record is not None:
+                    if verifier is None:
+                        from ratec_verify import recheck
+                        verifier = recheck
+                    try:
+                        verified, verify_reason = verifier(record,env)
+                    except Exception:
+                        verified, verify_reason = False, "verification_unavailable"
                 if expiry and expiry <= utc(now):
                     state, detail, rid = "blocked", "offer_expired", None
+                elif not verified:
+                    # Reasons are stable codes; never persist arbitrary exceptions.
+                    reason = verify_reason if verify_reason in (
+                        "price_changed", "reference_price_changed", "missing_ml_token",
+                        "missing_shopee_credentials", "product_identity_mismatch","title_changed",
+                        "inactive_or_not_new","stock_not_confirmed","currency_mismatch",
+                        "ambiguous_variations","ambiguous_price_range","product_link_mismatch",
+                        "shopee_product_not_found","shopee_api_error","verification_mismatch"
+                    ) else "verification_unavailable"
+                    state, detail, rid = "blocked", reason, None
                 else:
                     state, detail, rid = publisher.send(job, c, video)
         queue.complete(job["id"], state, detail, rid)

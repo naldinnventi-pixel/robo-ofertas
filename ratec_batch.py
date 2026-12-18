@@ -90,6 +90,7 @@ class Offer:
     voice: Path | None
     expires_at: str
     style: str
+    verification: dict | None = None
 
     def summary(self):
         return {"id": self.key[:12], "title": self.title, "category": self.category, "price": brl(self.amount),
@@ -129,6 +130,15 @@ def make_offer(row, review, base, now):
                 discount = int(((candidate - current) * 100 / candidate).to_integral_value(rounding=ROUND_FLOOR))
         except ValueError:
             pass
+    verification = review.get("verification")
+    if verification is not None:
+        expected = {"store":store,"item_id":(row.get("ml_id") or "").strip(),"title":title,
+                    "link":link,"price":str(current),"old_price":str(old) if old and discount else None}
+        if not isinstance(verification,dict) or verification!=expected:
+            # Um desconto inferior a 1% não é mostrado nem precisa conferir referência.
+            if not (isinstance(verification,dict) and verification=={**expected,"old_price":str(old)} and old and not discount):
+                raise ValueError("verification_mismatch")
+        verification=expected
     # Mesma oferta e preço não voltam à fila apenas por renderizar outro MP4.
     identity = (row.get("ml_id") or "").strip()
     product = store + ":" + identity if identity else link
@@ -146,7 +156,7 @@ def make_offer(row, review, base, now):
     caption += "\nConfira preço, frete e disponibilidade no momento da compra.\nLink de afiliado: " + link
     if len(caption) > 1024:  # limite mais restrito entre os destinos suportados
         raise ValueError("caption_too_long")
-    return Offer(key,title[:100].rstrip(),category,current,discount,data,caption,photo,voice,utc(expiry),style)
+    return Offer(key,title[:100].rstrip(),category,current,discount,data,caption,photo,voice,utc(expiry),style,verification)
 
 
 def load_offers(csv_path, approvals_path, now=None):
@@ -246,7 +256,7 @@ def prepare(queue, items, destinations, *, limit=3, records=(), privacy="private
                 for dest,(due,basis) in slots().items():
                     enqueued = queue.enqueue(video,item.title,item.caption,[dest],due,rights_confirmed=True,
                                              privacy=privacy,made_for_kids=made_for_kids,source_key=item.key,
-                                             expires_at=item.expires_at)
+                                             expires_at=item.expires_at,verification=item.verification)
                     jobs.extend({**job,"due":due,"schedule_basis":basis} for job in enqueued)
             results.append({**item.summary(),"status":"queued" if jobs else "duplicate_or_no_slot","jobs":jobs})
         except Exception as exc:

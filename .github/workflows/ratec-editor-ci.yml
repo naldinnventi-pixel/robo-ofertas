@@ -6,6 +6,7 @@ on:
     paths:
       - "ratec_editor.py"
       - "ratec_batch.py"
+      - "ratec_verify.py"
       - "ratec_local.py"
       - "ratec_queue.py"
       - "ratec_publish.py"
@@ -25,6 +26,7 @@ on:
     paths:
       - "ratec_editor.py"
       - "ratec_batch.py"
+      - "ratec_verify.py"
       - "ratec_local.py"
       - "ratec_queue.py"
       - "ratec_publish.py"
@@ -70,7 +72,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Verificar sintaxe
-        run: python -m py_compile ratec_editor.py ratec_batch.py ratec_queue.py ratec_publish.py ratec_hub.py ratec_local.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py tests/test_ratec_local.py
+        run: python -m py_compile ratec_editor.py ratec_batch.py ratec_verify.py ratec_queue.py ratec_publish.py ratec_hub.py ratec_local.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py tests/test_ratec_local.py
 
   windows:
     runs-on: windows-latest
