@@ -687,7 +687,8 @@
     "shp_58250941930": 1797631825.7524993,
     "shp_58270300105": 1797632423.37991,
     "shp_22393850703": 1797632423.37991,
-    "shp_58253326285": 1797633024.6593053
+    "shp_58253326285": 1797633024.6593053,
+    "shp_58262473611": 1797633622.9572034
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -695,7 +696,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Placa De Vídeo Amd Radeon Rx 590 8gb 256bits Pcwinmax Gddr5": 471,
     "Adaptador de Tomada Ultra Resistente de Porcelana para Secador Air Fryer Benjami": 472,
     "Lavadora De Alta Pressão War Shark Carro Profissional Portátil Amarelo": 473,
     "Fita LED RGB 5 Metros – Luz Colorida com Controle, Ideal para Quartos, Salas e G": 474,
@@ -994,7 +994,8 @@
     "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodi": 770,
     "X55 Fones De Ouvido Para Dormir Bluetooth 5.3 Sem Fio HiFi Estéreo Com Cancelame": 771,
     "Mouse Pad Gamer Profissional Dragão Chines Japonês 70x35cm Desk Pad Speed 1856": 772,
-    "Carregador Lightning Turbo Para 11 12 13 14 Pro X XR 20W Cabo Tipo C Lightning": 773
+    "Carregador Lightning Turbo Para 11 12 13 14 Pro X XR 20W Cabo Tipo C Lightning": 773,
+    "Suporte Roteador Parede Sem Furo Fita Adesiva Organizador WiFi Universal": 774
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1028,8 +1029,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 16,
-    "geral_pg": 11
+    "busca_idx": 19,
+    "geral_pg": 12
   },
   "tiktok": {
     "usados": {
@@ -1092,5 +1093,5 @@
     "expira": 1797638815.7151856,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "1yTgn3wF0YcWa5wdCSid+UrH983nji1Q+dlLdTmO1DqaIyyGNmxwb8zVX8eCkfNFXuV64QAROvr2TqdfoShBawcbjHrVJkWx6dLSQN9CvQSb/xHIFyGrCSvE2U1vQLLgK+dpsBxJyTYz5jo5p9YTbCCx45KnUaMPAVfPcQNX7Z/B39xmH/ioEEbCnpDMv9dmwyzUu+/La8liht1UxbG/+4ik5mYQRpkz5FXc90m6IrsJ/zTkF60VWUAAp5N3HlfmWwSzuzwNRTBVhEB+V4MusOhKtB8N5itRJkwUkiHBMdAlFE27FLNOTp2fQN1B8JL/+EhUiYeTC+XRJTSKLdaBZ2RYx6eRMwM6d7DXdLL2JepQTUHa13k+b9Zkrub3njK7yw7xrs2I6DmeY4HGGxsETObCda7BPgbCSnTkci5lg5RVBL7VrzVkAsOFWqjwyDCMW1atwhV0IqNUKSloAsKGlss801vEaZ6mkmIRBxeUOouW+/EwLz3y+ZNjhPSP7IJEQjjmrahD9e2NfEwfua5McLtxnYzK"
+  "cofre": "9eI0U3df/jXekPGJyEmEjsA2FMQBCAYjZGRE95+J3jwjZll56ihxOBVdXLmXRXDfYG525XFeM2RZzTwCbP5bGq0IWjTOtDD2CZGAUr2Sw0WkgxFDLoa4EMwfhW5pCa5G8+y/i8vUeb983i06oHVNERtC0Fgz/vsL0F6zapJWczzOPM+SlM1t5k9oGnHnO+/bqGa1a9jmHKBsCiNr8DQ2Y2sOpcivisS8WnYjgt1yTRT/wTJFn9RmFspQ8FsohvjLgSIz6HnE/2Sbakwc/j27pLaT3c/I1SD7+Qgrj/ykcZimb++mZDYl0v7CrOooB4/PopawYLu+xPeZjNxbaODo3ro2XmLkk9lTLBfrYlVQrv9ybQoLYXWFHSb8ppDOe3AHB6jMETnea8Oicm1sLrXhmB65kDeMjs73uSkbwbuKdBOHoTuqmu1FZLH3oV0JU4yct57s8Ia1e/FroXHJIWnV4saM6K7mCigLgYpkwuFMXJGz7twRiEnq9dIu5oKHbok+BkZIr4GgqxFsVirVbPqY9kvYyfHB"
 }
