@@ -8,7 +8,7 @@ Este documento descreve a evolução incremental do Robô de Ofertas. O objetivo
 - Editor audiovisual inicial implementado em ratec_editor.py, com renderização local, quatro cenas e movimento de zoom.
 - Análise editorial inicial implementada em ratec_analytics.py, somente leitura e sem serviços externos.
 - CI isolado executa testes, verifica sintaxe e gera prévia MP4 para revisão.
-- Validação no GitHub Actions: 16 testes aprovados após as melhorias de segurança e compatibilidade e vídeo de teste renderizado em 1080x1920, 30 FPS.
+- Validação no GitHub Actions: 18 testes aprovados; os três ritmos também geram MP4s reais no CI e vídeo de teste renderizado em 1080x1920, 30 FPS.
 - O editor aceita também os nomes de campos de oferta usados pelo seletor TikTok atual, mas ainda não está integrado aos fluxos de produção: os geradores antigos e os workflows atuais permanecem sem alterações.
 - Download de imagens restringe HTTPS público e bloqueia destinos privados/locais; o relatório editorial usa somente curtidas e visualizações efetivamente coletadas. Painel, atendimento WhatsApp Business, integrações multicanal adicionais e automação editorial continuam planejados, não entregues.
 
