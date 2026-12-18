@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 34
+    "vitrine_idx": 11
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -497,7 +497,11 @@
     "shp_23698065593": 1797582628.4509752,
     "shp_20398291119": 1797582628.4509752,
     "shp_58201950240": 1797582628.4509752,
-    "shp_58261918789": 1797582628.4509752
+    "shp_58261918789": 1797582628.4509752,
+    "shp_22298339687": 1797583221.1404982,
+    "shp_56855656714": 1797583221.1404982,
+    "shp_58258082046": 1797583221.1404982,
+    "shp_58213795337": 1797583221.1404982
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -505,11 +509,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Selfie Stick Tripé 1.8M/2M/1.7M, 4 Eixos 360° Rotação Anti-tremor+ Controle Blue": 268,
-    "Monitor Gamer Samsung Essential S3, 24\\": 269,
-    "Notebook VAIO FE16 AI PC Intel Core 5 320 (Superior ao Core i5) 16GB RAM 512GB S": 270,
-    "Fone De Ouvido Bluetooth Orelha Gatinho Infantil Led Sem Fio": 271,
-    "Kit 10 Marmita 900ml - Travas Hermética Premium BPA FREE Alta Vedação Freezer Mi": 272,
     "Placa Captura Video 4k Hdmi Usb 3.0": 273,
     "Controle joystick sem fio Playstation Dualshock PS4": 274,
     "Smartwatch MINI 38MM PRO Com monitor De Frequência Cardíaca Do Computador São Pa": 275,
@@ -804,7 +803,12 @@
     "Macaron Teclado Fidget Chaveiro ASMR Clicky Interruptor Mecânico Brinquedo Alívi": 564,
     "bobina picotada sacos plásticos saquinhos para alimentos freezer microondas": 565,
     "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 Azul 40 Br": 566,
-    "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case FLUX": 567
+    "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case FLUX": 567,
+    "Creatina Monohidratado Pura 600g Dark Lab - 100% Pura": 568,
+    "Mouse Gamer Wireless com Conexão 2.4GHz Estável": 569,
+    "Panela De Pressão Elétrica Digital 6l, Fmaxx, Inox 1000w": 570,
+    "Calça Jeans Baggy Masculina Balão Larga Carpenter Streetwear Skatista Wide Leg P": 571,
+    "Dissipador de Calor Para SSD NVME e Vídeo Game com Thermal Pad": 572
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -828,8 +832,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 5,
-    "geral_pg": 6
+    "busca_idx": 8,
+    "geral_pg": 7
   },
   "tiktok": {
     "usados": {
@@ -860,5 +864,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "NG9L6WopkgPS1yks1EN5EDJjqEaKOahoL8/uHD6zflEo2dpAUEhTlAclEvIKtVxmhtj8WgkX3VJuidQqXce6aH/LMDmkEOkNiKqDQ2eh5AfYRH6cQCLUPSZT6wRUUpv5Vj3MdAEGrtLH4QAwtFo89733bP6VF+wUqa9SDrxkD8l4M4jMUPscoMWS7JmvTTv5Sn/dCndQEM/1HZ3qEevFSUSpX6Wwb/W4nHuuHIRlcXX8xsVQ2LRfsyfWQRMlOb7aaxaDwg3PacPQQ0NWShJfPPuta/JxDNIpAqBfJNxs/8tTrn/RO+4VcMxAzx/C2NTkhYauzW3eMe76JyUDc07M/6drIlQbCVi4u1IV7vWRIvfFDaE2xbb6suOCsWd071wjz7UJnnSxK91VB98sUD6uJGiG0bACfQW/kDzj3yLMyEnqKPFolSJFhGbmWzua1MU1QguxvLOxN3pbb315EuCo9yDfd4LgwXri4gk44iXtYBmzlDcknyi9lU6SR6IZgcygwYfinvJ1l56lq0/ZUwAJehKFL9GA"
+  "cofre": "TnuATaDaLFtfjnbBeryvRRhUCO09tc7CYc8aejZue6L6FsEDiohSK7kgB9T1SOOAsmg3jn/qnda1q4UVotBs1HA3vgqMHwlqBzqEGzZlYkbAQlXRTyEac+JI8nCWINXjjVepyrKhI2V2xAUsTXbLCKaudmTwNEtkj7nGZpeLztoYmnajti23+6XEH9O8dIlVYx2oPv5dRKehXp8lFYpe2jn3zb6I+6ByJsdxbvbqFZ1QdrWktXlHIUrtlyWKdrPAU67LQ9e7nsHnP3qd3Un90R4q2nEI1R3b5ltvgovo57RXFnKyxcOSaK73Bx+fN7dBlRpK+PGzjPKsK+nqvue+SYh60K6+Iu9euJGyQEVpgvPrzxOe2zlrlaUd8IbMXQLUcnlmxchtnXmaFlsdGAyh6/3GyUmj+8LUwk9CpsmNg0seX+JHMOCBM2B3JGllUCA3Lak0TUPXZ0dnO3IWDlrl5FxnVEx2wIKQxWJ5W+Rhy1U0FlzRUCcRX11vyQlEGsmMETcNaekXZjSRdPzJyKavFgKYJ+AP"
 }
