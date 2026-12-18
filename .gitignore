@@ -1,4 +1,29 @@
+# Secrets and local configuration
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+token.json
+*_token.json
+
+# Python
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Generated media and temporary output
 saida/
+tmp/
+temp/
+*.tmp
+*.log
 midia/tiktok.mp4
+midia/nativo.mp4
+midia/whatsapp_cartaz.jpg
