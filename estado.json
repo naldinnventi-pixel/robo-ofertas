@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 6
+    "vitrine_idx": 10
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -396,7 +396,12 @@
     "shp_27079559706": 1797570042.601919,
     "shp_22299158636": 1797570042.601919,
     "shp_58259936226": 1797570042.601919,
-    "shp_23898806465": 1797570042.601919
+    "shp_23898806465": 1797570042.601919,
+    "MLB4674244069": 1797571238.5410993,
+    "shp_23598387814": 1797571238.5410993,
+    "shp_21198282551": 1797571238.5410993,
+    "shp_22297104999": 1797571238.5410993,
+    "shp_20599305295": 1797571238.5410993
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -404,11 +409,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Teclado Magnético Aula Hero68 He 0.01mm Rapid Trigger 8000hz Cor De Teclado Bran": 149,
-    "Fone De Ouvido Para Capacete Moto Bluetooth Sem Fio Rgb": 150,
-    "Babá Eletrônica Video Baby Noturna Sem Fio Recarregável Branco Estary Shop": 151,
-    "Placa Mãe Asus Prime A520m-r Am4 Ddr4 M.2 Chipset A520 Hdmi Preto": 152,
-    "Teclado Gamer Semi-mecânico Rgb Anti-ghosting": 153,
     "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Game": 154,
     "Kit Mobilador One Hand Gamer Completo Para Celular Com Teclado + Mouse Gamer Led": 155,
     "Placa De Vídeo Zotac Geforce Rtx 3050 6gb Gddr6 Pci-e": 156,
@@ -703,7 +703,12 @@
     "Power Bank Solar 10000mAh Carregador Portátil Bateria Externa Para Xiaomi Androi": 464,
     "Teclado Gamer Attack Shark R85 He 75% 8khz Magnético Rt Rgb Lunar Português Bras": 465,
     "Mochila Bolsa Reforçada Notebook Resistente Trabalho Faculdade Coreana": 466,
-    "Smartwatch D20 relógio Colocar foto com tela hd y68 bluetooth com lembrete chama": 467
+    "Smartwatch D20 relógio Colocar foto com tela hd y68 bluetooth com lembrete chama": 467,
+    "Furadeira Parafusadeira Elétrica 26v Sem Fio 2 Baterias 35nm 3/8 10mm Com Maleta": 468,
+    "Fone De Ouvido Capacete Bluetooth Moto Comunicador Sem Fio Lançamento Com Visor ": 469,
+    "Kit Setup Gamer Completo Teclado Uma Mão Mouse Gamer LED RGB Mousepad 30x90cm Hu": 470,
+    "Placa De Vídeo Amd Radeon Rx 590 8gb 256bits Pcwinmax Gddr5": 471,
+    "Adaptador de Tomada Ultra Resistente de Porcelana para Secador Air Fryer Benjami": 472
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -727,7 +732,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 22,
+    "busca_idx": 25,
     "geral_pg": 2
   },
   "tiktok": {
@@ -759,5 +764,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "aywgJhwt5YjS/d/f9wGcDu6LVWsejh/2ea/M4yBm4GEtYPMTd8vVk2DW7GmgXzQSrIvdvnKVrHYED44eAmJfq3+T219BGP8SXDfgBLoA4xyhcgg/P/hloqv75hxUFrAgDaEa7dMuFSSL6W/DgVRECi68hWqO8aHziwOaPP30xFzDj21YHv8u8yixadarV6Tsp7an/QtkXyZ6BHuZnbsgXUl7jPgyogSTjjm1fNPaz7zbYe32uJ5RU6A0CylHv9zDvWRZSOhxupkSV2xPGTBP1nWYuGVjOSbIE8uzdTFMmaMpvkeh4UuypJ7/aoFu2lOG1XNobHmN1CSQEQ6YGiAe8mBC4MCAYHeAlJ7L6GdyJcTJGfHOV6bIBffZxvyFoVuzptv2FtB4/FV8m5cfwy/TjINj5lBkezsDJzpBkIuxMddivQgcx49tJEyeQlxA3abbe7hq07CBt2tpEZankMpUowbqqYDmwVKX8pVIjBrtinawTLdtifuAu+DqqoZeDZrJvqdR1SS1fCpGyCEMdceQ7ZBAVZTM"
+  "cofre": "bs4F9fnx66iOCsEuKf3r9PWHYrtSihFPFC4oZ4Iq2P9tCKe23H7sjDE+oAzkhHpyTl00Y0Bg2iWKudicHq0IB5PDAaNSonHJv92k8bln+7JNJi8YAtjFKtYuQw2q3tjZWMVChMItvOkQv9m+jcS4uKYKUijsC8YAidGRHD7KwpP1U5LMuKVypyxBQ6YWLtIVY22XsZ4srHWy4qQYqFka7HX4UgO8H42z2OyxSda54bU4/aCoG+QCHNB6ms2IOFslw5k77cmfePf9rUfhcwq1T6V3I+Gg76qMIR4cUlmuZMZdvviNHY9S5K+ziCHQAj7MLGik/s6E8p3L6Wtnnn3+VsFJC9DfqstFXjRRpwYLaEgPfPWSUWxS70U99+Z/tcp0DhlyVa2iW5NmKOWDXfsUpq0vOiqzSSPINppevrSw+DNL2koNoNEquQKNP5ufi1lyVnaSzPZuAkO4AWpvwJrDyeMqyj6PHipsxkxlaBFKENSQb+OwKQg8TTyFvCntb4GMDKy8HNiFBE0NgRAbPVmTDoqUCuD4"
 }
