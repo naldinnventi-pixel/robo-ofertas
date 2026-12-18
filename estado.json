@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 8
+    "vitrine_idx": 12
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -513,7 +513,11 @@
     "MLB8024593244": 1797585024.701128,
     "shp_58200879255": 1797585024.701128,
     "shp_23894229861": 1797585024.701128,
-    "shp_22697451515": 1797585024.701128
+    "shp_22697451515": 1797585024.701128,
+    "MLB3371545077": 1797585625.732567,
+    "MLB3675935899": 1797585625.732567,
+    "MLB5435494085": 1797585625.732567,
+    "shp_58209502817": 1797585625.732567
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -521,11 +525,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W": 288,
-    "Monitor LED 20 Brazil PC 20WR - 1600x900, 75Hz, 5ms - HDMI/VGA - Preto": 289,
-    "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50": 290,
-    "Fogareiro Fogão De Indução Cooktop Portátil Elétrico 2 Bocas 2000w": 291,
-    "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina ": 292,
     "Hub USB Type C 8 Em 1 Com Leitor De Cartão Divisor 3.0 2.0 SD TF Docking Station": 293,
     "Cooktop 2 Bocas De Indução Freezone Midea Cor Preto": 294,
     "Controle Remoto Universal lg smart tv C/Pllha": 295,
@@ -820,7 +819,12 @@
     "Microfone Condensador P2 3,5mm com Tripé de Mesa e Cabo para PC Notebook Gravaçã": 584,
     "Novo Smartwatch Relógio Inteligente Assistente De Voz Bluetooth Chamada À Prova ": 585,
     "Placa De Vídeo Gigabyte Rtx 5060 Windforce Max Oc 8gb Gddr7": 586,
-    "Frigideira Eletrica Antiaderente Chapa Assadeira Grill Multifuncional 600W 110v ": 587
+    "Frigideira Eletrica Antiaderente Chapa Assadeira Grill Multifuncional 600W 110v ": 587,
+    "Parafusadeira Furadeira A Bateria 12v Bivolt Com Acessórios Amarelo 127/220v": 588,
+    "Mousepad Gamer p/ PC Diversos Tamanhos Estampas ALEATORIAS": 589,
+    "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com ": 590,
+    "Fogão Cooktop Elétrico 3500w De 2 Bocas Universal Panelas Preto 220v": 591,
+    "Suporte Tv E Monitor Fixo Universal LED Smart LCD Original PIX 10 A 100 Polegada": 592
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -844,7 +848,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 17,
+    "busca_idx": 20,
     "geral_pg": 7
   },
   "tiktok": {
@@ -876,5 +880,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "y1ahdJgaReZBVQQnmO2G8JEtPO7qQt21y/4sn+3kXzcX/KJhnhrO066za3JRalY8zLMFnfn9ljXsZVSUkZ3je/LSlyW1ysvO8Bdy5uTQR61eafr+9+P7pE74GYpwyu43SkbnPblV0DMFWckwDcdDLoS6NF0DLjVeli/feScoPFRMkLGqYp1uFvBaYHA/bcJYJChNXYRn4XgBPlO7KEkO1JBvDBhUpO7ZzyhyuJmRT1dF4+7rjNdSwfG/cIzl42MlQwiuDbaNGXTaSLk6jrjBq871aoKQsuGuzvYU4le2LSqCDQyagV7SPcMO7FsDcUlnhu6UpaSN5guTHZruCuE1y3f1x/ZH4qdzJ83oAiGUldhdWJIBZ7b9y72JdKtDh/Y05TDGl0JUiagvN1HdqYSD4er56L3QpXsQxErVgnga2Nm3ni53QufNqm3LF2SXuU8gQFYZPMqZT22mWfA2sRhThe9sXSZONHXmOBUArQMtjTkp8lGPjq82FISg7ngAALUMF8EIKDU9R7wHduqIDOqcFlQDXNEO"
+  "cofre": "+guEjFDWF/l0tWxL1v1ICHUPk4tDpFRxCezPhTn3bqvXFHxuvJVC6eZQ3N04p6Dc/qoSh7vG2xyWP40XkhhPaiskWy+U69i9LNghpeNG5Adm7PaQrXDuY3Uqf7xWK2v5QhLAg3HoSW3kt+kvrdkSNEvC94Hk6DNAkbV6c5PjgHt1ypaCZ7O5CMKATgGBYaba3DAAFGJWcZ6OSe3kdtEPr3aDP5Sc4BI5kfrw3fFIrk8H7sKxmhbqQXDQ8E6TBpGJiwCtnwm2SY8g+QdC23OcgpP13qb0LTg8ZcEsdPNuudmfYvgZP1Inwvw6KVxhLUTsKwcdsdBjQfzu5LLEiCi7vgSmUXV201QQmhSDB6rx9NTyRltJ76DZksv+jcbKzWr5Ydc4wjXGa9QJ1k3tTiXYTQvCfF/w0bX5+247QeMrYl6zXESWZrVcV6yVhD3dZPvJyVwq0bldg4fEzKGwMGbViCjW4V+brjncpVGKwoo1PKxREW0yXH4DTgDW2fBH0CK1QVz80k9wkawJPeCM60dp4RHtBqi9"
 }
