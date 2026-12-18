@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 22
+    "vitrine_idx": 26
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -345,7 +345,18 @@
     "shp_22798875695": 1797564023.1270459,
     "shp_49605037206": 1797564023.1270459,
     "shp_58258418041": 1797564023.1270459,
-    "shp_23093869008": 1797564023.1270459
+    "shp_23093869008": 1797564023.1270459,
+    "MLB7026289384": 1797565235.7866614,
+    "MLB7891706006": 1797565235.7866614,
+    "MLB5759865652": 1797565235.7866614,
+    "shp_58267133232": 1797565235.7866614,
+    "shp_58217601055": 1797565235.7866614,
+    "shp_28011970033": 1797565235.7866614,
+    "shp_58216558488": 1797565235.7866614,
+    "shp_18499853587": 1797565235.7866614,
+    "shp_58214190303": 1797565235.7866614,
+    "shp_58256611329": 1797565235.7866614,
+    "shp_22799024930": 1797565235.7866614
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -353,11 +364,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Pcyes Projeto Edge placa De Vídeo Rtx 3050 8 Gb Gddr 6": 95,
-    "Câmera Eletrônica Portátil App Babá 360 Visão Noturna 1080p 127/220v Branco": 96,
-    "Placa De Video Clanm Amd Radeon Rx560 4gb Gddr5 128bit Hdmi Dvi Dp": 100,
-    "Placa De Video GeForce RTX 5060 8Gb Asus Dual Oc Edition": 101,
-    "Fonte Alimentação Xpg Kyber 750w 80 Plus Gold Com Cabo Preto": 102,
     "Placa De Vídeo Rtx 2060 Super Com Ray Tracing": 103,
     "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto": 104,
     "Placa de vídeo Asus Dual Geforce Rtx 5060 Ti 16gb Gddr7 Oc": 105,
@@ -652,7 +658,12 @@
     "Pasta Sanfonada A4 12 Divisórias com Elástico em Polipropileno Escolar e Escritó": 414,
     "Notebook Positivo Vision C15M Minitela Celeron 8GB 128GB eMMC - Windows 11 - Tel": 415,
     "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB02": 416,
-    "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case": 417
+    "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case": 417,
+    "Lume&Lume Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Rob": 418,
+    "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal": 419,
+    "Fone P47 Bluetooth 5.0 Sem Fio | Estéreo Premium com Microfone para Celular, Esc": 420,
+    "Monitor 19\" Polegadas 75hz LED C/CABO HDMI, VGA Para PC Notebook Escritório Game": 421,
+    "Notebook Positivo Vision i15M Intel Core 3 N300 8GB 512GB SSD Windows 11 - Wi-Fi": 422
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -676,7 +687,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 4
+    "busca_idx": 7,
+    "geral_pg": 2
   },
   "tiktok": {
     "usados": {
@@ -707,5 +719,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "+ONqseqCphryQRzz2TNFVpVGrYV+TvzuUIWH0bG38vH8sJpv8cMIw/n4y5sme7JUXW5Vot4I3QN83W5bgHnRkDMpuX6rbDG6Umv0qnZTPcDauSYuMbk3UOWdEKR68BP27NPLDA3LRg2EdgwX54Lhu6R0wihJLu2QqOnbjZpjwX6VF1clhDyy7/4mV1SfSfYlSsJVRX5FP06aoLbExiNI01FGQUPSaVgbcTUh8zHuDSCRsn0r8ktGFLK5S6itdxlc4FjfLDMBm1QAwQhcFKfPHVeoJ7UOqhmHERYIZhqEbztwuumCB5MbKoaKb+rZgv0HS62zUmcWvga7hzgaeu9cNR8PXAfyGlyQ7tMr++ErnhNbi9hgLqFj1boKEzZvzTJWs9l+jfwxKLoss4vYPK9x0iFe5MAi5JZVnt57AyieKa3bjyenwW/H48hb7efzLEw1e61E04iN9oyZN9GfOUl3n2HvNcfrO/eTytFBijEZsKNKEi7Zo0kqxMD98hVTQst58kEkaqgjSLZrbC8tzlzgNED4/Ew8"
+  "cofre": "rygiGeNMFUMH5E9jqnliukx9wveHQRrNqOwK6u24wwbQbQDVUznZr+LlVtJytw3DZuV1HGEAed/BilucwAIsm7fGQeVNJTovUBmGhqdEG0kUfECoxbye+aecrm4MFzh5QmdA4OrbWlZ/fmg2g9rUmO54If77Ek18jUQJFO5YWEPbGuGLoDcHq2TSPxT3usYmE7UKw2flmCeAOO+jWrIsscWOr0A4n8HjJZCXXs5d36mvp7wSAb7ODsIhYGKBZt9OjUdr5lHsZlfS78IXZbjCiK0iKIuT1XXiZaeoRESSRmYIstxGbUUF5GWhnKT+7RihFCaqYFK8k2rAiZdGWJZHpX3ff5WYN6qwQVPqSg5MQZ4JxTIxV+K5x916JAFIFtbF4maa9Qv+DbSyKoR5cTBYXb27jP3boJJvWHslc81EOSOhvQTQUcTHXZYL5vN5liNYB8vbVhlEMKO8zjQhQWjQRgy8XtMtajx1AS/hIagnYIzoA4z37v/+msSX3U/Lr5KFJlg8v7olOtj0McdsG1+wVf0ycJWV"
 }
