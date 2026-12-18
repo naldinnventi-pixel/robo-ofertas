@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 14
+    "vitrine_idx": 18
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -405,7 +405,12 @@
     "shp_22697063003": 1797571833.56361,
     "shp_20099202888": 1797571833.56361,
     "shp_19699841961": 1797571833.56361,
-    "shp_58205469373": 1797571833.56361
+    "shp_58205469373": 1797571833.56361,
+    "MLB6225162726": 1797572415.6802413,
+    "MLB5556879979": 1797572415.6802413,
+    "shp_23393729993": 1797572415.6802413,
+    "shp_46360468172": 1797572415.6802413,
+    "shp_58256810554": 1797572415.6802413
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -413,11 +418,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Dissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5V 3 Pinos Aura Sync": 159,
-    "kingston HyperX FURY DDR4 Branco 16GB 8GB 4GB 3200MHz 2666MHz 2400MHz 2133MHz PC": 160,
-    "Gabinete SSD De Protocolo Duplo M . 2 NVMe NGFF SATA Type C Caixa De Disco Rígid": 161,
-    "Suporte Ajustável Vertical Para Placa de Video GPU HD PC Colorido": 162,
-    "Fonte Rise Mode Elektra 650w Rm-psu-elk-650-b Para Pc Preto": 163,
     "Placa de video gamer nvidia geforce gtx750 gddr5 4gb 128bits": 164,
     "Webcam Full HD 1080p com Microfone Embutido - Widescreen USB, Ideal para Videoco": 165,
     "Cadeira Escritório Giratória Viena Ergonômica Tela Mesh Base Cromada 100kg Confo": 166,
@@ -712,7 +712,12 @@
     "Fita LED RGB 5 Metros – Luz Colorida com Controle, Ideal para Quartos, Salas e G": 474,
     "Forma De Silicone 1 ou 3 peças Para Air Fryer Forno Fritadeira Assadeira Reutili": 475,
     "Repetidor WiFi Profissional 2800m 6 Antenas Roteador Amplificador de Sinal Modem": 476,
-    "Adaptador Usb Tipo C Hdmi Dex Samsung S20 S21 S22 Macbook M1/3 EM 1 Hub": 477
+    "Adaptador Usb Tipo C Hdmi Dex Samsung S20 S21 S22 Macbook M1/3 EM 1 Hub": 477,
+    "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB Cruzer Lâmina 2.0 Flash Drive Pen Drive": 478,
+    "Controle Remoto Para Tv Philco Smart Tecla Netflix Globoplay Youtube Prime": 479,
+    "Mini Aspirador De Pó Robô Automático Inteligente Doméstico E Recarregável": 480,
+    "Notebook Acer Aspire 5 A515-45-R2A3 AMD Ryzen 5 5500U Windows 11 Home 8GB 512GB ": 481,
+    "Monitor Led 21.5 Full Hd 75hz Widescreen Cor Preto": 482
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -736,7 +741,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 28,
+    "busca_idx": 31,
     "geral_pg": 2
   },
   "tiktok": {
@@ -768,5 +773,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "gz0VPkYd+flVxF5mXLxh4PdPMQ1xylAcfcg6JY7boRdOELTADrPys2gB7twDFVtR+vRB/SupMR5pGOLPXM0mUSCXy7b7vTwzDyMd63KK/I33cGzJg7PXdUdH89lwkOCz6+1lDhkZCsj/4AqKLoVG5k2pTjbOLD+/365zJDt8ItoyphOsQHgjIkzovxOMWY3hm6BR56oj3CulcEmsYJNT4Y7Jzzfz+dHX670d0yb7YlVLvq2n9NQDhBNgfeN3LxTXuRw+nAJY/9d7lCA4bmmhJOvqIgJ3b9cHaYcMXjA0U8F7FJak/k8gJJqInQU2qvojdLNixfMJLZrKSknvUVjk9WHtrQgXPF+95j0ou2IdpCqP51kBqOPnNS3E1igf7VAjvjCfzB7V7gM7v5Ahi1OBzDslFOWukrGvWiHLdSnQ7tctOJauqPbaLbwvdI3WiIdYfak+KBK8NRQ42vEyHl3lMKw91FBJ4TsqoS4aDlbQeChihf5UYRxdHMxLcuMBMkhsnKC3kOFQ19a+MxZgcc+6500WJ+mP"
+  "cofre": "EAemiXv2GUm7rtYDxF/D0jyQsezCN49nO3ssNE1UyBUPhTlpK6FR2b9+OAaB/E4gL/1a6MS/IU9HuMqXsevACwvWMtc+SI0zAq2p8yXnP4RmiUlKlNcgQkPvhKZtmibosrbs45RF/VWzX1jaR98pVjY9VntiL8/ELt3VILWlcI6H+jgLIwNtD49olOzHma7jYCL6mS/HGmkP2oB3SSUUlBJ6AljYPD4dTEGCu5MD9InT90BpjCGsrmpsafh0eCBt71bmrFKVbJmtNN0CeBxVyUr2uriT+E0tByRZ9SmDKh9kOb9ACnRV5+PrTJbuHbU+kzXz5IPA81xkejE3dyhABRMZ96RV0UDCAlg3jGG8zj+Ul1pdblstauTsFRvh1J+5AtOkZj7ROc1vEiqBTuvA5IRxq2zm3YAaXNWbi11Sbl1NyfiNloGFTrC4Hb+cNBwkyogS45c5M7puhdC6kiJEqcNHG1tDeaxzUPmiRkz2kptPIwIGMCQzZeTBAKOiI36utQzE5vBQ11NRLgc/28cOMUuJ2tw6"
 }
