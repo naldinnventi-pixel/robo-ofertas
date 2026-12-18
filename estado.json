@@ -545,17 +545,17 @@
     "shp_22198558430": 1797589824.6604505,
     "shp_18197678149": 1797590417.1805274,
     "shp_14265638213": 1797590417.1805274,
-    "shp_22393661739": 1797590417.1805274
+    "shp_22393661739": 1797590417.1805274,
+    "shp_8514428979": 1797591022.7699564,
+    "shp_58250947403": 1797591022.7699564,
+    "shp_23793138623": 1797591022.7699564
   },
-  "ultimo_update": 975740735,
+  "ultimo_update": 975740736,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Papel de Parede Autocolante Textura Madeira 5m x 45cm, Impermeável Removível, Id": 329,
-    "Fone de Ouvido Gamer Bluetooth Fone TWS Gamer Com Redução de ruído original": 330,
-    "Dissipador para SSD M.2 2280 NVMe Gamer RGB Delta-CN510 5V Aura Sync": 331,
     "Suporte para Monitor Mdf 37cm Home Office Mesa Gamer Ergonômico Base Apoio Mesin": 332,
     "Ventilador de Teto com Luminária Controle Remoto LED 6 Pás 3 Cores de Luz Bivolt": 333,
     "Fone KZ EDX Pro Profissional Intra-auricular Driver Dinâmico Magnético 10mm Orig": 334,
@@ -852,7 +852,10 @@
     "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura": 625,
     "Webcam Full HD 1080x1920p 2MP USB Plug Play Microfone Embutido Câmera Computador": 626,
     "Cadeira Gamer TGT Heron TC2 , Fácil Limpeza, Reclinável 120 kg, Preto, TGT-HRTC-": 627,
-    "Microfone Condensador de mesa para PC Notebook entrada P2/USB": 628
+    "Microfone Condensador de mesa para PC Notebook entrada P2/USB": 628,
+    "Fone De Ouvido Sem Fio E6s Bluetooth 5.0 Tws Preto": 630,
+    "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável Antiderrap": 631,
+    "Controle Sem/Com Fio KTS Compatível com Console PS2 Joystick": 632
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -876,7 +879,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 10,
+    "busca_idx": 13,
     "geral_pg": 11
   },
   "tiktok": {
@@ -918,5 +921,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "X/QrPa6QvGoUPwq6gI29gRHSWL+YZfNOzr0QRihuEy6KTm6DVvd5V65PpzN/11+Dyhb1LLAPHk+XjO2UYFz0UkpkfXhBIwSa1sat+8LBjU7WN27E6c/C/wxhhcDrK+SYy1qPMHl/iwWp0dNZ1/ePyLgb1T+NYvc5OmVPweyZhKULO8o82VHa2ajaK3k0y0sOAlqoc4/2CiGMH3HqWUf7rUFjDE2u2qJ2LhKOOgf5k5F7kWozfKwBRa46COxxLmaVnbieFt3RcMNuky/pgJChOnjiMMoQj1o+EqXjJztx/rehOqZ4nJM6QQpY0K7mVYYtOEE2hE3TREAqjaGWjoTvtDMFprt4qNZhJTKp1nSYnvuxKfLms5yubUEbBChQUlL5wfL7WnfAV4pr0Pod9Mf0pCuouopuwAGfs6R0GiL8hGGXrOCmPguJHhSXh8f8IhMGrxZqyLcIc8/eBDJildjakF/HnlMewt/QCUKTYWaWEGhcW4eI2iZdt7ErurqacMUTDWReKJ5qdaWJsjP/QghWE3u6QxkI"
+  "cofre": "orsTZ0g9tzS9jelFI9chL/REz1CStinkGL7hLidrmbRcuuqYgseJ/5oTpQ9LBEOvtmT5jOnVcvicxgAbGgQ6cFYRbN0sRIfFgS6epPi4kn5QbOhyuJhLwexzconT450NdZyEXmlWylt/XRlD5uSgP3nR6UZQ0ljYkFXjtOK1cBR3nmhY3c1Bar6QYtuPB/Ya8z3Tsvg2nGPbn+Eill8USmhgOf6O3EY3h+m/i9AxKZg4YxOip3LBeJC9folyGOirIYxhuXIt3E6N5FkkfILD8AA6mKnkiC62wVvWAysQAmITpItGal4eDV85CDKCbODGnsUZyoq133G5MIoNJtPPyjPayKXZspy6txLjTxqtDUic4COhtfhyyIb0/gbLWbvNhJ9vROmJyuICgclHl8j0zihEENiQeMYIyiTWN+1kNfz+R//ZsvvTmz/oHxVptq32oG9vfgG8KjWglbJ/RllcXy1Z0DxYSu+5C8HLDLpLnw7mZl+Oo4K4lv11xEH4r5LQr4d45gRGULpsfbaz6Yg8Rn5FuW4e"
 }
