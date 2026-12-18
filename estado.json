@@ -669,7 +669,9 @@
     "shp_23898672363": 1797625220.6107402,
     "shp_58216433905": 1797625842.4896266,
     "shp_23198406346": 1797626442.24323,
-    "shp_23295157943": 1797627021.6267142
+    "shp_23295157943": 1797627021.6267142,
+    "shp_58200560185": 1797628223.346392,
+    "shp_22398065506": 1797628223.346392
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -677,8 +679,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Mini Teclado Controle Sem Fio Para Smart Tv Pc": 453,
-    "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal": 454,
     "Carregador De Chaveiro Portátil | 1500mAh Ultra-Compacto Mini Pacote De Bateria ": 455,
     "Kit Gamer Para Celular Mobilador Teclado RGB Mouse Gamer Mouse Pad Hub USB Tipo ": 456,
     "Kit Mobilador Gamer Completo Teclado Uma Mao Mouse Gamer Mousepad 30x90cm Hub Ti": 457,
@@ -976,7 +976,9 @@
     "Mousepad Ergonômico Confort Desk Pad Grande Apoio Pulso Antiderrapante Escritóri": 752,
     "Fone De Ouvido Sem Fio Bluetooth 5.0 E6s e A6s Pronta Entrega no Brasil - CAROLS": 753,
     "Carregador Tipo C Turbo Compatível com A20 A21S A22 A30 A30S A31 A50 A51 A70 A71": 754,
-    "Suporte Babá Eletrônica Baby Monitor para Berço Ajustável Flexível Seguro Fácil ": 755
+    "Suporte Babá Eletrônica Baby Monitor para Berço Ajustável Flexível Seguro Fácil ": 755,
+    "Bomba de Ar Calibrador Digital Portátil Recarregável com Powerbank Compressor El": 756,
+    "Bola Futebol de Campo Dualt Training PVC Resistente": 757
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1010,8 +1012,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 23,
-    "geral_pg": 2
+    "busca_idx": 26,
+    "geral_pg": 3
   },
   "tiktok": {
     "usados": {
@@ -1063,5 +1065,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "nu7vt5Xswj0zVBdGu7Rf6CLTcZOLvVOLSbIziHERksANGLjUYOGDc09qZHP4qrptW2lYXx9cLAIofqwsvgOo0qpuwXrY7Ai983Rdh76+ikMd1SydN/ixUb4ixGqQMpqNFzjYSJdI8XuvL20POchxjngAV8yGXkzmvVRsgRgBhPl9tVRUyxhf488Jt3Gi4QtazESYiO4AlyeeoAoWLO9HwdNgkwHnhvUaysTuk8NJrkq9NaK8kApbWwfmqmiWhiBLPv64bhk/w5nEBmVT/TGq9nkoH2rBNTPwdO0RnPfMIOo1ZiB9X4DrPDMaHV/h400G2bTTFb2FgIy7BTxvw/4pGB/cnGbUbij2IvrhAr5WkOgYlr8KatY6yo4jwli7FT7bJlWS4qFg9YjIMFlxDBM2H/PkpZcM+PdQRGjNtGn9QfCQnG0WzBWLb6oXiEIRtFqy5WKJE+xGkTsP3huy+bGXa9mKQtnJoi3OlVYYOafctphONyqhMb0dfYi1J3iRCwj3Uix6C5VMtghxP92mVyfAY1mSZ8dC"
+  "cofre": "nnAutUtiPE6KXrrV3aDpvbSsOcedLguEsVcSOctnuFISufnqwuMdPQT7X8BLEVmlGZRCSd2FRKNVs25+Rbx6N4Q07X45/x+4m6eg68WsEm8VxSu3SETOY4mDrRECbhQNDdmRmiu1XPdPNInz748K5Ngu0D/b2lbPe65agLjLj8NtHiqepgrD0/sEyebD/mCA+e8VroVX+FQl3eVXRIT2E/s9E6wh0i8RKWdGW8EiaGfNSt8n8ewsuBGBlCTVLwwZ+hSEOYtHVk1f53croctiNiqYdnTnK5xMOlQGnOY1S1djzNqokqdTj8VcvntZZm+YmXqVOoR6VRIsAVpmUKVg/6nYfG403j5NP2ymZywQ4DTKiT0eryXgQAjLDcIy/EH+UsdevK5JQXZFuZwdxe0w23JuQP2XOL9//M4p6d5nfU5f4wf3G3N5618hOubZkGgSYL0TSsG654n7N8ztxtvVlyxW5ZDnexAieN2ga4i1yKGkjywVlhqWkvV/hSaWfSptHnXkhPPlaxNF9pTv3NamWROh3J4l"
 }
