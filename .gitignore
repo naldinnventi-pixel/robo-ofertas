@@ -31,3 +31,7 @@ midia/nativo.mp4
 midia/whatsapp_cartaz.jpg
 # Local renderer dependencies and private media
 .venv-ratec/
+
+# Fila de publicação e backups locais
+ratec-data/
+ratec-backups/

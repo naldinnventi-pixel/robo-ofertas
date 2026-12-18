@@ -22,6 +22,9 @@ Guia: [RATEC_EDITOR.md](RATEC_EDITOR.md).
 ### Produção audiovisual no próprio computador
 Use o worker ratec_local.py para renderizar com imagem local, narração em português (Windows/Piper ou gravação) e trilha opcional. Confira [RATEC_LOCAL.md](RATEC_LOCAL.md). O worker não publica.
 
+### Fila e painel de publicação
+A fila SQLite e o painel web local permitem renderizar, agendar, simular e acompanhar os vídeos por conta. O envio real exige configuração das APIs e modo live explícito. Confira [RATEC_PUBLICACAO.md](RATEC_PUBLICACAO.md).
+
 ### Análise editorial gratuita
 O módulo ratec_analytics.py lê as métricas TikTok existentes e gera um relatório Markdown local. É somente leitura e não faz chamadas de rede.
 
@@ -43,11 +46,11 @@ Instalação para testar o editor:
 
     python -m unittest discover -s tests -v
 
-O workflow RATEC Editor - testes isolados executa os testes e gera uma prévia MP4 temporária no GitHub Actions.
+O workflow RATEC Editor - testes isolados executa os testes em Ubuntu e Windows e gera uma prévia MP4 temporária no GitHub Actions.
 
 ## Segurança e custos
 - Orçamento inicial de APIs externas de IA: R$ 0,00.
-- Os módulos novos não usam APIs pagas nem publicam automaticamente.
+- Os módulos novos não usam APIs pagas de IA. A fila de publicação é simulada por padrão; o worker live exige uma lista explícita de contas homologadas.
 - Não compartilhe .env, tokens, estado.json ou backups com dados operacionais.
 - O repositório atual é público; consulte [SECURITY.md](SECURITY.md) antes de usar dados reais.
 

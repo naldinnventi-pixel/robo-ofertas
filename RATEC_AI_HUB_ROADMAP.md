@@ -8,9 +8,14 @@ Este documento descreve a evolução incremental do Robô de Ofertas. O objetivo
 - Editor audiovisual inicial implementado em ratec_editor.py, com renderização local, quatro cenas e movimento de zoom.
 - Análise editorial inicial implementada em ratec_analytics.py, somente leitura e sem serviços externos.
 - CI isolado executa testes, verifica sintaxe e gera prévia MP4 para revisão.
-- Validação no GitHub Actions: 18 testes aprovados; os três ritmos também geram MP4s reais no CI e vídeo de teste renderizado em 1080x1920, 30 FPS.
+- Validação no GitHub Actions: 31 testes aprovados na rodada anterior; os três ritmos também geram MP4s reais no CI e vídeo de teste renderizado em 1080x1920, 30 FPS.
 - O editor aceita também os nomes de campos de oferta usados pelo seletor TikTok atual, mas ainda não está integrado aos fluxos de produção: os geradores antigos e os workflows atuais permanecem sem alterações.
-- Download de imagens restringe HTTPS público e bloqueia destinos privados/locais; o relatório editorial usa somente curtidas e visualizações efetivamente coletadas. Painel, atendimento WhatsApp Business, integrações multicanal adicionais e automação editorial continuam planejados, não entregues.
+- Download de imagens restringe HTTPS público e bloqueia destinos privados/locais; o relatório editorial usa somente curtidas e visualizações efetivamente coletadas.
+- Telegram: grupo silencioso, alertas pessoais opt-in por categoria e modelo, preferências cifradas e fila de alertas adiados por rate limit.
+- Produção local: voz Windows/Piper opcional, gravação, filmagem de produto, mixagem e verificação de áudio/vídeo. Voz neural e dispositivo real ainda não homologados.
+- Fila SQLite e painel local em `ratec_hub.py`: backups testados, deduplicação por conta/rede/hash, horários experimentais ou sugeridos por métricas locais, visibilidade explícita e conectores oficiais com testes simulados. `produce` integra edição local ao agendamento. Testes de publicação não enviam a redes reais.
+- CI inclui Windows hospedado, além do Ubuntu. Não representa teste no computador pessoal do responsável.
+- Pendências: homologação OAuth e identidade/renovação de tokens, monitoramento de processamento remoto, TikTok direto aprovado, coleta de métricas multicanal, integração com seletor de ofertas existente, atendimento WhatsApp Business, páginas de divulgação e evolução visual do editor.
 
 ## Princípios
 1. **Não interromper o robô atual:** Mercado Livre, Shopee e Telegram continuam sendo a referência até que cada substituição seja testada.
