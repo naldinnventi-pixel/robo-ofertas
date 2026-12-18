@@ -67,6 +67,8 @@ def store_of(link):
 def local_asset(base, value, extensions):
     if not isinstance(value, str) or not value.strip():
         raise ValueError("missing_authorized_media")
+    # Normalize both paths: Windows temporary directories may use 8.3 aliases.
+    base = Path(base).resolve()
     path = (base / value).resolve()
     if not path.is_relative_to(base) or not path.is_file() or path.suffix.lower() not in extensions:
         raise ValueError("invalid_local_media")
