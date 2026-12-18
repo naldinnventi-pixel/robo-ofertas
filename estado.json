@@ -681,7 +681,8 @@
     "shp_22098915849": 1797630023.1585119,
     "shp_22297445792": 1797630023.1585119,
     "shp_11449531351": 1797630023.1585119,
-    "shp_51905027232": 1797630023.1585119
+    "shp_51905027232": 1797630023.1585119,
+    "shp_58254652098": 1797630622.8710856
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -689,7 +690,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Teclado Gamer Attack Shark R85 He 75% 8khz Magnético Rt Rgb Lunar Português Bras": 465,
     "Mochila Bolsa Reforçada Notebook Resistente Trabalho Faculdade Coreana": 466,
     "Smartwatch D20 relógio Colocar foto com tela hd y68 bluetooth com lembrete chama": 467,
     "Furadeira Parafusadeira Elétrica 26v Sem Fio 2 Baterias 35nm 3/8 10mm Com Maleta": 468,
@@ -988,7 +988,8 @@
     "Calculadora Colorida Morandi De 12 Dígitos Teclado Mecânico De Ponto Grande Esco": 764,
     "Tapete Sala 2,00 x 2,50 / 2,00 x 1,50 / 1,00 x 1,50 / 2,00 x 0,60 / 1,00 x 0,60 ": 765,
     "Teclado Gamer Semi Mecânico Com Fio 104 Teclas LED Colorido À Prova D'água Gamer": 766,
-    "Cortina Premium De Porta Divisão De Ambientes Decoração Sala, Quarto e Sala": 767
+    "Cortina Premium De Porta Divisão De Ambientes Decoração Sala, Quarto e Sala": 767,
+    "Mouse Gamer Laser 3200dpi 1400dpi Led Rgb Usb 7 Botões Fio USB 7D Extreme 7 Core": 768
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1022,8 +1023,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 1,
-    "geral_pg": 6
+    "busca_idx": 4,
+    "geral_pg": 7
   },
   "tiktok": {
     "usados": {
@@ -1075,5 +1076,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "9LCLAqFBfmPMoS3y/zxC1y2DrPL87t4eZfQSP0NkRYV7c6ioJuUkVBFC1hfUhNltVlL2MJQQAPzSMoemYnzAWkB3XX3Ii/TlAoXznTexi0GMow6qKims/nEhgCtDBie1IfnC3ud/KQ0kXsE4koQYo/GYfydSqoMclbBEsKE0+dcrrRxe1HYql/MTKbyVTBrwznhIKFdaQ/mmRveFSz4n29quOymKX0ewmU90YNsT96PcYaei33vSM2eHNWM3xSFBMQfyC/skt8hOQjf7gMclKEEJ2iz+z+Vbl1rXRuz39e2iroYJIy6s2kTLvq0a8+rtZPcINKBLq4Ynd7YjGlawzUIN9D3caa+N6EtCgOMZN4d8B4dySX5/36wXqpAFhTDfF7PqObtntknePbB1J/Wv+DYnvpp7dZcJvgvNwjOOOuK5jZfPoIFtKDUryUVFii38iE2CwPPoE9JemCYfLEfCxNOLN+tAtcH9mb7lv9fA1NoSFNScoQLikM939I03bMfhDkNoaBQC3WUTxTrpmDXxUZh9sMAQ"
+  "cofre": "eZo6GdolhD/1+qFL2nYvCiMbBIDfK8010h5VnSSffvvjhUjNs+H40XRJAGxcpv4vcI5OHjHMje1UGR9YU68nwl6Z302TSlaMhD+jFAbgx6dfP90Sd8JbKjMgZS6KISwYeKBt6qo7jWTM94A2ApqkPA0SVG5/mgRsJcWZ9qOFjURwexYFtaQHS9j3waW/op/9d6ksUEeVz3Hma4+QtbL+ueGV4NELDaJ3dFDDjlbBSeoKGTUuzhG233sf4UHRARys6vpL8KR7ptJdFRwG0S9uC2VWdgGH5RY8rJOI8DI/yyZDXLFIjs6mVYdHxhLDjDu2mjX8tu+Sy4ioXjZD0gbTi+6I1TiSDP4DnACljRiaIAsPkHEVwBg0cjXW+0pPznwwIMvv6Nk9qqb3FvVHGGQYM/A0ryOba8C3XFaUR//d1waa7jqqUog9b/ELFMI64nW8oxQlbmpbcQLp97OHlgeBlijDC8XJucZUbmP+q7lmyCytf+BeRLsEytoTHyAmhrtLt3WWxxSFpl56oHeO0TpNJCCmD7xN"
 }
