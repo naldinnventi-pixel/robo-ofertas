@@ -443,11 +443,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v": 185,
-    "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\\": 186,
-    "Hub USB-C Type-C 8 em 1 USB 3.0 Leitor SD TF Áudio 3.5mm Adaptador para MacBook ": 187,
-    "Carregador para iPhone 20W PD Turbo com Opções: Fonte, Cabo USB-C Lightning ou F": 188,
-    "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 ": 189,
     "Hub USB-C HD 4K RJ45 USB 3.0 SD TF PD 100W Adaptador Notebook MacBook Celular": 190,
     "Webcam Camera Full Hd Zoom 1080p 360 Graus Videoconferencia Streamcam Web Cam En": 191,
     "Hd Ssd Interno 120gb 2,5 Sata3 6gb/s Para Computador Pc Notebook Velocidade De L": 192,
@@ -742,7 +737,12 @@
     "Webcam Full HD 1080p com Microfone Embutido e Lente Grande Angular para Videocha": 499,
     "Camisa de Compressão Poliamida LISA Masculina Camiseta BASICA Rash Guard Jiujits": 500,
     "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Reca": 501,
-    "Dissipador de Calor SSD M.2 NVMe 2280 com Thermal Pad": 502
+    "Dissipador de Calor SSD M.2 NVMe 2280 com Thermal Pad": 502,
+    "Moedor Manual de Café Temperos Inox Portátil Cerâmica": 503,
+    "Teclado Mecânico Gamer Titorion 60% Teclado Preto Computador ABNT2 Hot Swap RGB ": 504,
+    "Memória DDR4 Spectrum Blitz, 8GB, 3200MHz, Preto, ST-RM-BZ8G32C16WD4": 505,
+    "Monitor BRX MBRX21BK 21\\": 506,
+    "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4": 507
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -798,5 +798,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "NJHXxHPFCo8dmI4QVIZewEXvZh/kMmysm4IgF2tbHTmTq1SbP++t19h1REJk7+YGEHLqc76MGMBoeVeYZeItNWkJsdymCVvHzDNGES+2LItC+wl/VC4V9J6k1RNOEZCOc6kK3tLvr2DNUo4WrV8XHaunQA0rhEKThDFkbNDmq0HBfGYZDSO4lODnKnld9pEfytzrZiCEfIRuGjRzRttfln7bDGwqILhKxgoU/vFq3QR3T/NiAgBoRCxG2hazDpi6dO8SWbbBE5OtPp1iN7yW9BA8T7K4+4vZgHImaEJkJODc+dJyT5cYha7nBNU7Ak8UwUQxr7/w5n8eHafG+TYnxWY8e/ZXHvc38+K7j+dgMHd3Y1kPRHFwGTEQ5LDSqEbumWLQShYW9FgopRyVAhK/mNcsfvs6NjFTcxG7vhZZd1r8IEg3gy/U6s9/76ZWzT/8WGGhN9sczYGoQVRRdA3wQcpYHUiVRuTGvkPccsyI5hEOnWc7SWiUlmzZ8cLAe0fQikvWZxGqmIdN9YIimUT0E6sZa7oF"
+  "cofre": "WlhLAABttlDJjD6StpNTdsNDweRky/867nTmJF4kb6ZRZNwcM8XZErylsEPktRRbzktTOwc4qkxrgK28QbftexQDQgBqO5bVMev/HXFT5cgT0S6LaA0Pp3b7NV7RwH91WeHP/Y9SQWIYxUjfYJM1Y+anPiQ1+Qp17EQQchax3Ky6LKBGMDjmam7d2QaDuehpe3lwFR86ITbmgft0GwgLiWlkyRzluMISCp5MGCE48qvvvP6HJKUIwqV9IX3tHmOEnz/2YnhhC/lx02g3yaC5tLAvVhW8goEgn23sIeJPLhOhdys2n0MUyMu8yVoq6n73ASbiRT+aQfB5k5E/rkNmeHLnEFCBGiz8/zWyXD7lYD7hFCYuObNf5czNcr1EymgBolwiU7W1G4ERHNry0TjTSB1SvOvYKYJ8u70pJu6eUjn8WAcx/y37+ijCMF2bK+3TaMX9lSt0WVF/1dIxbG3/yPmYeFY5CAhIlokzym+qWAgu9m68OF1hd5sIgoxP1CRCMiZS31BuHNq16SkxadYpRhdG8ggF"
 }
