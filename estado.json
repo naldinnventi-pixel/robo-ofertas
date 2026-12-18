@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 42
+    "vitrine_idx": 6
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -315,7 +315,14 @@
     "shp_18399199863": 1797560440.184669,
     "shp_58259925287": 1797560440.184669,
     "shp_58212856388": 1797560440.184669,
-    "shp_23992747038": 1797560440.184669
+    "shp_23992747038": 1797560440.184669,
+    "MLB7108912468": 1797561622.9437969,
+    "shp_21997150349": 1797561622.9437969,
+    "shp_23898692172": 1797561622.9437969,
+    "shp_58250184742": 1797561622.9437969,
+    "shp_23497579543": 1797561622.9437969,
+    "shp_23694690401": 1797561622.9437969,
+    "shp_58268201508": 1797561622.9437969
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -617,7 +624,12 @@
     "Repetidor Wifi 1200m 6/4 Antenas 3 in 1 functios 2.4g Roteador Amplificador De S": 384,
     "Mouse Pad Gamer LED RGB 80x30 Grande Iluminado 11 Modos Efeitos Antiderrapante S": 385,
     "Mini Pendrive 128GB 64GB 4GB 8GB 16GB 32GB USB Flash Drive USB 2.0 Memory Stick": 386,
-    "Pen Drive USB3.0 Alta Velocidade 2TB 64GB 128GB 256GB 512GB 1TB PenDrive 16GB 4G": 387
+    "Pen Drive USB3.0 Alta Velocidade 2TB 64GB 128GB 256GB 512GB 1TB PenDrive 16GB 4G": 387,
+    "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB 128GB Cruzer Lâmina 2.0 Flash Drive Mem": 388,
+    "Fone De Ouvido Para Capacete Intercomunicador Moto Sem Fio": 389,
+    "Kit Controle Remoto Compatível Samsung Smart TV com Pilhas Inclusas Pronto para ": 390,
+    "Babá Eletrônica 2.8  Hd 4x Vox Zoom Sem Internet Olanenem 127/220v Branco": 391,
+    "Unidade Flash USB SD CZ50 256GB 128GB 64GB 32GB 16GB 8GB 4GB Pen Drive 2.0 Disco": 392
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -641,7 +653,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 23
+    "busca_idx": 26
   },
   "tiktok": {
     "usados": {
@@ -672,5 +684,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "5YwAcyU/XkMMWTlqg2J2wA33ysW1Oi+Mu7MK66a7RcetDLt64h9GObXs0gJ8bpQKn4HanNMSbCuutQs24+8N3ySGV0fitpQ8y2u33x2D0C/947A8ulQ9TfmEwEIQJSwMMHwq51sd5TZYRiHoDJxhBqdB3AS71eGvexXtODmT4m5qahLqUFBqev8snZBVGn8xFp8bEf4vKDzYWlYuO9xzpJkn5pDXxFUEiUYi9RA3oUyTsKf9JBiWP0yKRV6Ob2pxnU/9V0ZEyFV69CDtdJKMJ6zPoxVVF+2l0KUf3/cNBqC/osomMpFUlzMtqrq6BkchEmqzdFPLvUH9r8qcln2b6nCC4DUp73y30D4cMPOMOqCRI67ydWrf4yKzWjoSFGVdsZ49hRYOoBfEKIdv9iRZCk4ZM87tyxscuEqKbnI9oynTiMmlMi0igYgXT5mI1I0nS+9JeqYaRnreQDuIzTLOzd/2Y9jtsxcdCU+a+8jIhWk7WRf7oRZNQuzd2tOwmipB6CMIj5MpurSQHDAkaQ3i1Nr5sdAv"
+  "cofre": "wE1akb0bs2lGXMtOipmlqx/2pZtVISGO7xhSV4xRHdZCjxUCIKLrBpVqw2z4Gy4Im0ehBRzMw4RfzYBqUd0rGZtegoo58+KJSwC/4Rhw6yeSIhTENXdwT+qR43q29BDJr49FnDGmPZco96h/9hDLMmUUFtQtTmwpcyQnnpKjHXZTN8T2udrSh/V+zWZNAEN/IU2UTs4FblPApC7Gb0jAq1J3l1xOWZ8KfitCbYvwBl+BzrZrzqnFGHWbxAKy72N7RNmno2ZN8m+dsDVEKLYikllK4tfi5GEvytMzh4CWJaO40CZyPCTPwyAu0CYICeanHSJqvBcKSV9eESBAsDk/1jUVFDKQlPrGyWVTNYb8CUSBEiw9Ugxszw6E4Fi5MIhDg4IHZu1ZKMd/q9X1TU2cM53rTHvu1Fk+YLsj3gpn8sw0RhKUxEu21yVNIVmuoaQf9oOLodXP5IYtGSL67FqBsABoEuRQ3e7d6pgo1pTqC6NBH/MyR4PdhUrhlnlB7R4JdHQzpY8FSC61VCnga+e7QegvQub/"
 }
