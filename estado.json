@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 18
+    "vitrine_idx": 22
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -473,7 +473,12 @@
     "shp_20399323829": 1797579624.645305,
     "shp_19697980846": 1797579624.645305,
     "shp_58257288693": 1797579624.645305,
-    "shp_54557028525": 1797579624.645305
+    "shp_54557028525": 1797579624.645305,
+    "MLB5697857209": 1797580223.7274284,
+    "shp_23096150316": 1797580223.7274284,
+    "shp_19698719773": 1797580223.7274284,
+    "shp_8880947046": 1797580223.7274284,
+    "shp_22398454743": 1797580223.7274284
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -481,11 +486,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organiz": 225,
-    "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho, Preto, TGT-": 226,
-    "Fone De Ouvido Bluetooth5.3 M25 TWS Sem Fio Gamer Com Tela LED Som Surround Case": 227,
-    "Fonte Gamer 750w Atx Brazil Pc 24 Pinos Preto": 228,
-    "Monitor Gamer ARZOPA M1RC, 27\" 2K QHD 180Hz IPS, 1ms, 115% sRGB, USB-C, HDMI, Di": 229,
     "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King ": 236,
     "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidad": 237,
     "Calculadora Colorida Morandi De 12 Dígitos Teclado Mecânico De Ponto Grande Esco": 238,
@@ -780,7 +780,12 @@
     "Smart Watch Q11 Três em Um Original Masculino Feminino Esportivo Tela de Toque H": 539,
     "Kit 12/24/36 Forminhas Silicone Cupcake Empadinha Air Fryer": 540,
     "Monitor Gamer Pivot 24 Ox Órbita Ips Full Hd, 165hz, Hdmi Preto": 541,
-    "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD": 542
+    "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD": 542,
+    "Adaptador 8 In 1 Hub To 2.0 3.0 HDMI 4K RJ45 Network SD TF Extension High Speed ": 543,
+    "Led Teclado Gamer Mecânico Com Luzes Rgb Intensas Ideal Para Seu Setup": 544,
+    "Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz B": 545,
+    "【Fone De Ouvido Sem Fio Fone BluetoothTWS Compacto com Case | Som EstereoCompact": 546,
+    "Notebook Gamer Intel Core I7 | 16GB RAM + 512GB SSD, W11 Tela 15,6\\": 547
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -804,7 +809,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 27,
+    "busca_idx": 30,
     "geral_pg": 5
   },
   "tiktok": {
@@ -836,5 +841,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "AsOnhZ8iazfgOrixhuN9nOInfCkTFKnVRDg8rsF0yldak04xnGiU1D2Gr3K72jTnT4NbH3RVnXo0z9GESVZP3rp/2AUHq1FyKcCnZ01seLe3eRhfhMFgZsXWZNgUKvouUI4lfPp4fkCXH5+qPNqc6f0aLMc0G5VYI3SLdcYln/zyXQIv6etYQ+xYr73T/PplL67/N86wtHIYdvwy8KWig9L4EZt0gPE6+XvW8LnF8OnXDrqyblJ6MgpAqFGDI5kuQbFBebMil+UMDQaP3diIp//GYJMSayYi67RLnjtR3TnnVbIQxbJpdihcZyNFBIQWWyWppmmomfAZh2zDHJOOdaaxpQ0z/PEHdsg+v8h3EPDA0NL9nClSTVfaniI7jFfAJZiABYPixVDHUsF7LyBK0QOXzDF0CPGj3dci5fKt4bISAQvortdWLoC95nZ1JQsM5/Ia9Nz5DIk4qRARdt0KpoUumaHxR4YnKIl6jh0eRXxFU2kcZ6iMLGe0kIhHl+K6d1E+NSlawfqpRiWA7omxb/phyEL1"
+  "cofre": "/Aq9e2QTgr1ylx90xFyNs23QrrAKbqtqAxL1KVvze+hWYt0u3deFzhmANLE9dwhYBfdb0J+M3Wfu8KyCxrOuvDvYx6QeTOeWPwUwJb322DeT+EfqHZXhZwk9hwIfGJosszAoguqBVVh+oKzKbUSMKtV4P/mjZGxw+lZznwl9Xf6Dm4APkTD411D3FiGscpvt/5OaAxZozvcEwdAFIi9Q6U+ap3K+gi8KCJSfiEDbzG53bBJxnHAi4woSORjWe0yWI0PxWhxgGe/Q5/Zunp0npa0Y7je4YY3vu5nzhWUI0p/1fgtIpahb3bLeU6vtO7YWbSAwj7bJPaigt6PXQphMqJBc0VLJrPtSnLxExgwkNf2p7x3t6M0oGpFHp6jPArMMfU5rMeuFsNZ8wJQt+nGZthyQ28r1kSWYp9r6EYcJ/WaXTIFB9dIyUeu0gvdjqDUmAjg1gCtLqaLIz1ujf4WHLDRSiBtwJ08r+d3mFMazjixMNqMvm9ywfJWACUAh6OXGBCVCoNP0y5Niar1vCrg/N6Cqzq9O"
 }
