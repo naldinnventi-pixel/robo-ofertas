@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 6
+    "vitrine_idx": 10
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -454,7 +454,14 @@
     "MLB7971501458": 1797577822.221102,
     "shp_22793522469": 1797577822.221102,
     "shp_20098316406": 1797577822.221102,
-    "shp_58208774200": 1797577822.221102
+    "shp_58208774200": 1797577822.221102,
+    "MLB4677402445": 1797578432.9223197,
+    "shp_53706778003": 1797578432.9223197,
+    "shp_23595147278": 1797578432.9223197,
+    "shp_58203028304": 1797578432.9223197,
+    "shp_58264414848": 1797578432.9223197,
+    "shp_21976604454": 1797578432.9223197,
+    "shp_58204122122": 1797578432.9223197
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -462,11 +469,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Teclado Aula F75 Mecânico Sem Fio Preto Degradê Abnt2 Preto Degradê Português Br": 210,
-    "Para Xiaomi H50 PRO/OV42GL H50 Robô Aspirador De Pó Acessórios Escova Lateral Pr": 211,
-    "Furadeira Parafusadeira 18v 35n·m 2 Baterias E 24 Peças Amarelo 18v": 212,
-    "Cooktop De Indução 2 Bocas Itatiaia Midi Com Timer E Trava De Segurança Preto": 213,
-    "Fone De Ouvido Para Capacete Intercomunicador Bluetooth Rgb Sem Fio Música Gps C": 214,
     "Placa De Vídeo Pcyes Rtx 4060 Gddr6 8gb Dual Fan": 215,
     "Ventilador 100w de Teto Silencioso Potente LED 3 Cores Bulbo 12w Controle Bivolt": 216,
     "Luminária Solar Parede 108 COB Carregar LED Luz Branco frio Prova D'Água Sensor ": 217,
@@ -761,7 +763,12 @@
     "Kit 2x Mousepad Ergonômico Gamer Com Apoio De Punho Pulso Mouse Pad Ergonomico C": 524,
     "Smartwatch GPS BETTDOW com aplicativo de IA integrado, 100 modos esportivos, res": 525,
     "Suporte Babá Eletrônica Compatível Baby Monitor Vb603 Visão . Branco": 526,
-    "Parafusadeira Furadeira De Impacto Profissional 21v Tb-21pw Amarelo 127/220v": 527
+    "Parafusadeira Furadeira De Impacto Profissional 21v Tb-21pw Amarelo 127/220v": 527,
+    "Kit Mobilador Completo Hub Tipo C Mouse Gamer Teclado Uma Mão Mouse Pad Tripe": 528,
+    "Furadeira De Impacto 3/8 Profissional 2 Baterias 21v Bivolt Amarelo 127/220v": 529,
+    "Carregador Power Bank 20000mah Portátil de celular Universal Saida 4 Cabos": 530,
+    "Suporte de Babá Eletrônica Para Berço Universal Ajustável Flexível Monitor Bebê": 531,
+    "Placa de Vídeo Soyo Radeon RX 580 8GB GDDR5 AMD 2048SP PCI-Express 3.0": 532
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -785,7 +792,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 18,
+    "busca_idx": 21,
     "geral_pg": 3
   },
   "tiktok": {
@@ -817,5 +824,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "thK3s7EfpV5GcZXG5vm53rKcq3G6VAH30D2z2SCzoWUhsD7bv4dLECD3hD9bfD8rcrIbgwr3o7hQOzqol06iZXutf/ewCFY5CwI28nVhlAWf0S4i8SkEC1+xM259lSrfJFeaGts+409A8ficVmVNnN/ni8OSYnmCESTayt0fAIFfuLet2z7mVUwBd7OCqgwgN3fmVivFDxZLbO3v+WrcLnIZmIantLts+LbjzNMGI/xV30GWgdnMaDfaYB4f79Rt10FEnyvmw3nIcLdc4d5jphP7RB0UvMsL/SLmyWm9h3OTtUFipt5Dy30JriEU+3nn+F45XQRzXF3wx6lW9qvLGCvzc3Nrr+21WAbMzViur9phhiSxBnBFzlqL4OcJLXNkvHsbVzFwP3K6PG0kc4MG6js0NapUdKSpP24PXsu7cnraIYJ8oSe3lqsy7t8NcSB5ip6VJC2xZCaj0dVy53aN1RJbvdmxV/qa3/UBgxruFIYCxvdBEmHfR3IHxsjn7OKX2WrHS0vSX45lQIb+g2QRQotpXOCI"
+  "cofre": "mEbZWNio8iTJnmg8kafNfdwtNqi3n2SxuPTdWPPZuaeosnEpiznwg7rWVF8iyRySxvKpMtAljNHtNR3H/TwsfdTOsRdtiMmwo4c7Mk6JikzXzOQn9MAeB6zLkiLVkL5pQ+NbbfNFiRdeQPXWlnVva+6A6VDqfFKSgTxtJO7487loc6/9czMLsn9FjEgRzgJXSbuuKC8qq/9Po/dYJG1OezJepp4iD1cXhdjKUPPYk8ZCDFlB3/yMeuFp3KZAsV7jNaKVdzDRTdwqL3JqY28Qag1/UlAngO1SMns9pGcrlDMDEWbSyKy4/T8PehdEqt9ZGHECxbAeXYzPs28qcb23FOCl9VmZcfr1vV3KVaboZ0HP5igpmutcEdrN6bxyR94U724ESvmcZ3w7rcUfSSTLriCxHaUuBuEvvHE0u+foffMP99Lw3wfAxR+canJoI1Q/7p9hK3Z0eb/XoHsdYisUyC0sE4GYX2LIHboZ9kGAGwXT7yHWsQx0T9YlY0r1XdlkcS3DsOy9LR0TmdHZ6GSsRXmWwLQu"
 }
