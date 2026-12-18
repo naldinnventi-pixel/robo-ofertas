@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 34
+    "vitrine_idx": 38
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -435,7 +435,15 @@
     "shp_19498267908": 1797574821.4198933,
     "shp_22398929943": 1797574821.4198933,
     "shp_22694408785": 1797574821.4198933,
-    "shp_58216188927": 1797574821.4198933
+    "shp_58216188927": 1797574821.4198933,
+    "MLB4834646592": 1797576022.3831282,
+    "MLB4782655467": 1797576022.3831282,
+    "MLB7062766388": 1797576022.3831282,
+    "shp_43883853910": 1797576022.3831282,
+    "shp_23398082837": 1797576022.3831282,
+    "shp_22194344661": 1797576022.3831282,
+    "shp_22198792838": 1797576022.3831282,
+    "shp_23299516645": 1797576022.3831282
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -443,11 +451,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Hub USB-C HD 4K RJ45 USB 3.0 SD TF PD 100W Adaptador Notebook MacBook Celular": 190,
-    "Webcam Camera Full Hd Zoom 1080p 360 Graus Videoconferencia Streamcam Web Cam En": 191,
-    "Hd Ssd Interno 120gb 2,5 Sata3 6gb/s Para Computador Pc Notebook Velocidade De L": 192,
-    "mochila grande unissex resistente impermeável notebook alta capacidade com compa": 193,
-    "Alaxe Caixa De Som Inteligente Led Bluetooth Comando De Voz Preto": 194,
     "HUB 3.0 De Porta USB Tipo C 8 Em 1 RJ45 Adaptador HDMI Para Laptop Adequado Lapt": 195,
     "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto": 196,
     "SSD SATA III 2.5'' 240Gb Leitura 500mb/s Para Notebook E Pc Go! Memory G-240": 197,
@@ -742,7 +745,12 @@
     "Teclado Mecânico Gamer Titorion 60% Teclado Preto Computador ABNT2 Hot Swap RGB ": 504,
     "Memória DDR4 Spectrum Blitz, 8GB, 3200MHz, Preto, ST-RM-BZ8G32C16WD4": 505,
     "Monitor BRX MBRX21BK 21\\": 506,
-    "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4": 507
+    "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4": 507,
+    "Jogo De Lençol Todos os Tamanhos Berço Solteiro Casal Queen King 02 e 03 Peças": 508,
+    "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quar": 509,
+    "Placa De Vídeo AITEK RX 580 2048SP 8GB GDDR5 256 Bits PCIe 3.0 Recondicionada 6 ": 510,
+    "Pasta Térmica Prata Gd900 - 4,8W/MK Original - Computadores Videogame Placas de ": 511,
+    "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie ": 512
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -766,7 +774,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 9,
+    "busca_idx": 12,
     "geral_pg": 3
   },
   "tiktok": {
@@ -798,5 +806,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "WlhLAABttlDJjD6StpNTdsNDweRky/867nTmJF4kb6ZRZNwcM8XZErylsEPktRRbzktTOwc4qkxrgK28QbftexQDQgBqO5bVMev/HXFT5cgT0S6LaA0Pp3b7NV7RwH91WeHP/Y9SQWIYxUjfYJM1Y+anPiQ1+Qp17EQQchax3Ky6LKBGMDjmam7d2QaDuehpe3lwFR86ITbmgft0GwgLiWlkyRzluMISCp5MGCE48qvvvP6HJKUIwqV9IX3tHmOEnz/2YnhhC/lx02g3yaC5tLAvVhW8goEgn23sIeJPLhOhdys2n0MUyMu8yVoq6n73ASbiRT+aQfB5k5E/rkNmeHLnEFCBGiz8/zWyXD7lYD7hFCYuObNf5czNcr1EymgBolwiU7W1G4ERHNry0TjTSB1SvOvYKYJ8u70pJu6eUjn8WAcx/y37+ijCMF2bK+3TaMX9lSt0WVF/1dIxbG3/yPmYeFY5CAhIlokzym+qWAgu9m68OF1hd5sIgoxP1CRCMiZS31BuHNq16SkxadYpRhdG8ggF"
+  "cofre": "cgXpBs9rFerscnygaUKbK+tWucm7HnwAyYKUewIHEut0B31P5nxbVaQROjRLzgG0vf02QoB8GcsJtMEi9P2EmRxIsslhxnpVEZGzwwVy3WvQHZVMAsuiAc1GCDU35kMvuNqxw1ee+D1vAruBhcfdgSUxKgTKejiYGxCel73jWpPJxU2rqzTamoi1jM+KAYSt/DccfNPcMxiCi0p7yB695/xvJWYnxzk/HVIki8DL3CEbThNgZEpo0uIE/u3BqBGF3gZ3wtA/cKXzhymo0VoI4/zrmjS1NhBETEmOl9hezD4YQ/9lNRY10QvlZsXRFuGW61DOg0ucJV1B8XfNs5Fp2cCgxh6vtNzNLE+APqChQQQV/dladYQhDW6vp8tTcae6xa1m0xlAyZIfzWiyZmPKB8m12soZyF4gddDX6YdzEZdMHYo4+PV9HBPni0A1VdnTfS//vPEA8nWgnJpBwJAwcmYb0ILqO8qSa4qVNicol9+Ri4wntkwHJNEpcGrQw2melporyjCUouTUfRRfph+OvUg2J6RF"
 }
