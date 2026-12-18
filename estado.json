@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 15
+    "vitrine_idx": 19
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -504,7 +504,12 @@
     "shp_58213795337": 1797583221.1404982,
     "MLB6534762404": 1797583821.2603173,
     "shp_22094777873": 1797583821.2603173,
-    "shp_23294318253": 1797583821.2603173
+    "shp_23294318253": 1797583821.2603173,
+    "MLB5534095005": 1797584430.9023244,
+    "MLB7966221902": 1797584430.9023244,
+    "shp_54508095749": 1797584430.9023244,
+    "shp_58202231060": 1797584430.9023244,
+    "shp_58261864970": 1797584430.9023244
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -512,11 +517,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Luminária De Led Sobrepor Bastão Recarregável Sem Fio Com Suporte Magnético E To": 278,
-    "Robô aspirador Agratto Praticci AAR01I-04 preto": 279,
-    "Fone Pro Sem Fio Som HiFi 8D Pop-Up Automático Toque Inteligente Bateria 5–7h Bl": 280,
-    "Carregador Turbo 50W Carregador Rápido Super Rápido Acompanha cabo USB C": 281,
-    "Hd Interno 500gb Sata Iii Wd5000aakx Western Digital Prateado": 282,
     "Webcam Mijia Xiaomi Imilab W88s 1080p Full Hd Com Microfone Preto": 283,
     "Ssd Mancer Reaper Rf, 240gb Sata Iii 6gb/s, L 500, G450 Mb/s Cor Preto": 284,
     "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga": 285,
@@ -811,7 +811,12 @@
     "Fritadeira Air Fryer Dako Digital 6 Litros 360° 4 Em 1 Cor Preto": 574,
     "Headset Fone Gamer Led RGB com microfone USB e P2 Para PC Computador Headphone V": 575,
     "[Fone de Ouvido Sem Fio Bluetooth 5.3 Alta Qualidade Compatível com Android e iP": 576,
-    "Memória DDR4 Spectrum Blitz, 16GB, 3200MHz, Preto, ST-RM-BZ16G32C16WD4": 577
+    "Memória DDR4 Spectrum Blitz, 16GB, 3200MHz, Preto, ST-RM-BZ16G32C16WD4": 577,
+    "Kit 4 Capas Almofada 40x40 Suede Luxo Zíper Invisível Decoração Sala Sofá Quarto": 578,
+    "Webcam com Microfone Full HD 1080p Giratória 360° Ajuste de Ângulo Livre para PC": 579,
+    "Fonte Gamer Zeus 500w | Rise Mode | Selo Teclab Preto": 580,
+    "Fogão Cooktop Elétrico Por Indução Itatiaia Midi 2 Bocas Cor Preto": 581,
+    "Fone de Ouvido Sem Fio PODSPRO 6 Estereo Com Cancelamento De Ruído Bluetooth Pop": 582
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -835,7 +840,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 11,
+    "busca_idx": 14,
     "geral_pg": 7
   },
   "tiktok": {
@@ -867,5 +872,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "zpwlVB8ocUn2nCQ81KPg7WcEsq4Nj+3//k5P88rUjbpry9YtyrIV78Li4XGukSvmmccQJ1ufr7EKTRvWU7p0WyUECHI335Xy50Pm7yjHza6eZBUsbcZQVWMkK3jbXor3aAmtZ4JZWkWmSG5wN1zyoT+tCDyVNT0p3svwAWMRc70LP9r5ggUktmMh5+FcmU3PG1FCxAI7O8utXg2757ZHMPxNgp7BCR2yrl6PDEnVMiFGtKF7xZLfeF4K+B/6R7CjCjPJsx/CY4ZL8iAei8+NdmgbD2du5tKoLCVlCJkMBmWG9Fw4gaqmC19c12ofYnLuZxkCBqPIKPvd8j2s7ORG+WleNOmaJDYRGwrD4ctkyfuExNbE88n27hKfdVHSvmfrjvzoKIT18t19FOIYNSezzNBB2TxEHccceg0do4Rnnv6CPQwZ6iV98kuXxTJy+ClorpxiWpzYHzUi8+SYFAtola006MLJcawDklkSakFss3C4PiJ7O+d3ryIHB0eZaAJFQStWZvr19lfzWJCDEpesdPucFX+m"
+  "cofre": "QZYlrcZmE2Dv2zdt/JqqHC/LOUzbNnyx/QTeQBNu0qvxh5bz303B3MtOeoUJVC0CsoYxmqc7zN+H7mAbyGkFRpXNQsCsRzKfqhGdwXlalUBPknPsZuWSGS6rZLfD33RlXKeAQvEsacwp3epj2IX+5jc3nfzE4jYpk5B1QlFg+qUgvdchuIW0vE1X9B0PQeaUAPFbIppo2NY3AGyEvPTsyRHSa2j3SlnJO0Woq5fgt/9/vdzUAkFhwaJsofYPsMx7DEZk4o3l+oWpfWaO/ptEKH2FJm09Vprkes3HLvhc7+03P9xIASNWltizAKvrS8Gi8DF5NNY2OJTax/4gqVu04ywoTjEobzqmrpzgNOmOr+HGA1BLaw4u9HpAoMlmZet4WtTnME8GZGU3Iz327vvAbaZfJdCNNXBhzfLvIU4njzM3/ODfT3sLQsW4dzIsy8MMVzJCnxbwCqMbU6QHQo3P9AdbUzbF5Ih8wr1OPy7OrnqZ/oz4v/5gqOWjyJ03s2HsbbM8wyPj3798SqcwLTN/dG6xJpq/"
 }
