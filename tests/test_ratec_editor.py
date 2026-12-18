@@ -88,20 +88,23 @@ class SceneTests(unittest.TestCase):
 
 class RenderSmokeTests(unittest.TestCase):
     # CI keeps this rendered sample as a short-lived artifact for visual review.
-    def test_generates_a_real_mp4_without_external_services(self):
+    def test_generates_real_mp4s_for_all_styles_without_external_services(self):
         persistent_output = os.environ.get("RATEC_SMOKE_OUTPUT")
         if persistent_output:
-            output = Path(persistent_output)
-            output.parent.mkdir(parents=True, exist_ok=True)
-            self._assert_render(output)
+            base = Path(persistent_output)
+            base.parent.mkdir(parents=True, exist_ok=True)
+            for style in ratec_editor.STYLE_PRESETS:
+                output = base if style == "standard" else base.with_name("ratec_editor_" + style + ".mp4")
+                self._assert_render(output, style)
         else:
             with tempfile.TemporaryDirectory() as folder:
-                self._assert_render(Path(folder) / "sample.mp4")
+                self._assert_render(Path(folder) / "sample.mp4", "standard")
 
-    def _assert_render(self, output):
+    def _assert_render(self, output, style):
         result = ratec_editor.render_offer(
             {"title": "Produto de teste RATEC", "price": "49,90", "store": "Loja teste"},
             output,
+            style=style,
         )
         self.assertEqual(result, output.resolve())
         self.assertTrue(output.is_file())
