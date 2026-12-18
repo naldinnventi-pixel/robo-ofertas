@@ -597,7 +597,10 @@
     "shp_58258562285": 1797601222.769281,
     "shp_58266385053": 1797601222.769281,
     "shp_9211748912": 1797601823.0103526,
-    "shp_23594439744": 1797601823.0103526
+    "shp_23594439744": 1797601823.0103526,
+    "shp_58204629642": 1797602431.8816302,
+    "shp_58207182636": 1797602431.8816302,
+    "shp_23094877853": 1797602431.8816302
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -605,9 +608,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Imperm": 381,
-    "Smartphone Motorola Moto G67 5g - 128gb 4gb Ram + 8gb Ram Boost, Camera 50mp Son": 382,
-    "Celular Samsung Galaxy A17 Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc": 383,
     "Repetidor Wifi 1200m 6/4 Antenas 3 in 1 functios 2.4g Roteador Amplificador De S": 384,
     "Mouse Pad Gamer LED RGB 80x30 Grande Iluminado 11 Modos Efeitos Antiderrapante S": 385,
     "Mini Pendrive 128GB 64GB 4GB 8GB 16GB 32GB USB Flash Drive USB 2.0 Memory Stick": 386,
@@ -904,7 +904,10 @@
     "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensíli": 679,
     "Luminária UV LED para Unhas Secador de Esmalte em Gel para Manicure Profissional": 680,
     "Jogo Panelas Antiaderente 5 Peças Caçarola Teflon Antiaderente com Tampa de Vidr": 681,
-    "400ML 6 Lâminas Espremedor Elétrico Mini Liquidificador Portátil De Suco De Alim": 682
+    "400ML 6 Lâminas Espremedor Elétrico Mini Liquidificador Portátil De Suco De Alim": 682,
+    "Teclado Mecânico Gamer Red Switch Rayder RGB 60% Compacto Profissional ABNT2 Ori": 683,
+    "Kit Com 12 potes 800ml Tampa Com Trava Marmita Fitness Lavavel Freezer Microonda": 684,
+    "Kit Marmita Pote 350ml 500ml com Tampa Freezer Microondas Fitness Marmitex Organ": 685
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -928,8 +931,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 33,
-    "geral_pg": 3
+    "busca_idx": 2,
+    "geral_pg": 4
   },
   "tiktok": {
     "usados": {
@@ -970,5 +973,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "uyOwuNZ2HBGmJG8OtXsKNHCJKgmC4lvOQ9fBrpaXwfyi86dvuG8XPBXNMYzkqWr1xbVkXbiHQf5Czl/WKO9VVTpv0gWqf0OoJNq6HucUx7bD2MhGIEYusaVTj6+jLNGX8YqzPRMZkklhMCdnkWjoEWwmpmPyYQxSCOCzIKA0AkmUgWFNB7MVAa+Nq0tVxipyxXjrw+wnOAP1owAIR4Gu9FoX0Z41YFGqSamVg+4lDB9hkwWPHtsVB0XxDHQAYoGg7p1BNKYYl6GaC0ZrDUQe5+tCtWnxEhMCr76w/WgAgzE8P+3qWtZ5cjwG63Nbb0yNu4r0/hOrgljFDPqwOQ2/87/SV1yp9wWtpMbWS8z8PzxENS95LHgmw2GLQdAX0bS7pagDqCbBTdK5D3/rUo389knhF8pdM87prVR75tJZ0bIDKnQxxxt1bmN7EX+we6XpiONGDIlwF/wE9FFOV8qJV159ptrom8sFfQbZBG3aQ4iZGgHjcM3P1hZzVZR2c8843NawJiXM7hMZ0TdvomI9exQUH9Y6"
+  "cofre": "c1oB0eCOP8WCJoCkOzL/QCJxfJEWtg8FpyB3jady/pXSu+8CPNpdM2imF+PkG9NLI1GKyVwE6a65pvmCbrD8iwEy+Oe1cbRt5e/pHoTsGKvP5ixlROQktPVUiQt7FZTi4HSh2y0CXx6s/6iNdGzhDSAlbjK99a3YYFjt/z/6ZWVUgBCKFrreDoGP/He2156LTA2NLwJyQ4uNzJ7HeRCz+rkGDl7U9sxBjA2zJheE8mPar7tfyn/ATJiGyEgCk7UJH2RmlM0mrXIrm55ogPEilkoV6ewu43UhKhImmfp6DUScvfKtR+euJFe+dJ4Rk/7sQCgQeh4Xowl49tQIjb5Y9+XBmHFtuFtD/zRVEnXkS4ErTqCmvQ7cC9cTdbHugFoZ3OYbm3+eYk+ijNFfDQUfaVVdQyeqHzsK8qIg4AOI0ShfO5qGGG7s5cRZCoaP1lvEUKHIIDa3t1zuJFwgCO3Ehvup90G+4WbbOb0TushATYcBYoErOZ1N5IYwm8VO0Zo44rAZVdtYpI80hm77F3yOQF4ab+ru"
 }
