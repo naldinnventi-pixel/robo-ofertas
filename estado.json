@@ -647,7 +647,8 @@
     "shp_58207453154": 1797616222.175593,
     "shp_45867755711": 1797616850.6221302,
     "shp_22096373751": 1797617422.2848568,
-    "shp_20699773493": 1797617422.2848568
+    "shp_20699773493": 1797617422.2848568,
+    "shp_43050661409": 1797618024.1361728
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -655,7 +656,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Carregador Sem Fio 5000/10000mAh iPhone": 431,
     "Suporte Ajustável Placa de Vídeo GPU Anti-Sag Universal 2,6cm a 12cm Suporte Ver": 432,
     "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitnes": 433,
     "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Complet": 434,
@@ -954,7 +954,8 @@
     "Mouse Pad Gamer Traxen 32x27cm / 60x30cm / 70x35cm Estampas Dragao Chines + Port": 729,
     "Monitor TCL 25\" Gamer FHD QD MINI LED 300HZ HDR10 F-SYNC AJ ALTURA D-PORT 25G64": 730,
     "Kit Microfone Condensador Profissional Estúdio de Mesa para Criador Podcaster": 731,
-    "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada": 732
+    "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada": 732,
+    "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade ": 733
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -988,8 +989,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 9,
-    "geral_pg": 7
+    "busca_idx": 12,
+    "geral_pg": 8
   },
   "tiktok": {
     "usados": {
@@ -1041,5 +1042,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "0g1aZQQZz//lRwSRufne778+a2FkpKfxdlZMGRpd7TRYEeQuO3YSdV3QclC64ksrZ9Fn6oGrJXFpTETP3boINWX38Pm5aTDBtVC+/6W5Izd5uGK1vYw4uYH9pXoR87s7nmAyLBwMjm+IloO9DuaDKtOEXMWXEwwu2JUQNnKdz+krCYfPkmj+YGANWSFHF6Tbp+uW9OGEb3NDwyuq47RW6g3r/y7XHwdw0jlC9s+3Bs+O8oZjzUNjBkXp17HNKa2r4R2MqVmFnSldjcY24eoqSGkyy0B5pRU7Vo0cmWcpd3jGOwdSNWPvLOXsyKe9Vm7+Tr5Dl2V5wbbMEHXsbu2rkI1wuloh4eHZhHfDs69/yQbyE0ec9ImJpVUx7TITcx0TTTRWx8jelroUjxZGV9enP3AZil+ihvfKLab6B8QmMq6Lq/kfiPWhI/MkTK/gprAE5mOf/c90P5QoGlEbCz29L4QbP3eWWEUGrplCHABk7YZgnYU4JR5BH7QCRHhrwnX2DWSeMKmOm6ycWqxQLo6d9DhcPYW8"
+  "cofre": "30RKY3UC7iLvJsc/fvRi+5SZFDI4HFc9u3HDArxiQ7zHUS7+oMV70GwMznhT1hwmMFyEFVTW6rIJMv8zc3LCz7DzRqpJ4jQL9LZof5IBtFT+8SlOfUJmA6tdg+2+nChPpuEKqjKomS2GH+mbQLUPF95L8Z2DMJVGEbTehbA0TVib8q+JiWxi/z7aO9sDp+VooQ8koqGE6FsVFqk0f33hqko3yKw+hH2nBQoIqD4e9rsQeDOBipefoesBKT26Epdbdu5o7ySxYEZ8bXGLV8cGQ4EoBaFjSt9whokSH51EAcinfvlXP8PVPatjvF/c1aY0mv6dG+vdESogFQJlFWVnzc9i4bO+2ctr16QeTTzh+PCnh0C/tt5/s0KC6BVM5nhOK7+H891S7jolGCkl/8VIbCCDvKlUb0sKTDrpVd/SYmY5SlDwvw57FXAQjpbmYa7mse3FAMLKAwmOPzNfgasrVR9RrGOJXsqvkrjm1EM1vQ/HLBZmt6Mqx3SxU2bZXLJT14VHdi04YoY/KkYEDJCMSohDmtrG"
 }
