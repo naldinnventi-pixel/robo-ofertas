@@ -557,7 +557,11 @@
     "shp_45817702405": 1797592823.5700116,
     "shp_50858131149": 1797593428.2157834,
     "shp_23592875532": 1797593428.2157834,
-    "shp_20698460713": 1797593428.2157834
+    "shp_20698460713": 1797593428.2157834,
+    "shp_23792358483": 1797594023.6509786,
+    "shp_58219445050": 1797594023.6509786,
+    "shp_21999578406": 1797594023.6509786,
+    "shp_23597035403": 1797594023.6509786
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -565,10 +569,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Webcam Full Hd 1080p Microfone Pc Notebook Home Office Nova Pronta Entrega": 341,
-    "Suporte para Placa de Vídeo GPU Ajustável Nvidia e Radeon Universal": 342,
-    "Painel Placa Flexível Efeito Mármore 300CM×60CM Revestimento de Parede Sala Cozi": 343,
-    "Abongbanghn DDR3 DDR4 DDR5 Portátil SO-DIMM Para Desktop Adaptador Conversor De ": 344,
     "Cabo Displayport Blindado 4k Reforçado 144Hz 1,8 Metros Pra Placa de Vídeo Conso": 345,
     "Monitor Gamer Mancer Horizon Z3B 23.8 FHD VA 100Hz 1ms HDMI e VGA": 346,
     "Notebook Acer Aspire Go 15 AG15-71P-777T Intel Core i7-13620H de 13°G 16GB RAM 5": 347,
@@ -864,7 +864,11 @@
     "Luminária Gamer RGB – Monster / Call of Duty Warzone LED Setup Gamer Decoração": 639,
     "Smart Tv AOC 32\" LED HD 32S5155/78G Roku Wifi HDMI Dolby Audio": 640,
     "1/2/3 Formas de Silicone Quadrada 18x18cm Assadeira Air Fryer e Forno Forma para": 641,
-    "Coturno Masculino Bota Motociclista Motoboy Militar Cano Médio Tático": 642
+    "Coturno Masculino Bota Motociclista Motoboy Militar Cano Médio Tático": 642,
+    "Lâmpada LED Luminária Recarregavel Branca": 643,
+    "Ventilador 100w de Teto Silencioso LED 3 Cores Bulbo 12w com Controle Bivolt 6 P": 644,
+    "4 lED À Prova D'água Para Jardim Muro e Varanda Luminária Solar De Parede Promoç": 645,
+    "1/3/5 Pcs Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectiv": 646
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -888,8 +892,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 25,
-    "geral_pg": 15
+    "busca_idx": 28,
+    "geral_pg": 16
   },
   "tiktok": {
     "usados": {
@@ -930,5 +934,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "TRPmHguru6Zjfos9pFy3ByQhNXDRp2xJtz6ZIyCk1EC044GRPzhtnwH8/FDqjkOMhDvCSIde7ABEM0XBjpLmcGFV1eCk24mnVCF/tfJFo+DEVxu9TtwoRhUlQGNh06ADVqLF+vIAGRaf9N7PGAjWIOp3RV8uaawRV7xZ1frx4y45D+KwLRhNMp6YqiPDtzi8Cw27ktjswDdZinG0/Ftq7p9QDYaGLRH09wGtAk7nOi1xBcpw1SxQShPr1FAFVIQA+zykyy2TBY/eDMvvvYBf2V9p7DOiBDNwQSMNiDUyXso4N1fkAB00IFtjHphcrBuU8Fjd7A19tZbsRz48/3GpkzSqPtjmPyhAC62gq0VBisQeP073etxMVRfa+RX8Z0bwRzljSCABySiz8MuxulauLDshD/vLdVgdTzQcaxDx4tEYW4SzqmskSHGyUL9yTuSq+Kg/clm4YWhyHewKTITu8CtUfBMHXe0MexvaG8URAIxPelxU40X5ne3nRAnU0XthhTy40axCbcPsGUujc0/VBWno+mFd"
+  "cofre": "InPab7+hKM41/lj1OByeCQEbFu1Mu7629RQ0KOdN6XyrWOcFoM7C/jVHOZfW0empCzqmHsBmiRghUHqIGZzLT31Jewcqex7P+iMiJrSYSQYUmUPMBA0Zac6ePZhN1suqsIPyiGN6u6mSFYieOpmDjNQ7rKAC7mkGbgDOFWI6oOnVgHZqRec5kCeY/nO1dUAOrtkCHi3yT+kkJ6z8LRMwSFxBsKnK7xpXGJEzBkFc6wCpy5YxUjYFchwoglFbTQlvbIWj/lrg1+TN4w3OJ44sPoDBhaQz/4FB8CAK2kxjLchAvbFlgAe90dW5EqJgSJg861qIlzqeG3HbQus0Dd1xz7GKQxewOHEbTGRDhgPjoM/dd1K0VtEtTWuaefX+a5SHynklIwrOJoBwc+r+Hz+C9IfqR5WV5oZf87/me0+4qbLDOmfSR3uMNhwvgyDkunyqfyxB5uE4lzRlSZMvry3XgTNGueDK27Eyv/vdMiJA2soM32P+4wao38MAGw3GUMETmnoMtXp+r6irSxhIyh8auIS8TKtk"
 }
