@@ -2,6 +2,16 @@
 
 Este documento descreve a evolução incremental do Robô de Ofertas. O objetivo é preservar as integrações que já funcionam e adicionar capacidades profissionais sem colocar a operação atual em risco.
 
+## Estado da implementação — 18/12/2026
+
+- Base documental e de segurança criada em branch isolada.
+- Editor audiovisual inicial implementado em ratec_editor.py, com renderização local, quatro cenas e movimento de zoom.
+- Análise editorial inicial implementada em ratec_analytics.py, somente leitura e sem serviços externos.
+- CI isolado executa testes, verifica sintaxe e gera prévia MP4 para revisão.
+- Validação no GitHub Actions: 11 testes aprovados e vídeo de teste renderizado em 1080x1920, 30 FPS.
+- Ainda não integrado aos fluxos de produção: os geradores antigos e os workflows atuais permanecem sem alterações.
+- Painel, atendimento WhatsApp Business, integrações multicanal adicionais e automação editorial continuam planejados, não entregues.
+
 ## Princípios
 1. **Não interromper o robô atual:** Mercado Livre, Shopee e Telegram continuam sendo a referência até que cada substituição seja testada.
 2. **Evoluir em paralelo:** todo desenvolvimento novo acontece em branch própria e entra em main somente após revisão e testes.
