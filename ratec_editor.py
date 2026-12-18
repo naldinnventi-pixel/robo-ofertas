@@ -96,6 +96,8 @@ def _background(accent=C["cyan"]):
         d.line((0, y, W, y), fill=(255, 255, 255, 9), width=1)
     for x in range(50, W, 110):
         d.line((x, 0, x, H), fill=(255, 255, 255, 7), width=1)
+    d.text((70, 52), "RATTECH PROMOS", font=font(32, "black"), fill=C["white"])
+    d.rounded_rectangle((70, 105, 300, 115), radius=5, fill=accent)
     return img.convert("RGB")
 
 
@@ -143,7 +145,7 @@ def _intro(title, store, photo):
     img.paste(_product_card(photo), (90, 770))
     d = ImageDraw.Draw(img)
     d.rounded_rectangle((70, 740, 1010, 1620), radius=46, outline=C["cyan"], width=5)
-    _center(d, f"ENCONTRADO {store}".strip().upper(), 1700, 36, C["muted"], "bold", 900, 1)
+    _center(d, f"OFERTA NA {store}".strip().upper(), 1700, 36, C["muted"], "bold", 900, 1)
     return img
 
 
@@ -189,7 +191,7 @@ def _cta_scene(store, cta):
     _center(d, cta, 570, 88, C["white"], "black", 900, 3, 2)
     d.rounded_rectangle((100, 1100, 980, 1320), radius=42, fill=C["panel"], outline=C["green"], width=4)
     _center(d, f"LINK NO {store}".strip().upper(), 1170, 50, C["green"], "black", 820, 2)
-    _center(d, "Siga a RATEC para mais achados", 1500, 38, C["muted"], "bold", 900, 1)
+    _center(d, "Siga a RATTECH PROMOS para mais achados", 1500, 38, C["muted"], "bold", 900, 1)
     _center(d, "OFERTAS • TECNOLOGIA • OPORTUNIDADES", 1650, 28, C["white"], "medium", 1000, 1)
     return img
 
