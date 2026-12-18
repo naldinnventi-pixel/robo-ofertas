@@ -637,7 +637,10 @@
     "shp_20198149247": 1797612620.2160048,
     "shp_58204437244": 1797613232.65058,
     "shp_20599359513": 1797614425.5534594,
-    "shp_21799492435": 1797614425.5534594
+    "shp_21799492435": 1797614425.5534594,
+    "shp_54857767078": 1797615025.6620498,
+    "shp_10220123465": 1797615025.6620498,
+    "shp_18099658757": 1797615025.6620498
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -645,9 +648,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Monitor 19\" Polegadas 75hz LED C/CABO HDMI, VGA Para PC Notebook Escritório Game": 421,
-    "Notebook Positivo Vision i15M Intel Core 3 N300 8GB 512GB SSD Windows 11 - Wi-Fi": 422,
-    "Cafeteira Italiana Moka 12 Xícaras 600ml em Inox para Café Tipo Expresso": 423,
     "Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e ": 424,
     "Monitor Gamer Curvo 24'' Ips Full Hd 180hz 1ms Freesync Hdmi Preto 127/220v": 425,
     "Uniwity Mouse Gamer Sem Fio Bluetooth 2.4G RGB Recarregável 1600 DPI Estampado S": 426,
@@ -944,7 +944,10 @@
     "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 ": 719,
     "Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte": 720,
     "Kit Cozinha Brinquedo Infantil Fogão Forno Panelinhas Xícaras Acessórios Faz de ": 721,
-    "Luminária Painel Plafon Led 12W 18W 24W Sobrepor Quadrado Redondo Branco Frio Qu": 722
+    "Luminária Painel Plafon Led 12W 18W 24W Sobrepor Quadrado Redondo Branco Frio Qu": 722,
+    "Jogo De Panelas 10 Peças Antiaderente Conjunto com Tampas de Vidro e Kit de Uten": 723,
+    "Jogo de Lençol Queen 400 fios Luna 3 Peças Casal Solteiro Ponto Palito Micro Per": 724,
+    "Kit Jogo De Cama Berço, Solteiro, Casal, Queen e King de 02 e 03 Pçs Cores Promo": 725
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -978,8 +981,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 28,
-    "geral_pg": 2
+    "busca_idx": 31,
+    "geral_pg": 3
   },
   "tiktok": {
     "usados": {
@@ -1031,5 +1034,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "RrECQjf0YGNln0R3IOqbbAEcp4ufCmEykP/Hx/99lVE3SWUiWuIC1QPtNrMxt+K5Yz/4hPXnRqNt+V3iHR2RzzEGy8FAuZwARgI+PAsuBsFjM/8FrIrmfl095orsyppYf6aZBFb+CrQQjD1/NLDvXgLKD+J+wv2H/TjWUbjpMRQmi9fleOIwMLcA9ed7Cc92cGCr7b9rGcmU3yUqC8Y6baii4nmMAfGoifTgGbyNuVyry4IfmgTPFbr2JhpbgyxqaOiewzxpp/tcnC5SZ+MnF/nwLwYe5z10T5RiDXoJ2hAcxw1txtvz6vfndLkerJbTIyidcTtHL46KA02rF9xigeuPTIHuS4XGFspAyqfES6TSFy1Fia0Ioe05NtL36fRBIMjIu3AVPqXGUvOEzcSTQJ2pW+m7WYhHXhAiTrWuXy3hIHxVdlNDstczoyxbVZDmReDOsERMXZ7XZqjyxcyPIhN6HqsYTINybrViN1oXkGzfMRTn8p5Y9MFluJHcuhdNkn8lSvdAztE/uohEtd4yd9BWfa+F"
+  "cofre": "FMUr2GpYOwL8/syhteqXwRqFBnn4jv935gd2E+C7+zulvw6lkOdFygAG85Lsfs5+/riKpyYK/ntWLLmC3oi6zelhgQchp0OQ3kt0i5Kd5PTdSsCr7PmEZ2sfqa1rRswuzF7bED4ZSpAjWq3F6Bw8ZvkFuJNZSgN6dk0ors/P63SUNzNReBg2mLYKPzKX9OV4Q6AsvltaHUontifD3Sb3nmrnSKXz2knYZ1KcUpYF/4Fl0WA9dJn5a7OmY65rec8Wo26mV8iTzPCt6l6ipsN6HTKwEVtpmVGuKp+Vv+r3fxssEdAu1sHcG+oJvN2oAsiBICHUfuodLgYeMqRYkhURKOXvF+a31Do7C6j92eQed4aoa3/eV4UVvByiep1qo6yY1sV4FiYmiLI0paku9GDkAgnJQ6iJV+Mnakvb43WWB2noi+56zb0DUYL7upZMgbwkFQ3gYiVrE9w4RpuUGvOurOgDmbMubpkc36+y/BpstnJTzvl0rQ/DBax08B7MFoTDAlwjbBFc0vSCzmEtbMiL6tVi9Afm"
 }
