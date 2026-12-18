@@ -625,7 +625,10 @@
     "shp_22198068260": 1797608421.5445104,
     "shp_51212554668": 1797609022.0057096,
     "shp_41234837860": 1797609022.0057096,
-    "shp_58217913863": 1797609022.0057096
+    "shp_58217913863": 1797609022.0057096,
+    "shp_18098526400": 1797609630.6601746,
+    "shp_58257000086": 1797609630.6601746,
+    "shp_52307248393": 1797609630.6601746
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -633,9 +636,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Abajur Recarregável Touch Luminária Retrátil em Aço com Luz de Led Branco Quente": 409,
-    "KIT Teclado 100% mecânico Punk Esports + mouse para jogos Um item obrigatório pa": 410,
-    "Fonte 600W Redragon RPGS GC-PS002 80 plus bronze": 411,
     "Processador Intel Core I7 4790k Lga1150 4.4ghz 4ªgeraçao ": 412,
     "B&B Mini Robô Aspirador Inteligente De Pó Para Limpeza De Teclados Mesas Cantos": 413,
     "Pasta Sanfonada A4 12 Divisórias com Elástico em Polipropileno Escolar e Escritó": 414,
@@ -932,7 +932,10 @@
     "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB-SE3095": 707,
     "Ataque SHARK X68HE Teclado Mecânico Magnético RGB 8K E-Sports De Eixo 0.01mm RT ": 708,
     "Kit 10 Pote Vidro Hermético Marmita 370ml Micro-ondas Freezer Forno Organização ": 709,
-    "Adaptador Tomada 20A para 10A 90° Reforçado Cabo 25cm 127/220V 3 Pinos Ar Condic": 710
+    "Adaptador Tomada 20A para 10A 90° Reforçado Cabo 25cm 127/220V 3 Pinos Ar Condic": 710,
+    "Jogo De Soquete 40 Peças Chave Catraca Reversível Resistente à Pressão Resistent": 711,
+    "Fone ouvido Xiaomi Redmi Airdots 2 /S TWS Preto sem Fio Bluetooth 5.0 Gamer": 712,
+    "Suporte Gamer Porta Controle Videogame Para Ps4 Xbox Ps5 Fone de Ouvido Headset": 713
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -966,8 +969,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 1,
-    "geral_pg": 14
+    "busca_idx": 4,
+    "geral_pg": 15
   },
   "tiktok": {
     "usados": {
@@ -1019,5 +1022,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "RGJRetls9yDlTnEjJGvsllB27VUD+R1kYH4tSylphEcUzSL8y6z0lKe+qtaB7afRF0KpHeHQWsYoUu+CKFlIKHr2mEVP4eslAo4Eo+1fzNRX6nTIg5e5sroHBu3VlNXnTFebMoSuW3BE6TefsS0nhuX/Pdq73uN2mMfVERR4uBzn7Cafu+F0wM8jnsSKkLGnaZCf9EzNLd1dM9BABLhmD7aVzSTrDclFyD4pSmIMjndxI5KvHUnHpsrvt60bECeZeHzCp8i4Ew0IIcS8S4CKj52dlBvLiv+dXWYPEzp21NzlcsEcZ+cQqNgDYnivU1g65bkID1Ycb3DHIkYRArWYkje0yfgfDfHhsm5HugGnsRdHinmIwy+/Zu5Tjsg7fW1SOLZdcwyvbZTjq3W1Qjn/sy36H/ZVzdPiyticfeweaSn6gYp0UvqAPktIxmX1zttl5pF61HNc42b2uY1jfl26jK2wGOHg8yne5slW+QkIZkmTW5DIrxnu6PeErirkSu3jKNeXUrnryRRPxu5gGSNK0yjs0FWT"
+  "cofre": "FgnK1hKIo//DVJv3HBvYPatEzZnol2DGwEI7IgwgTvLyOb+jR2eNbqke22Q0MChB46DYDmjpjIW1J8dHeHyryz8IaX2r2WEQ+jAzMZyQZYUB7zDjcQpVURiIByRLSZC7vRKAH2fqNaXNaGs+1sZWh5Eet4QTNJVq4B/3A8mxMiHNlDKlGgys1qjA1M8pR0CNPg1oCrn1CODRkpKjb7Wa9uu57f97OjLW0HzVyxB38pIK/dlCOV2c2cmPQO4y5f5EqdAQzqE2gb/t9a1KJ+rk4u6VMBUlOYET8OSgR+KXFeuPMb2p2xS8T2NX3DNCJJXb0O0Ye/hW1lZm42BkZPPSrEySIGWBkAz8Lutny1OgAb8dSp5TAUHrMGf52i1PqjGLmhjKMHNUB+6scvXT/ZW7/2Z2l2hCO0k9hhQSn6b7d7g0JUU6UOJpkEIj4qPePv7f9h5ntQE096xv4kpvkBMXymQgLGr7ZvC6m6phLCQhCF2WBNHTZZkaJzMaJIYflldm63yjyfAjRqhhan0A0EUYOG/vguWA"
 }
