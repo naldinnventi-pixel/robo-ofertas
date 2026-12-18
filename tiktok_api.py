@@ -53,7 +53,12 @@ def _req(metodo, url, corpo=None, token=None, form=False, headers=None, timeout=
         except ValueError:
             raise RuntimeError(f"TikTok HTTP {e.code}: {txt[:300]}")
         raise RuntimeError(f"TikTok HTTP {e.code}: {j.get('error')} {j.get('error_description') or ''}")
-    j = json.loads(txt)
+    try:
+        j = json.loads(txt) if txt.strip() else {}
+    except ValueError:
+        j = {}
+    if not isinstance(j, dict):  # algumas respostas do TikTok vêm como "null"
+        j = {}
     err = j.get("error")
     if isinstance(err, dict) and err.get("code") not in (None, "ok"):
         raise RuntimeError(f"TikTok: {err.get('code')} {err.get('message')}")
@@ -127,10 +132,16 @@ def usuario(estado):
 
 # ---------------- publicar ----------------
 def _subir(url_upload, caminho):
+    """Manda o arquivo pro endereço que o TikTok deu. A resposta não é JSON: só o código HTTP importa."""
     tam = os.path.getsize(caminho)
-    _req("PUT", url_upload, open(caminho, "rb").read(), headers={
-        "Content-Type": "video/mp4", "Content-Range": f"bytes 0-{tam - 1}/{tam}", "Content-Length": str(tam)},
-        timeout=300)
+    req = urllib.request.Request(url_upload, data=open(caminho, "rb").read(), method="PUT", headers={
+        "Content-Type": "video/mp4", "Content-Range": f"bytes 0-{tam - 1}/{tam}", "Content-Length": str(tam)})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            if r.status not in (200, 201, 204, 206):
+                raise RuntimeError(f"upload do vídeo: HTTP {r.status}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"upload do vídeo: HTTP {e.code} {e.read().decode(errors='ignore')[:200]}")
 
 
 def publicar(estado, caminho, legenda, modo=None):
@@ -151,7 +162,9 @@ def publicar(estado, caminho, legenda, modo=None):
         r = _req("POST", f"{API}/v2/post/publish/video/init/", corpo, token=tk)
     else:
         r = _req("POST", f"{API}/v2/post/publish/inbox/video/init/", {"source_info": fonte}, token=tk)
-    d = r["data"]
+    d = r.get("data") or {}
+    if not d.get("upload_url"):
+        raise RuntimeError(f"o TikTok não devolveu o endereço de envio: {str(r)[:200]}")
     _subir(d["upload_url"], caminho)
     return d["publish_id"], modo
 
