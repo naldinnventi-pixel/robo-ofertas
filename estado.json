@@ -628,7 +628,9 @@
     "shp_58217913863": 1797609022.0057096,
     "shp_18098526400": 1797609630.6601746,
     "shp_58257000086": 1797609630.6601746,
-    "shp_52307248393": 1797609630.6601746
+    "shp_52307248393": 1797609630.6601746,
+    "shp_58258871490": 1797610821.4298055,
+    "shp_58216619570": 1797610821.4298055
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -636,8 +638,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Processador Intel Core I7 4790k Lga1150 4.4ghz 4ªgeraçao ": 412,
-    "B&B Mini Robô Aspirador Inteligente De Pó Para Limpeza De Teclados Mesas Cantos": 413,
     "Pasta Sanfonada A4 12 Divisórias com Elástico em Polipropileno Escolar e Escritó": 414,
     "Notebook Positivo Vision C15M Minitela Celeron 8GB 128GB eMMC - Windows 11 - Tel": 415,
     "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB02": 416,
@@ -935,7 +935,9 @@
     "Adaptador Tomada 20A para 10A 90° Reforçado Cabo 25cm 127/220V 3 Pinos Ar Condic": 710,
     "Jogo De Soquete 40 Peças Chave Catraca Reversível Resistente à Pressão Resistent": 711,
     "Fone ouvido Xiaomi Redmi Airdots 2 /S TWS Preto sem Fio Bluetooth 5.0 Gamer": 712,
-    "Suporte Gamer Porta Controle Videogame Para Ps4 Xbox Ps5 Fone de Ouvido Headset": 713
+    "Suporte Gamer Porta Controle Videogame Para Ps4 Xbox Ps5 Fone de Ouvido Headset": 713,
+    "Cadeira Gamer Ergonômica Reclinável com Apoio de Pés Ajustável e Base Giratória ": 714,
+    "Microfone condensador RGB com entrada USB para fone de ouvido para transmissão a": 715
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -969,8 +971,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 7,
-    "geral_pg": 16
+    "busca_idx": 10,
+    "geral_pg": 17
   },
   "tiktok": {
     "usados": {
@@ -1022,5 +1024,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "m2peFdNiDXGuPuufTTRHnzofnXK5cuRS1rj4J+lg+sxVn0A0wU/s3Q1SN9UZaOE9/BnzsBm7o8GvnKEcHMmCbX27bCC6VK1FemrYdxPyd11TSe5BgwHx3M18GMT5kE5GJtJaAS1LpWBlKrTtQUIEWPALOsOFT+/wCjX6y3DykPo5c0Y+Ijesch3WEPHUNTAEXc7iAmKApbHsN5s79ZmdtBay7LwCStPoNlGKHE3kd9wKX/UgdpkbCviWCwQmkAliomf8fzeDoYPi0Yc/rDCYf6mx/7bSGbs0rXHRiERKfa0jXU3DLaG5P8zk3lM08HEPl/OZi2ALcJWxJzVwAS8oKyRBKEovKh6Y4X5m5ZN5bmHQvlmc5k92qdFb9DEF9JBaJCazxUihaPJyjqPLNq+MM5IEE5FNvDnQU/NBzA7H7j4GLAHXb5xi3XmI8IclkVTFjEguQnbKi40jigQ9C71WT2XkRjmeWvIvbemtZxSD8t2zvoRSLNN+jw6HecXp1Iw8noP7ElcXB/RtYlTukt20q636YfvV"
+  "cofre": "BDVnY6LVR3OztqB29QH3mzhd0Yt9v1pfwhKWDAhKJTNoiGCGvDpDI7c0ZzaankeZukfm145NpGK+Q3WEWKGUVvYW/IDsyVfPAw+7UPHE0gRXEEB5Sn/GolJwy/T9yhqERweChHQq4f1amWpnw985Pf80g8W7oaREnv6JkZRwMq8sNVLoB2qlwumvzkLMVs7Hyka8JBAv2wykajpPSgayzWaK/xhwL6Q+U5+d7MzJz5XVx1mT36uMNwICl1nau6jxFl+dx4RZ0gjP7SW8EFPl9FQKQDX021+7YL4TCC78PFS98evAWX841dr+at/rzb062Ca+Tsqe7PwqiGC8NWjvtxyTTNGFwJF31gaRQltkEWMqhd5wqoabMsktakZfXMrlMRezCrepezpmCu7+fA4cowBjBZIZcpO6uc1ff7ElgS8Pc2nfSuYlFWLUCSWLEVMP/9JuSY+FiSJlxD2O033V4o6hdvkJRaFBgEo4M7Xk3qxqvCNHnvYw9//gTJX6nIh94GWiZZKQeAaWYQGnTKLi+o2jL9OX"
 }
