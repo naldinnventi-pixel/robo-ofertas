@@ -580,7 +580,10 @@
     "shp_26392930357": 1797597025.025791,
     "shp_19253571158": 1797597624.9628859,
     "shp_52606084679": 1797597624.9628859,
-    "shp_26095727849": 1797597624.9628859
+    "shp_26095727849": 1797597624.9628859,
+    "shp_22593832914": 1797598223.4968717,
+    "shp_58258491270": 1797598223.4968717,
+    "shp_17255136776": 1797598223.4968717
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -588,9 +591,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini Fones Esportivos Para And": 364,
-    "Kit 3 Lâmpadas Luminária De Led Spot Sem Fio Controle Remoto Cor Branco Pilha AA": 365,
-    "Monitor 19\\": 366,
     "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4": 367,
     "Controle sem fio Compatível com PS3 ,Celular e Windows,Vibração Dupla": 368,
     "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fideli": 369,
@@ -887,7 +887,10 @@
     "Webcam Computador Full HD câmera 1080x1920p Com Microfone 2MP USB Plug Play Home": 662,
     "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android ": 663,
     "Kit 2 Regata Top/cropped Femenina Canelada Forrada Basic Mod": 664,
-    "Mouse Pad Gamer Emborrachado Tamanho Especial 40x40cm Tema Abstrato": 665
+    "Mouse Pad Gamer Emborrachado Tamanho Especial 40x40cm Tema Abstrato": 665,
+    "Fones De Ouvido Bluetooth HiFi Estéreo Com Redução De Ruído ENC À Prova D'água i": 666,
+    "Carregador Turbo 2 Saídas Fonte 50W 2 Entradas USB e USB-C com Cabo Lightning Ul": 667,
+    "Relógio Smartwatch D20 Pro Bluetooth Coloca Foto na Tela Monitor Cardíaco Pressã": 668
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -911,7 +914,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 12,
+    "busca_idx": 15,
     "geral_pg": 19
   },
   "tiktok": {
@@ -953,5 +956,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "dY/j8WD9XG+dmyJI8CFCUmU3nXHiW3bwJ2BGIJYDa5apfqyOopLenS8oJYDmXx/APm2UcP2TWkrLTaaxlmD6akY+tqyfWIndbgAgXqa7+GLDXMsSE8FV+mBuhhK1ZnUMlrEszSbVWdtay1HdrSwsTYAxX3tlTD1xMIgoB9gRApicJ1wMbGnUhAxN9ViqsDXBBSE1ymaCB1yNXEMDG9TuIkaAzqojqNlNZ+wMdhi8advQ4jo/Ua6rmjfwVLKpMO5yIGlivBxQydqMoyO65ltZUTrk5u1WyLIxjBOL5TihY652bud74YkOyRM9xpVgB9/iWAj4SJtHsKA8vxzfVRVTdhD8le058FBe8cpmncRbDXXoSfjD7jy9ov3UM/LZgNd2VYcvp233HXC/EkRDDN6dwQU0qr4MRH2aLus0MayiTE9OPgZBAtJJoBdjw5SqYiq0yBESXrB08wB9f/8ujbK+RJQ+er4aUzZ3ST0aZfhQrXEl1IoEN8nHCQOcxr+kYpY+ZOm0crtt1sMzK1eGL1qT++rybg9P"
+  "cofre": "NPZTc+9IwvBUWqcWgPmf636ch76ulGhPpEbNhD120N1P3dS5d2jNrYNppRg9sgTVr0A+/8XWhUntO/rMw7lsryK7JZ8lNgZbjuaNzMTNspcrU6rB6QcZj3JApJeYDwRYrquM5/z28V7lZLcRZLC0M9e9m/wcvlyX0sRd4WRqI1syQrZrva8k62q8ikxuGxYE3OCJx/AzXn5lDP0sRxyA0PQdkTSxyp6EtZ2LRZdWKuu4Zj523anvS6etvAyqR5RkVL//yvstfbi9M2CRMMP3LKQtBCGH7bAKjovOJNElEcdoAGg3fghCVLftbLTPb8b34Mzjb4s1caeK6YMM2lc1MrUyq9aVsAVgrdK63UA+ZeHEAL9galqVKJx4A+Y1dpf5UlePCQiAzO0i2AC11tlmKhiTeVQaWlSZ2i5qKEOdscsZO6eyKXJ0t3i+gStNqDNKOZ7kRDhhQTZwaiLyXhTaFtiXhEwv9OeuxV5z4qvPcEyZKoBeZRRq6i2asH27pdTGbmbd2tlRhwD8LgwyMnGUfOUZpiFB"
 }
