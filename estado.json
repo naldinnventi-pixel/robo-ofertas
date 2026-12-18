@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 26
+    "vitrine_idx": 30
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -356,7 +356,15 @@
     "shp_18499853587": 1797565235.7866614,
     "shp_58214190303": 1797565235.7866614,
     "shp_58256611329": 1797565235.7866614,
-    "shp_22799024930": 1797565235.7866614
+    "shp_22799024930": 1797565235.7866614,
+    "MLB7640599340": 1797566429.3126974,
+    "MLB8012092868": 1797566429.3126974,
+    "MLB5510227795": 1797566429.3126974,
+    "MLB5552214352": 1797566429.3126974,
+    "shp_23294534939": 1797566429.3126974,
+    "shp_20098202552": 1797566429.3126974,
+    "shp_23794414130": 1797566429.3126974,
+    "shp_23392996315": 1797566429.3126974
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -364,11 +372,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Placa de Vídeo XFX AMD Radeon RX 9060 XT Swift Triple Fan OC 16GB GDDR6 128-bit": 108,
-    "Fonte Corsair Cx550 - 550w, 80 Plus Bronze Cor Black": 109,
-    "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto": 110,
-    "Pichau Nidus fonte 550l 550w 80 Plus Bronze Preto": 111,
-    "Processador Gamer Intel Core i7-9700 8 Núcleos 4.7GHz com Gráfica Integrada UHD": 112,
     "Notebook HP 200 G2i 16\\": 113,
     "Microprocessador De Cpu Intel Core I5-9500 Lga1151 6 Núcleos": 114,
     "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync": 115,
@@ -663,7 +666,12 @@
     "Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e ": 424,
     "Monitor Gamer Curvo 24'' Ips Full Hd 180hz 1ms Freesync Hdmi Preto 127/220v": 425,
     "Uniwity Mouse Gamer Sem Fio Bluetooth 2.4G RGB Recarregável 1600 DPI Estampado S": 426,
-    "Fone De Ouvido Original AK6 Para Exibição De Palco De Retorno Dinâmico Com Micro": 427
+    "Fone De Ouvido Original AK6 Para Exibição De Palco De Retorno Dinâmico Com Micro": 427,
+    "Frigideira Ceramica Antiaderente Fogão Cooktop Indução Gás Elétrico Grande Profi": 428,
+    "Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestimento Amadeirado Madeira Pa": 429,
+    "Dissipador de Calor de COBRE Para SSD NVME 2280 e Vídeo Game com Thermal Pad par": 430,
+    "Carregador Sem Fio 5000/10000mAh iPhone": 431,
+    "Suporte Ajustável Placa de Vídeo GPU Anti-Sag Universal 2,6cm a 12cm Suporte Ver": 432
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -687,7 +695,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 7,
+    "busca_idx": 10,
     "geral_pg": 2
   },
   "tiktok": {
@@ -719,5 +727,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "sJQANCTup9rGKiF/m4VB+r+NvU/WICHhwJJXLJYLlJMXUBoq959KdTQ89D17KDVmdhru2EhpUajOnzQxuT1Cu9JpE0EfEqnUju7FrivO/hByjU8JRo8xOKA+TdWdxKpkSZK5x8D+uA9beDf/dF02PricgyXajSI72cTXmsge3jqn8nm/jRst2JcXwrMImeb8CdxJ5SEbDNClUbuHjscC2zOw1DllVbQrBUz55ClWaITyx4f5NM/QXJfKYjCPk8LmLZWNTEdYHZQiYI5UxUS9MbP2TdodF/3TljcGPxAsgPqcormaVM0oHxLjIXOrZgePanC8+SDdtslUCM0aKEiOiFZdCbQxrL/aJdTIN69OI/oi4WCxbnv1/IdztcoRFJoCCmhO3BiDWQNa5msmKZG5jy2febRmastCNoIknzy+kdonRdw+g4P8NZrrwgH2/NwYMdTnyIrGDq0y/IxcKUcz8a9vehBQvC82owM/dMe2nNvIbbeS+rGiWn/pZdcZIN6zhhzAJk613wW0s+/g19cQBfLr2cbW"
+  "cofre": "p8DPJjvT1oWvQhk0G4N3UAaWAhdEpQEQo8BPLoo1YVdyqAs0D7uJTxvicL7T34RBZAZ9hMIdz9SapE1QQ1ZnxUF+LnXopa3XHNpBkB7HdXO2o+5YU/4OXA1bLfD1Gg3+H6m4uk8gMfNzrmG67ppnWpR+Sb4PVG9pcvo37QZSDT92AHsuPEoT/m1TNJtJs19Fn/EOF0xJ4mJoNqE9W26cofDfmeENTU9NUjWFqclYbPVC/NAjkYGYblSe++XSUr0DJkpDsIp1hPBNwdRa9d7hjQ9W3Dq+7A8niNzQfvC+mxblLHKCRS2TXY41meBBKr+DoCNsfWY9zUDPhwkGlPt/3JQQC5GZr4kathtk1Op3+Y43HYahu5GSZLveERr/etMpAboUYguQej9BZXZC1yYEvqbTNDLbt3o8rleiH+/sVOElCmH4tpynj8ZnWYGONYWGXLnOa9wgFxlPedErMLuHUaQQYD5PlEtd0WVUlxuP07zLcOhVJvpP1mCXi/n5gy620aH2YjkjsvFXNhCDnVhIUbGfq/El"
 }
