@@ -1,6 +1,6 @@
 """Editor audiovisual local do RATEC AI HUB. Renderiza, mas nunca publica nem altera estado."""
 from __future__ import annotations
-import argparse, io, json, math, os, shutil, subprocess, tempfile, urllib.request
+import argparse, io, ipaddress, json, math, os, shutil, socket, subprocess, tempfile, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 from typing import Any
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
@@ -101,12 +101,37 @@ def _background(accent=C["cyan"]):
     return img.convert("RGB")
 
 
+def _validate_image_url(url):
+    """Aceita apenas HTTPS público; bloqueia destinos locais e redes privadas."""
+    try:
+        parsed = urllib.parse.urlsplit(str(url))
+        if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+            return False
+        if parsed.port not in (None, 443):
+            return False
+        host = parsed.hostname.encode("idna").decode("ascii")
+        addresses = {item[4][0] for item in socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)}
+        return bool(addresses) and all(ipaddress.ip_address(addr.split("%")[0]).is_global for addr in addresses)
+    except (ValueError, OSError, UnicodeError):
+        return False
+
+
+class _SafeImageRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not _validate_image_url(newurl):
+            raise urllib.error.HTTPError(newurl, code, "redirecionamento para destino não permitido", headers, fp)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def _download(url):
-    if not url or not str(url).lower().startswith(("http://", "https://")):
+    if not _validate_image_url(url):
         return None
     try:
         req = urllib.request.Request(str(url), headers={"User-Agent": "RATEC-AI-HUB/1.0"})
-        with urllib.request.urlopen(req, timeout=20) as response:
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _SafeImageRedirect())
+        with opener.open(req, timeout=20) as response:
+            if response.headers.get_content_type() not in ("image/jpeg", "image/png", "image/webp", "image/gif"):
+                return None
             length = response.headers.get("Content-Length")
             if length and int(length) > MAX_IMAGE_BYTES:
                 return None
@@ -119,8 +144,9 @@ def _download(url):
             result = ImageOps.exif_transpose(im).convert("RGB")
             result.thumbnail((820, 760), Image.Resampling.LANCZOS)
             return result.copy()
-    except Exception as exc:
-        print(f"[RATEC editor] imagem indisponível: {exc}")
+    except Exception:
+        # Não registrar URL, query string nem resposta remota nos logs.
+        print("[RATEC editor] imagem indisponível ou bloqueada.")
         return None
 
 
