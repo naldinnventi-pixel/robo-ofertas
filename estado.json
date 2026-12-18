@@ -533,7 +533,10 @@
     "shp_58268277624": 1797587422.2322114,
     "shp_21797631048": 1797587422.2322114,
     "shp_23093960843": 1797587422.2322114,
-    "shp_21399839116": 1797587422.2322114
+    "shp_21399839116": 1797587422.2322114,
+    "shp_27794250681": 1797588029.5674734,
+    "shp_19472058506": 1797588029.5674734,
+    "shp_17240531291": 1797588029.5674734
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -541,11 +544,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carr": 308,
-    "Fone Bluetooth Capacete Tora Zenkai 5.3 Voz Resistente Água 36h": 309,
-    "Cafeteira Italiana Moka Inox 600ml 12 Xícaras para Fogão Café Expresso Tradicion": 310,
-    "300 Folhas Notas Adesivas Auto-De Leitura Books Bookmarks Bloco De Papelaria Est": 311,
-    "Parafusadeira Impacto Brushless Kinetx 48vf Com 2 Baterias Amarelo 127/220v": 312,
     "Lavadora Jato Alta Pressão Portátil Recarregável 2 Baterias Preto 110-220v": 313,
     "Luminária 80W 52CM 42CM 60W Ventilador De Teto 6 Hélices Luz Ajustável Controle ": 314,
     "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carrega": 315,
@@ -840,7 +838,12 @@
     "Controle Remoto Smart TV Universal Compatível Samsung": 604,
     "Suporte Universal Fixo Para Smart TV LED LCD TV 4K Parede Painel 10 24 32 43 50 ": 605,
     "Kit 100 Forma Airfryer Quadrada Descartável Grande": 606,
-    "Lavadora De Alta Pressão Philco Plp2600 1600w Cor Azul Frequência 60Hz": 607
+    "Lavadora De Alta Pressão Philco Plp2600 1600w Cor Azul Frequência 60Hz": 607,
+    "Parafusadeira Furadeira Impacto 48v C/ 2 Baterias E Maleta 127/220v": 608,
+    "Teclado Mecanico Gamer RGB Aço 100% Switch Blue Red Anti Ghosting Pc Notebook Ps": 609,
+    "Suporte De Parede Para Banheiro Caixa Organizadora Papel Higiênico Sem Furar TRA": 610,
+    "Óculos de Sol Race Esportivo Feminino Baixa Pace Premium Bike Corrida Running uv": 611,
+    "Máquina de Cortar Cabelo Dragão Aparador de Barba Masculino Sem Fio USB": 612
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -864,15 +867,16 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 29,
-    "geral_pg": 9
+    "busca_idx": 32,
+    "geral_pg": 10
   },
   "tiktok": {
     "usados": {
       "shp_19651910894": 1797544892.3958874,
-      "shp_22794156375": 1797552094.1333709
+      "shp_22794156375": 1797552094.1333709,
+      "shp_58267928915": 1797588170.1959507
     },
-    "busca_idx": 6,
+    "busca_idx": 9,
     "posts": [
       {
         "quando": 1797544892.3958678,
@@ -887,14 +891,23 @@
         "gancho": 3,
         "pid": "shp_22794156375",
         "titulo": "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carrega"
+      },
+      {
+        "quando": 1797588168.259667,
+        "cat": "eletronicos",
+        "gancho": 6,
+        "pid": "shp_58267928915",
+        "titulo": "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Androi",
+        "publish_id": "v_inbox_file~v2.7720582264971626497"
       }
     ],
     "feitos": [
       "2026-12-17 19",
-      "2026-12-17 21"
+      "2026-12-17 21",
+      "2026-12-18 7"
     ],
-    "expira": 1797554252.030949,
+    "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "G4MNd1xj5bc8xd4a5J87ZQ6OM29AqzSUDpnt8ZP+ycZhPhUgm1YUAYFj5ZtCl6i8J2OGKafV6ttmOUzVCJZCqr/p08qccP0i3KhcUY2P9jg71sqUQMkxcoIsRywYXC6C8ov8fsYRas5vXoUQXDA4hW0Z5eibwE+HNosc0v/bFwbs0OctiUGoU5v49D0kua/0vMjpDl+PUJKydmiCMUx5hanHR7I8ld8HgN0yqyF51I8tqPomtSTTiBNHfIdFSWRQ3l/pkrQtwq1zC22N9qbMUeN34vZQty0t0B/7X0wNvre5kXFFuw2gFPjvCjahZRhJaQ3QzfJOQENgQDGSqQwlU1NuKWAROJ5Wm47FjFPpe5co8CRPLErA8Dzwm0To3D5y59WGs8FkMrs7RUI38WAuPeb3g5QKV9Qzr+z1sxmUzcgqvhW0QXXFsoIq4IiE5i1et4a6kmCehsoyPMJwSYrPXAIcV/sdZFeCJioI7UvrrZf2p6ubqZbIC9ZKEKTJ35IlW0Xnbnlx8/lMu+X5LyMsawWkKl+Q"
+  "cofre": "kxmh16y73Qp/lM+buw7jhGO0bfcrLvzwKPk64V7ldIbdS73/sB39YsMJzaTFvgTkgKPJbHQ4aMwbL2OFrUfHvb5fafZFQ98uU41tpNWYdFqdPjUtIH+vt+V/EDSBkGUQTBz8FIHSwFl5/3FbxoF3MHFkInhbq+iZusmUhcn1dceA+uKF9MmEoyhlVbTgBA/vRnwjtq2S+UCQBvUQcGCA8MZrzDj8Dvjln8k6G9BmI9ZieAzlXPrc7vi99yiNFnxxRG1F5q2z9rzw6kFyy8ugvpOYa8UhF+W+VJDmOtfEDJirZ7DWIFSMV5mrJFGCeHAW3H11C1YSCYYoa/CeB+d2PjSZZGAhD4jzbYekP7LF5lY5Lu37y9PuoHSS5A+2Wo2Pn/39Zj0pdd9q8Ond99zdBlE6h3Vnpsf4pQQD9r3MX0YagkXe9fgriP8OtfkWKMeFRXd+qb0PRLqgRzWbC5SKJh7qQGV6PSjGYyAwNGr8guq7zj2T590O9f1NWh3O8Lqb3R84731ez7H3ZwBg8ILb+StCK8OM"
 }
