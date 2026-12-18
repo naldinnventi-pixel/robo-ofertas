@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 34
+    "vitrine_idx": 38
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -294,7 +294,18 @@
     "shp_23594970510": 1797558024.4214091,
     "shp_23698375008": 1797558024.4214091,
     "shp_22594980961": 1797558024.4214091,
-    "shp_46961279852": 1797558024.4214091
+    "shp_46961279852": 1797558024.4214091,
+    "MLB4638495127": 1797558621.3172247,
+    "MLB6420538026": 1797558621.3172247,
+    "MLB5439590042": 1797558621.3172247,
+    "MLB5732586308": 1797558621.3172247,
+    "shp_58269834909": 1797558621.3172247,
+    "shp_24555022603": 1797558621.3172247,
+    "shp_43974868232": 1797558621.3172247,
+    "shp_23099558510": 1797558621.3172247,
+    "shp_43683691432": 1797558621.3172247,
+    "shp_47417872983": 1797558621.3172247,
+    "shp_22097785703": 1797558621.3172247
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -571,7 +582,12 @@
     "Webcam Hd Full 1080p Com Microfone Usb Plug Play Para Pc Notebook": 359,
     "Computador Completo Intel Core I5 4570 16gb 240gb Monitor 20 240 Gb 16 Gb Placa ": 360,
     "T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde": 361,
-    "2026 Novo Watch S20 PRO Max Relógio 10 Smart Watch Homens BT Chamada Sempre Em E": 362
+    "2026 Novo Watch S20 PRO Max Relógio 10 Smart Watch Homens BT Chamada Sempre Em E": 362,
+    "Robô aspirador Robot W90 varre aspira e passa pano 30w Wap cor preto": 363,
+    "Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini Fones Esportivos Para And": 364,
+    "Kit 3 Lâmpadas Luminária De Led Spot Sem Fio Controle Remoto Cor Branco Pilha AA": 365,
+    "Monitor 19\\": 366,
+    "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4": 367
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -595,7 +611,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 17
+    "busca_idx": 20
   },
   "tiktok": {
     "usados": {
@@ -626,5 +642,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "wVxms5wc9CksSAK6s2uf4DNSlKN6RumSgV+FIYdz2uoK0/P50o+wh8hec/vjaA+E47Vc86p9DuzaGyFKTvFaKP/XMItS60IMx6ahwV16Vb7buaEDa59SD1StY9of4iovcx15SS8LSDMFF1uBH9czJ0m2Qo9EnOqBIrL9GvQcgbLm1mfGNGj3aqKJQiOqchBTdhoJBRb3/Vfm9OtbC/58p2dWNf6RQtqfeBFfTlBvB5Q+NVbVqFxjDMA8ZQdQ/r2m/9zFZeAvOKLag97NWrVPkx6ssN0YOZFJP8vyzuItHUEXvkhcuMWQROnx5qyOEY5X4Ljdcs+wv1DkWOgs4DV1tYjc8cO6MGWpIry969ppTv/LsInvuVta+ZHRvWK2rf6SwT6iCBmVuSn9muvRkn3vYE6MbxsT0Wdj/oRypqZp8wjWu0ZHXztGMIp/N1T1V3TW2lG+zsbpekz5n8BS2eZYFnk51Qv0i+rCqu53q+7gTAuLXhVwleWKoEfdYsl5Nlq8Y1enG2cfKDFIPelln1hXOeo7mH1Z"
+  "cofre": "A16VPi5xwoz99sjvnCmKufpMYAMYHURm0+f+EGdRTXh42cyrZ0Lkzy+Fdf6j3JNLa7Fr9P46iF9gCo7q82g3t4E81zkO9R19Crj3BCFr1ZDrNAPpx9cNCP97aLYqgSLJSnt0VtmXzFKUm88kSz9jd/1mpReriSeASuwrIwe1148eZb0OJto1Hj2yTsoVtxJgTRaTmTkWvhHdRcvq6bly0SMokeFZkLfyGEcgrhyt0HVyu3N2fdWfIK/zmTYm5mD/lGUtP+eJz3P9o1YdOL4LUietcrPmjogi5frrOxhdnyPKzJh3U/8Yy0CyiCuSWCNL9ZhnhRTGWJLdn4Fs+iq5NV7gNDIPh5BSTbAbaKirr4aCqeQVIzRK4RG7rbZH7Kyurfx9xJDGPHsGKHS0SSPnwLOipj5dgIEYQGfDalfdxNMUuiMfe6LElUOinUeO0wtWiLEpQcm9WmPIGkHl0DmrX7MqyCNbRhKg0aYF+mX+w5ScwVSswjYlJcye/wa74/b+MoccdC7qPlz0+hMKUZDIOd/lubYQ"
 }
