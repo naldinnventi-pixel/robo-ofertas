@@ -622,7 +622,10 @@
     "shp_23892379352": 1797607841.0946817,
     "shp_23998549773": 1797608421.5445104,
     "shp_23193594761": 1797608421.5445104,
-    "shp_22198068260": 1797608421.5445104
+    "shp_22198068260": 1797608421.5445104,
+    "shp_51212554668": 1797609022.0057096,
+    "shp_41234837860": 1797609022.0057096,
+    "shp_58217913863": 1797609022.0057096
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -630,9 +633,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Notebook Acer Aspire Go 15 com Processador Intel Core i5 13ª Geração 8GB de Memó": 406,
-    "Placa De Vídeo Gigabyte Rtx 5060 Eagle Ice Oc 8gb Gdrr7 128b": 407,
-    "Aspirador de Pó Para Casa Robô Inteligente Com Sensores Anti- queda IDALI LIFE": 408,
     "Abajur Recarregável Touch Luminária Retrátil em Aço com Luz de Led Branco Quente": 409,
     "KIT Teclado 100% mecânico Punk Esports + mouse para jogos Um item obrigatório pa": 410,
     "Fonte 600W Redragon RPGS GC-PS002 80 plus bronze": 411,
@@ -929,7 +929,10 @@
     "1/2/4 PCS Luminária Parede Solar 100 Leds Com Sensor de Movimento Jardim Externa": 704,
     "Jogo de Panelas 8 Peças Marfim decorado Antiaderente Teflon Premium 5 Camadas co": 705,
     "Jogo Lençol Casal Padrão 3pçs Box 120 Fios Toque Aveludado": 706,
-    "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB-SE3095": 707
+    "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB-SE3095": 707,
+    "Ataque SHARK X68HE Teclado Mecânico Magnético RGB 8K E-Sports De Eixo 0.01mm RT ": 708,
+    "Kit 10 Pote Vidro Hermético Marmita 370ml Micro-ondas Freezer Forno Organização ": 709,
+    "Adaptador Tomada 20A para 10A 90° Reforçado Cabo 25cm 127/220V 3 Pinos Ar Condic": 710
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -963,8 +966,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 32,
-    "geral_pg": 13
+    "busca_idx": 1,
+    "geral_pg": 14
   },
   "tiktok": {
     "usados": {
@@ -1016,5 +1019,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "MXPEIwI9ZKe9J8zRTGi9f4ZdLrgPsq5CeKdQgwDPaVXjWANpQupAVzNTZGJOvMNgOBD4FI3lbnIQk0SHcwHsuXYqDxZPw1a/2dQVBkcZDTOHoeI27bKuGZwMUEC1X2ZSotjDHXXM1KqGWp7Nrkxl4XkyAKKlQpM+BBbpSDtVklc7O4ftOPb97qPZ8Vd2Dx8sJAhiqUrD6f1QFDSrIKFliMg0LYilRzT1OvT7BSWtDTtRPi/lw7fuQorze25tfsBdu8FYWjQRtjHwyi4eVN723JcIR9asaUBQp17yfqGrZyatWkuqKN0HvnUvCIh6gNwnH9TY/DctslnjjRd43mQX+gJNx2U72HSQCUk6PANJBEIt0KroX9tCcBRpyaX94lDt9BIVLVNpz7NyTddIqen3kltE73ljua1zAQcHY76eeHVkFIsa05lce+26O6McyevooPw3SNhojnOXFGRaaDJsCvMu9NqPdxki1veSnIYlNTLs42/9qrklpDO1U044sSXJAvh/0muPEhZCcxfzRzlBhZA/dh94"
+  "cofre": "RGJRetls9yDlTnEjJGvsllB27VUD+R1kYH4tSylphEcUzSL8y6z0lKe+qtaB7afRF0KpHeHQWsYoUu+CKFlIKHr2mEVP4eslAo4Eo+1fzNRX6nTIg5e5sroHBu3VlNXnTFebMoSuW3BE6TefsS0nhuX/Pdq73uN2mMfVERR4uBzn7Cafu+F0wM8jnsSKkLGnaZCf9EzNLd1dM9BABLhmD7aVzSTrDclFyD4pSmIMjndxI5KvHUnHpsrvt60bECeZeHzCp8i4Ew0IIcS8S4CKj52dlBvLiv+dXWYPEzp21NzlcsEcZ+cQqNgDYnivU1g65bkID1Ycb3DHIkYRArWYkje0yfgfDfHhsm5HugGnsRdHinmIwy+/Zu5Tjsg7fW1SOLZdcwyvbZTjq3W1Qjn/sy36H/ZVzdPiyticfeweaSn6gYp0UvqAPktIxmX1zttl5pF61HNc42b2uY1jfl26jK2wGOHg8yne5slW+QkIZkmTW5DIrxnu6PeErirkSu3jKNeXUrnryRRPxu5gGSNK0yjs0FWT"
 }
