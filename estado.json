@@ -353,11 +353,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto": 88,
-    "Intercomunicador Bluetooth para Capacete de Moto V10 com Fone Sem Fio e LED RGB": 91,
-    "Chave De Impacto E Parafusadeira Profissional A Bateria 48v Amarelo 127/220v": 92,
-    "Baba Eletronica Sem Internet 3.5 Monitor Transmissão 300m 127/220v Branco": 93,
-    "Placa-mãe Asus Prime B550m-a Amd Am4 Ddr4 90MB14I0-C1BAY0 Cor Preto": 94,
     "Pcyes Projeto Edge placa De Vídeo Rtx 3050 8 Gb Gddr 6": 95,
     "Câmera Eletrônica Portátil App Babá 360 Visão Noturna 1080p 127/220v Branco": 96,
     "Placa De Video Clanm Amd Radeon Rx560 4gb Gddr5 128bit Hdmi Dvi Dp": 100,
@@ -652,7 +647,12 @@
     "Abajur Recarregável Touch Luminária Retrátil em Aço com Luz de Led Branco Quente": 409,
     "KIT Teclado 100% mecânico Punk Esports + mouse para jogos Um item obrigatório pa": 410,
     "Fonte 600W Redragon RPGS GC-PS002 80 plus bronze": 411,
-    "Processador Intel Core I7 4790k Lga1150 4.4ghz 4ªgeraçao ": 412
+    "Processador Intel Core I7 4790k Lga1150 4.4ghz 4ªgeraçao ": 412,
+    "B&B Mini Robô Aspirador Inteligente De Pó Para Limpeza De Teclados Mesas Cantos": 413,
+    "Pasta Sanfonada A4 12 Divisórias com Elástico em Polipropileno Escolar e Escritó": 414,
+    "Notebook Positivo Vision C15M Minitela Celeron 8GB 128GB eMMC - Windows 11 - Tel": 415,
+    "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB02": 416,
+    "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case": 417
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -707,5 +707,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "PGaoddUjRPzZ51jnMRYlKLXAbdhGyhaMVp8FtYfmNONZACiA0oG/ntzr73daKRcRCTsgJMIpYYPABi2ZPJ72pL8YFMBdSGqjuHgrayXD4jKh9SiNRTAFq6d5cUDexMp8xbIiI0f0KotM1snWC6J39VfFw2vBxm6p8ewfuForp5ApobqhQr6WDQCFdr+mEP78XMwyl54h4tNKmlnfgsMmeD47DdYjm3alsD6SHMu9N7+fP2S/IdID2nAjEf/tUxQDdgRJsL7M9crbya2tZHK5C/pN6u52KAXmdltKLhC2tr0iP7vq4LAsj1Rb0uPqhH8/xr9dy5MbHZH1YYse928UBd0LrnuOLsXJqwRsVikz9kYBdAXVBQiVdFbd7olz+Zw4xe/7eUYSDF3fvNEtTSc4MbgG9R4tfH5a3gf8R7Fxwmnu0jGH/fkbsiftNPmm4eU5xP7NpnA/SYFv661ZXsUdrkP1sUx5fqX7SgreDxCJX1QQPXXFXh9Z0LSw1FtHa4eQyyZswiKl7oWCqqEuoNegWANQXCDk"
+  "cofre": "+ONqseqCphryQRzz2TNFVpVGrYV+TvzuUIWH0bG38vH8sJpv8cMIw/n4y5sme7JUXW5Vot4I3QN83W5bgHnRkDMpuX6rbDG6Umv0qnZTPcDauSYuMbk3UOWdEKR68BP27NPLDA3LRg2EdgwX54Lhu6R0wihJLu2QqOnbjZpjwX6VF1clhDyy7/4mV1SfSfYlSsJVRX5FP06aoLbExiNI01FGQUPSaVgbcTUh8zHuDSCRsn0r8ktGFLK5S6itdxlc4FjfLDMBm1QAwQhcFKfPHVeoJ7UOqhmHERYIZhqEbztwuumCB5MbKoaKb+rZgv0HS62zUmcWvga7hzgaeu9cNR8PXAfyGlyQ7tMr++ErnhNbi9hgLqFj1boKEzZvzTJWs9l+jfwxKLoss4vYPK9x0iFe5MAi5JZVnt57AyieKa3bjyenwW/H48hb7efzLEw1e61E04iN9oyZN9GfOUl3n2HvNcfrO/eTytFBijEZsKNKEi7Zo0kqxMD98hVTQst58kEkaqgjSLZrbC8tzlzgNED4/Ew8"
 }
