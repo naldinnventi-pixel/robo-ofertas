@@ -536,7 +536,10 @@
     "shp_21399839116": 1797587422.2322114,
     "shp_27794250681": 1797588029.5674734,
     "shp_19472058506": 1797588029.5674734,
-    "shp_17240531291": 1797588029.5674734
+    "shp_17240531291": 1797588029.5674734,
+    "shp_58200362396": 1797588623.1754928,
+    "shp_22597699817": 1797588623.1754928,
+    "shp_21099722220": 1797588623.1754928
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -544,11 +547,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Lavadora Jato Alta Pressão Portátil Recarregável 2 Baterias Preto 110-220v": 313,
-    "Luminária 80W 52CM 42CM 60W Ventilador De Teto 6 Hélices Luz Ajustável Controle ": 314,
-    "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carrega": 315,
-    "Placa de Video AMD Radeon rx 550 4gb": 316,
-    "High Quality Non-Toxic Reusable Pour Over Coffee Filter Stainless Steel Coffee T": 317,
     "Ventilador 100w Turbo de Teto Silencioso Oval 6 Pás LED 3 Cores E27 Controle Fun": 318,
     "Luminária de Mesa Abajur Cabeceira Escrivaninha LED 3 em 1 Recarregável Tipo C P": 319,
     "Fonte Atx 2.52 650w DXFOPRO650WBFSE+ Full Modular Pfc Ativo - Duex Preto": 320,
@@ -843,7 +841,12 @@
     "Teclado Mecanico Gamer RGB Aço 100% Switch Blue Red Anti Ghosting Pc Notebook Ps": 609,
     "Suporte De Parede Para Banheiro Caixa Organizadora Papel Higiênico Sem Furar TRA": 610,
     "Óculos de Sol Race Esportivo Feminino Baixa Pace Premium Bike Corrida Running uv": 611,
-    "Máquina de Cortar Cabelo Dragão Aparador de Barba Masculino Sem Fio USB": 612
+    "Máquina de Cortar Cabelo Dragão Aparador de Barba Masculino Sem Fio USB": 612,
+    "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livr": 613,
+    "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Es": 614,
+    "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Androi": 615,
+    "Teclado Mecanico TGT Sherman Compacto V2, Rainbow, ABNT2, Switch Huano Azul, Bra": 616,
+    "Lampião Luminária Carregador Solar Camping Usb Led Lanterna": 617
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -867,7 +870,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 32,
+    "busca_idx": 1,
     "geral_pg": 10
   },
   "tiktok": {
@@ -909,5 +912,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "kxmh16y73Qp/lM+buw7jhGO0bfcrLvzwKPk64V7ldIbdS73/sB39YsMJzaTFvgTkgKPJbHQ4aMwbL2OFrUfHvb5fafZFQ98uU41tpNWYdFqdPjUtIH+vt+V/EDSBkGUQTBz8FIHSwFl5/3FbxoF3MHFkInhbq+iZusmUhcn1dceA+uKF9MmEoyhlVbTgBA/vRnwjtq2S+UCQBvUQcGCA8MZrzDj8Dvjln8k6G9BmI9ZieAzlXPrc7vi99yiNFnxxRG1F5q2z9rzw6kFyy8ugvpOYa8UhF+W+VJDmOtfEDJirZ7DWIFSMV5mrJFGCeHAW3H11C1YSCYYoa/CeB+d2PjSZZGAhD4jzbYekP7LF5lY5Lu37y9PuoHSS5A+2Wo2Pn/39Zj0pdd9q8Ond99zdBlE6h3Vnpsf4pQQD9r3MX0YagkXe9fgriP8OtfkWKMeFRXd+qb0PRLqgRzWbC5SKJh7qQGV6PSjGYyAwNGr8guq7zj2T590O9f1NWh3O8Lqb3R84731ez7H3ZwBg8ILb+StCK8OM"
+  "cofre": "wxuk3rhEDUn7ipDFOt60etMs6uIzLC9fqPZ/7gB/BD+C/dab4yYqSh5RZ07CLEsQLop719r/8v6HkniAZfZlewtTFPu0j2fLghE0CiHjIxQzQvVj5BJUdizlPou0/eoc4SknnW7T9CvjfMrqn6ZA2AK4u69Fl5mcQmMogqKRp9A48fUOZvkGQdGCDjiAWEfjlXokAoZzGqq3biSvnBUSgqePCde2SAuR0/sQj5XLqWZ11fjlN2r2Xx6Nhu3z3Sf+Yq1Fl3y3f5eu17lFtzDxGp55yx10gvU4Qms81wFbVR9q3P5lBW5F0Tkd3INebsp7unbrC5wN9tq3aw6qkeIdkXpWUhzE+/g9SKuWOAYpwlouHET3YWFTxXHTBtwgma3WzT8EcuW3bRG/RVMsmYh3q50pzzT/wAkdo4QwWbjHJmDrFQKzIc6iDrVSSu/Pfi5Ef8nK8ceZn4IJAELarJzSb3NHcsk5njpjal5bAaBNYfPJUZbvkUz78zqL1WDP38FToklyZuLzskVBeBQOYdwUPRrDD1zU"
 }
