@@ -691,7 +691,8 @@
     "shp_58262473611": 1797633622.9572034,
     "shp_58209955451": 1797635424.8989923,
     "shp_47550807236": 1797636023.1279862,
-    "shp_23798171733": 1797636023.1279862
+    "shp_23798171733": 1797636023.1279862,
+    "shp_8020679826": 1797636628.466199
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -699,7 +700,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Forma De Silicone 1 ou 3 peças Para Air Fryer Forno Fritadeira Assadeira Reutili": 475,
     "Repetidor WiFi Profissional 2800m 6 Antenas Roteador Amplificador de Sinal Modem": 476,
     "Adaptador Usb Tipo C Hdmi Dex Samsung S20 S21 S22 Macbook M1/3 EM 1 Hub": 477,
     "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB Cruzer Lâmina 2.0 Flash Drive Pen Drive": 478,
@@ -998,7 +998,8 @@
     "Suporte Roteador Parede Sem Furo Fita Adesiva Organizador WiFi Universal": 774,
     "Descalcificante Limpa Cafeteira Expresso Maquina Nespresso Dolce Gusto 3 Coraçõe": 775,
     "Jogo De Panelas Induçao Antiaderente Cerâmica 10 Peças Ppg Pfoa Free Vanila Prem": 776,
-    "Jogo De Lençol Berço Solteiro Casal Queen King 02 e 03 Peças Hipercal 400 Fios": 777
+    "Jogo De Lençol Berço Solteiro Casal Queen King 02 e 03 Peças Hipercal 400 Fios": 777,
+    "Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades": 778
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1032,8 +1033,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 31,
-    "geral_pg": 16
+    "busca_idx": 0,
+    "geral_pg": 17
   },
   "tiktok": {
     "usados": {
@@ -1096,5 +1097,5 @@
     "expira": 1797638815.7151856,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "E0AN+T6KYhbKjDo2fG9OH2z9PndRwiye7f8qVEnM9R2U+PEFIeJaFCsJ/jSZCt8C5X8ELYsN4eDaAe9Jjsh6hm9W3gT+Ca6GQ1pxuGYYqPjoiLEcxvyYaHh7htaTxHz2qgqPaikW6cnlDmb3zayJfXv00sOTfQRtD14GiS2Rlontz04lEycUVRiJ9JXSPz6+b4lHePjaXTa5sDhkqY718Lhmg6zMG26yDDCirWzk1MYiY03DuPDzb/k+9l2dqGvrUjuw5JO6xkVymHL9jfCGSwyg411/R6kATaDiRplheQGc3+8nKiLBIvhqfxR3VQ1Rw1VdiVnS5bsQHo/daWlU59HTUycXwurT+AwiYFdd1snKMNeFyViDuCL0Xu5RUrzRNDIBtDWkMd3Sca/854x706jPweq7wdxKwWKgK/F1LqTwdN8fMbeh/DB3KqaVm7I41mJNb+z6B2oMLT62EsXJ07Jr/bMGz2GMERcDwgvxsp5OY9B/Wi7TwpHC43VhgyUg+3e6shVs0y5Li5lgJDZKjxazZFdO"
+  "cofre": "Mkj8A+CL0eulTwqsu0IoU9l3jKZaGG2ZuyS8z6MbAYkRcr19QgZn1q2RG1e+a5/E2D0CfcwkALe1WPG9umoJBP5VKrgLEO1cpSfqb0nd5sAEM5O278XwtI6CCtkx2tg8Ld/YAxPHw9/4XSu6mVI4PtitCZJFPIfmhtxBFU6lvSfsML8zTx/WgnQhs2gtgNkyz16mMZdvjYwXp1d8FbDyvWw7kcX9a0EPLLW4WwHJ5PJRpbyI5THUUr8I9mAvfMa0ynbvSP09LJGcoVvzcI0u2UWUpLwYTUxkypjT2tiQM8InQpGmA84F7gQ1ydLF0eQK+CMNZh9txzRidkw3cR7HoXryYr7WrUbb829HiDKMKr79UbeLn3Bf1V4uugHnauSIG2xMvTspXV0vaXP0cyx8ufm+gXteu53j5K5qUce/auIc1gP2bYRC7G7SDKvhED63hNJIzRzN5ngSLzbxjaByCvEzMYV29ngyq9syfZ4EMpBEm52U73KPb5DnDtjJvGBsY8MgnCmKdrOs+IMGpXD4jt7TV0P4"
 }
