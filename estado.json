@@ -542,7 +542,10 @@
     "shp_21099722220": 1797588623.1754928,
     "shp_23794962868": 1797589225.8026068,
     "shp_18699254225": 1797589824.6604505,
-    "shp_22198558430": 1797589824.6604505
+    "shp_22198558430": 1797589824.6604505,
+    "shp_18197678149": 1797590417.1805274,
+    "shp_14265638213": 1797590417.1805274,
+    "shp_22393661739": 1797590417.1805274
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -550,9 +553,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Monitor Gamer 27\\": 326,
-    "Notebook Acer 15.3\\": 327,
-    "Prateleira Sapateira 9 Andares De Metal E Plastico Organizador Multiuso Prata Pa": 328,
     "Papel de Parede Autocolante Textura Madeira 5m x 45cm, Impermeável Removível, Id": 329,
     "Fone de Ouvido Gamer Bluetooth Fone TWS Gamer Com Redução de ruído original": 330,
     "Dissipador para SSD M.2 2280 NVMe Gamer RGB Delta-CN510 5V Aura Sync": 331,
@@ -849,7 +849,10 @@
     "Jogo De Cama Extra Macio Lençol Elástico Com Fronhas 400 fios Micropercal": 622,
     "Tapete Passadeira Corredor Quarto Sala Felpudo Várias Cores E Tamanhos": 623,
     "Memória RAM Para Notebook DDR4 8gb 3200Mhz Kingston Sodimm Preto": 624,
-    "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura": 625
+    "Creatina Monohidratada Pura 300g Dark Lab - 100% Pura": 625,
+    "Webcam Full HD 1080x1920p 2MP USB Plug Play Microfone Embutido Câmera Computador": 626,
+    "Cadeira Gamer TGT Heron TC2 , Fácil Limpeza, Reclinável 120 kg, Preto, TGT-HRTC-": 627,
+    "Microfone Condensador de mesa para PC Notebook entrada P2/USB": 628
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -873,7 +876,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 7,
+    "busca_idx": 10,
     "geral_pg": 11
   },
   "tiktok": {
@@ -915,5 +918,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "MCfYWGNkGJFbLmslkcx6NOcIDvB29ayWL55JJTTjV4FyMoI3Z2QreJiFrp8XcyFQdfpQGHd62qDmC2guxkbkYkUC6fm/T8rGMI6/COu3MUI2HQItIK5zBd8NbiIgIbuSkGCjYNbIu1B2+5d2IDhiHC+BiSb8QZfWSx0G8OfCH9NkENUzCvo91RrBe/q2tiJXRj+4Srlixz0ejBPeBX3+Cs88EdHi37aEpprAFY0IEHgpRx39hL3JDCKyeIG5aEgx/CZx+YMxJqeVd7eVk/3GpoFsevOc6sajowM/0Q3IziyIBTX8QQFWUtQVwa8rB09jCZ1JcCqeD9bFnIUPCEd197FN+5QE6dJ6mthh4/2iFGUTd5i93GgTjBOpWv+XwV9aNKwovVc1TuJTzxOy/0nPhEU3YaQurDK3BStZ0vLrN3LHuqWxKZOkw41DR6irxH3cc7zPl3JYQsOzFso0XtF+KQP+oqAh9hY6NUOPtVtdIYnSd3yWOEeb3SXnWVzuQGb9MFripFRJOGNdM2mmCXvaFJ8wIsvm"
+  "cofre": "X/QrPa6QvGoUPwq6gI29gRHSWL+YZfNOzr0QRihuEy6KTm6DVvd5V65PpzN/11+Dyhb1LLAPHk+XjO2UYFz0UkpkfXhBIwSa1sat+8LBjU7WN27E6c/C/wxhhcDrK+SYy1qPMHl/iwWp0dNZ1/ePyLgb1T+NYvc5OmVPweyZhKULO8o82VHa2ajaK3k0y0sOAlqoc4/2CiGMH3HqWUf7rUFjDE2u2qJ2LhKOOgf5k5F7kWozfKwBRa46COxxLmaVnbieFt3RcMNuky/pgJChOnjiMMoQj1o+EqXjJztx/rehOqZ4nJM6QQpY0K7mVYYtOEE2hE3TREAqjaGWjoTvtDMFprt4qNZhJTKp1nSYnvuxKfLms5yubUEbBChQUlL5wfL7WnfAV4pr0Pod9Mf0pCuouopuwAGfs6R0GiL8hGGXrOCmPguJHhSXh8f8IhMGrxZqyLcIc8/eBDJildjakF/HnlMewt/QCUKTYWaWEGhcW4eI2iZdt7ErurqacMUTDWReKJ5qdaWJsjP/QghWE3u6QxkI"
 }
