@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="description" content="Descreva seu problema de informática ou seu projeto de software para atendimento pela Rattech.">
+<title>Atendimento | RATTECH</title>
+<link rel="stylesheet" href="./atendimento.css">
+<script type="module" src="./atendimento.mjs"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="https://rattech.netlify.app/" aria-label="Voltar à página inicial da Rattech"><span class="brand-mark" aria-hidden="true">R</span> RATTECH<span class="dot">.</span></a>
+  <a class="back" href="https://rattech.netlify.app/">Voltar ao site <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<section class="intro">
+  <p class="kicker">ASSISTÊNCIA TÉCNICA &amp; DESENVOLVIMENTO</p>
+  <h1>Como podemos<br><span>ajudar você?</span></h1>
+  <p>Conte o que precisa. Vamos organizar as informações para agilizar seu atendimento pelo WhatsApp.</p>
+  <div class="note"><strong>Itabaiana-SE</strong><span> · </span> Atendimento personalizado</div>
+</section>
+<section class="panel" aria-labelledby="form-title">
+  <h2 id="form-title">Seu atendimento</h2>
+  <p class="muted">Quanto mais detalhes, melhor podemos entender seu caso.</p>
+  <form id="intake" method="post">
+    <fieldset id="fields" disabled>
+    <label for="name">Seu nome</label>
+    <input id="name" name="name" autocomplete="given-name" maxlength="100" required placeholder="Como devemos chamar você?">
+    <label for="category">O que você precisa?</label>
+    <select id="category" name="category" required>
+      <option value="" disabled selected>Selecione o tipo de serviço</option>
+      <option value="hardware">Assistência técnica / computador</option>
+      <option value="software">Sistema, site ou aplicativo</option>
+      <option value="network">Internet, rede ou Wi-Fi</option>
+      <option value="automation">Automatizar um processo</option>
+      <option value="other">Outro serviço ou dúvida</option>
+    </select>
+    <label for="context" id="context-label">Equipamento ou contexto <span>(opcional)</span></label>
+    <input id="context" name="context" maxlength="140" placeholder="Ex.: notebook Dell, loja de roupas">
+    <label for="description">Descreva o que está acontecendo ou o que deseja</label>
+    <textarea id="description" name="description" rows="5" minlength="10" maxlength="750" required placeholder="Ex.: meu notebook liga, mas não aparece imagem. Já tentei conectar um monitor externo."></textarea>
+    <p class="helper" id="hint">Informe o sintoma, quando começou e o que já tentou. Não envie senhas ou documentos.</p>
+    <label for="urgency">Prazo ou urgência</label>
+    <select id="urgency" name="urgency">
+      <option value="flexible">Sem urgência / posso combinar um prazo</option>
+      <option value="soon">Preciso nos próximos dias</option>
+      <option value="urgent">Preciso de atenção o quanto antes</option>
+    </select>
+    <label class="consent"><input type="checkbox" name="consent" required> <span>Concordo em compartilhar as informações acima com a RATTECH pelo WhatsApp para este atendimento.</span></label>
+    <p id="error" role="alert" hidden></p>
+    <button type="submit" id="submit">Continuar no WhatsApp <span aria-hidden="true">→</span></button>
+    <p class="muted foot">A mensagem será preparada, mas só será enviada quando você confirmar no WhatsApp. Nenhum pagamento ou orçamento é gerado nesta página.</p>
+    </fieldset>
+  </form>
+  <noscript><p>O formulário precisa de JavaScript. Você também pode <a href="https://wa.me/5579996680998" rel="noreferrer">conversar diretamente pelo WhatsApp</a>.</p></noscript>
+</section>
+</main>
+<footer><span>RATTECH · Assistência técnica e sistemas</span><a href="https://rattech.netlify.app/">Site oficial</a></footer>
+</body>
+</html>

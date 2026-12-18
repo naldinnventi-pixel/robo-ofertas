@@ -57,6 +57,32 @@ def event_time(value, milliseconds=False):
         return 0
 
 
+SITE_INTAKE_HEADER = "RATTECH | Atendimento pelo site"
+SITE_CATEGORIES = {"Assistência técnica / computador", "Sistema, site ou aplicativo",
+                   "Internet, rede ou Wi-Fi", "Automatizar um processo", "Outro serviço ou dúvida"}
+SITE_URGENCIES = {"Sem urgência / prazo a combinar", "Nos próximos dias", "Atenção o quanto antes"}
+
+
+def site_intake(body):
+    """Recognize a structured customer draft, never an authentication or identity proof."""
+    lines = body.splitlines()
+    if len(lines) not in (5, 6) or lines[0] != SITE_INTAKE_HEADER:
+        return None
+    fields = {}
+    for line in lines[1:]:
+        key, sep, value = line.partition(": ")
+        if not sep or key in fields:
+            return None
+        fields[key] = value.strip()
+    if (set(fields) not in ({"Nome informado", "Serviço", "Prazo", "Descrição"},
+                            {"Nome informado", "Serviço", "Contexto", "Prazo", "Descrição"}) or
+            not 1 <= len(fields.get("Nome informado", "")) <= 100 or
+            fields.get("Serviço") not in SITE_CATEGORIES or fields.get("Prazo") not in SITE_URGENCIES or
+            not 10 <= len(fields.get("Descrição", "")) <= 750 or len(fields.get("Contexto", "")) > 140):
+        return None
+    return fields
+
+
 def parse_events(payload, wa_account="", page_account=""):
     """Only explicitly configured business accounts; ignore echo/status events."""
     if not isinstance(payload, dict):
@@ -76,8 +102,10 @@ def parse_events(payload, wa_account="", page_account=""):
                         continue
                     body = clean(m.get("text", {}).get("body")) if m.get("type") == "text" else "[Conteúdo não textual; solicitar descrição pelo formulário.]"
                     if body:
+                        intake = site_intake(body) if m.get("type") == "text" else None
                         yield dict(channel="whatsapp", account=wa_account, sender=sender,
-                                   event=mid, name=names.get(sender, ""), text=body,
+                                   event=mid, name=clean(intake["Nome informado"], 100) if intake else names.get(sender, ""),
+                                   text=body, site_intake=bool(intake),
                                    occurred=event_time(m.get("timestamp")))
         elif payload.get("object") == "page" and page_account and str(entry.get("id", "")) == page_account:
             for m in entry.get("messaging", []):
@@ -135,15 +163,18 @@ class Store:
     def _update_description(self, data):
         data["report"] = triage("\n".join(data["descriptions"]))
 
-    def _new(self, db, channel, name, contact, description, conversation=None, account="", occurred=0):
+    def _new(self, db, channel, name, contact, description, conversation=None, account="", occurred=0,
+             intake=False):
         ticket, ref, t = secrets.token_hex(10), secrets.token_urlsafe(32), now()
         data = dict(channel=channel, name=name, contact=contact, account=account,
                     descriptions=[description], ref=ref)
+        if intake:
+            data["origin"] = "site_whatsapp"
         self._update_description(data)
         db.execute("INSERT INTO tickets VALUES (?,?,?,?,?,?,?,?)",
                    (ticket, conversation, self.index(ref), t, t, t + 7*86400, "novo", self.pack(data)))
         self._alert(db, ticket)
-        if conversation:
+        if conversation and not intake:
             db.execute("INSERT INTO outbox VALUES (?,?,?,?)", (ticket, "pending", occurred, channel))
         return ticket
 
@@ -157,7 +188,11 @@ class Store:
             old = db.execute("SELECT * FROM tickets WHERE conversation=?", (conv,)).fetchone()
             if old and old["status"] != "resolvido":
                 data = self.unpack(old["data"])
-                if ev["name"]:
+                if ev.get("site_intake"):
+                    data["origin"] = "site_whatsapp"
+                    data["name"] = ev["name"]
+                    db.execute("UPDATE outbox SET state='intake_received' WHERE ticket=? AND state='pending'", (old["id"],))
+                elif ev["name"] and data.get("origin") != "site_whatsapp":
                     data["name"] = ev["name"]
                 data["descriptions"] = (data["descriptions"] + [ev["text"]])[-25:]
                 self._update_description(data)
@@ -171,7 +206,7 @@ class Store:
             if old:
                 db.execute("UPDATE tickets SET conversation=NULL WHERE id=?", (old["id"],))
             return self._new(db, ev["channel"], ev["name"], ev["sender"], ev["text"],
-                             conv, ev["account"], ev["occurred"])
+                             conv, ev["account"], ev["occurred"], ev.get("site_intake", False))
 
     def form(self, name, contact, description, ref=""):
         name, contact, description, ref = clean(name, 150), clean(contact, 200), clean(description), clean(ref, 100)
@@ -240,7 +275,7 @@ def report(t):
     rows = [
         "RATEC | Relatório de atendimento", "="*45,
         "Chamado: " + t["id"], "Cliente: " + (t["name"] or "Nome ainda não informado"),
-        "Canal: " + t["channel"], "Contato: " + (t.get("form_contact") or t["contact"] or "Não informado"),
+        "Canal: " + t["channel"] + (" (formulário RATTECH, nome informado pelo cliente)" if t.get("origin") == "site_whatsapp" else ""), "Contato: " + (t.get("form_contact") or t["contact"] or "Não informado"),
         "Recebido: " + stamp(t["created"]), "Atualizado: " + stamp(t["updated"]),
         "Status: " + t["status"], "", "RELATO DO CLIENTE", *t["descriptions"],
         "", "TRIAGEM: " + r["category"], r["confidence"],
@@ -301,6 +336,9 @@ def send_pending(store, cfg, env=None, transport=None):
     if env.get("RATEC_SUPPORT_SEND_ENABLED") != "1":
         raise ValueError("Envio real desativado. Defina RATEC_SUPPORT_SEND_ENABLED=1 após homologação.")
     url = public_origin(env)
+    mode = env.get("RATEC_SUPPORT_INTAKE_MODE", "private_form")
+    if mode not in ("private_form", "whatsapp_handoff"):
+        raise ValueError("Modo de formulário não reconhecido.")
     version = env.get("RATEC_SUPPORT_GRAPH_VERSION", "")
     if not re.fullmatch(r"v[0-9]+\.[0-9]+", version):
         raise ValueError("Configure a versão Graph API suportada pela sua conta.")
@@ -319,8 +357,11 @@ def send_pending(store, cfg, env=None, transport=None):
             store.outcome(t["id"], "expired")
             result["expired"] += 1
             continue
-        link = url + "/atendimento?" + urlencode({"ref": t["ref"]})
-        message = "Olá! Para agilizar seu atendimento RATEC, informe seu nome e descreva o que precisa em: " + link + " . Não informe senhas ou documentos."
+        # The static handoff site has no private form endpoint. Never leak a bearer ref to it.
+        link = (url + "/atendimento/" if mode == "whatsapp_handoff" else
+                url + "/atendimento?" + urlencode({"ref": t["ref"]}))
+        message = ("Olá! Para agilizar seu atendimento RATTECH, informe seu nome e descreva o que precisa em: " +
+                   link + " . Não informe senhas ou documentos.")
         if channel == "whatsapp":
             payload = {"messaging_product": "whatsapp", "recipient_type": "individual", "to": t["contact"],
                        "type": "text", "text": {"preview_url": False, "body": message}}
@@ -356,7 +397,10 @@ def send_owner_alerts(store, env=None, transport=None):
     chat = env.get("RATEC_SUPPORT_OWNER_CHAT_ID", "")
     if not re.fullmatch(r"[0-9]+:[A-Za-z0-9_-]+", token) or not ID_RE.fullmatch(chat):
         raise ValueError("Configure um bot e o ID de uma conversa privada autorizada.")
-    origin = public_origin(env)
+    if env.get("RATEC_SUPPORT_INTAKE_MODE") == "whatsapp_handoff":
+        origin = public_origin({"RATEC_SUPPORT_SITE_URL": env.get("RATEC_SUPPORT_ADMIN_ORIGIN", "")})
+    else:
+        origin = public_origin(env)
     result = {"sent": 0, "review": 0}
     for j in store.alerts():
         ticket, rev = j["ticket"], j["revision"]

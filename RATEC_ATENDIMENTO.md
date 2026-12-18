@@ -16,6 +16,10 @@ Compile com `powershell -ExecutionPolicy Bypass -File tools/build_ratec_support.
 
 Abra http://127.0.0.1:8766/atendimento e http://127.0.0.1:8766/admin. O usuário é admin; a senha aleatória está no arquivo de configuração local criado pelo comando init. Não envie a senha, o token de verificação ou a chave de criptografia a ninguém e não versione o arquivo. O servidor só escuta em loopback. Os dados de CLI ficam em ratec-data/support, ignorado pelo Git. Para ver/encerrar um chamado via CLI: `ratec_support.py list`, `ratec_support.py report ID`, `ratec_support.py resolve ID`. Relatório também pode ser baixado individualmente pelo painel.
 
+## Site da RATTECH
+
+O complemento estático para o site existente está em `rattech-site/atendimento/`. Leia `rattech-site/INTEGRACAO.md` antes de publicar. O modo WhatsApp handoff não depende da API para criar a mensagem, mas só registra relatórios automaticamente após o webhook oficial receber a mensagem. Não publique a pasta isolada sobre o site existente.
+
 ## Conexão Meta: habilitar somente após homologação
 
 1. Ter App da Meta, WhatsApp Business Cloud API (número/ID) e Página Facebook inscrita no Messenger, permissões/tokens válidos. Usar a versão Graph API atualmente suportada no seu app.

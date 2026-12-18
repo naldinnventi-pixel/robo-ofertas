@@ -158,6 +158,55 @@ class SupportTests(unittest.TestCase):
         self.store.inbound(events(wa())[0])
         with self.assertRaises(ValueError):
             send_owner_alerts(self.store,{})
+    def site_body(self):
+        return ("RATTECH | Atendimento pelo site\nNome informado: Cliente da Padaria\n"
+                "Serviço: Sistema, site ou aplicativo\nContexto: Padaria\n"
+                "Prazo: Nos próximos dias\nDescrição: Quero um sistema de padaria com estoque.")
+    def test_site_handoff_creates_report_without_redirect(self):
+        e=events(wa(body=self.site_body()))[0]
+        self.assertTrue(e["site_intake"])
+        t=self.store.inbound(e)
+        ticket=self.store.tickets(t)[0]
+        self.assertEqual(ticket["name"],"Cliente da Padaria")
+        self.assertEqual(ticket["origin"],"site_whatsapp")
+        self.assertEqual(ticket["report"]["case"],"padaria")
+        self.assertEqual(self.store.pending(),[])
+        self.assertIn("formulário RATTECH",report(ticket))
+        self.assertIsNone(self.store.inbound(e))
+    def test_site_handoff_updates_open_whatsapp_ticket(self):
+        t=self.store.inbound(events(wa())[0])
+        self.assertEqual(len(self.store.pending()),1)
+        ev=events(wa("wamid.2",self.site_body()))[0]
+        self.assertEqual(self.store.inbound(ev),t)
+        self.assertEqual(self.store.pending(),[])
+        self.store.inbound(events(wa("wamid.3","Obrigado, podemos conversar?"))[0])
+        self.assertEqual(self.store.tickets(t)[0]["name"],"Cliente da Padaria")
+    def test_incomplete_site_text_is_not_recognized(self):
+        ev=events(wa(body="RATTECH | Atendimento pelo site\nNome informado: Nome"))[0]
+        self.assertFalse(ev["site_intake"])
+        self.store.inbound(ev)
+        self.assertEqual(len(self.store.pending()),1)
+    def test_public_site_redirect_has_no_bearer_reference(self):
+        t=self.store.inbound(events(wa())[0])
+        env=self.env()
+        env.update(RATEC_SUPPORT_SITE_URL="https://rattech.netlify.app", RATEC_SUPPORT_INTAKE_MODE="whatsapp_handoff")
+        calls=[]
+        self.assertEqual(send_pending(self.store,CFG,env,transport=calls.append)["sent"],1)
+        body=json.loads(calls[0].data)["text"]["body"]
+        self.assertIn("https://rattech.netlify.app/atendimento/",body)
+        self.assertNotIn(self.store.tickets(t)[0]["ref"],body)
+        self.assertNotIn("?ref=",body)
+    def test_handoff_requires_separate_admin_origin_for_owner_alert(self):
+        self.store.inbound(events(wa())[0])
+        env={"RATEC_SUPPORT_OWNER_ALERTS_ENABLED":"1","RATEC_SUPPORT_OWNER_BOT_TOKEN":"123:mock-token",
+             "RATEC_SUPPORT_OWNER_CHAT_ID":"999","RATEC_SUPPORT_SITE_URL":"https://rattech.netlify.app",
+             "RATEC_SUPPORT_INTAKE_MODE":"whatsapp_handoff"}
+        with self.assertRaises(ValueError):
+            send_owner_alerts(self.store,env,transport=lambda _:self.fail("No public admin"))
+        env["RATEC_SUPPORT_ADMIN_ORIGIN"]="https://private.example"
+        calls=[]
+        self.assertEqual(send_owner_alerts(self.store,env,transport=calls.append)["sent"],1)
+        self.assertIn("https://private.example/admin/",json.loads(calls[0].data)["text"])
     def test_http_end_to_end(self):
         server=SupportServer(("127.0.0.1",0),self.store,CFG)
         worker=threading.Thread(target=server.serve_forever,daemon=True); worker.start()
