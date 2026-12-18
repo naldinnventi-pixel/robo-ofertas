@@ -395,11 +395,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Processador Amd Ryzen 5 Pro 2400g Am4 4 Núcleos 8 Threads": 134,
-    "Parafusadeira Furadeira 18v 35nm 2 Baterias E 24 Peças Amarelo 127/220v": 135,
-    "Smartphone Motorola Moto G06 - 256gb 4gb Ram e Camera 50mp Com Ai Bateria De 520": 136,
-    "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\\": 137,
-    "Galaxy-A57 Azul Claro 256gb": 138,
     "Chave De Impacto Tramontina 1/2 20v 405nm 2 Baterias Maleta": 139,
     "Parafusadeira Furadeira C/ 2 Baterias Maleta Kit Completo Led Eixo Flexível Vári": 140,
     "Cooktop De Induçao Midea Portatil 1 Boca Cyad Preto": 141,
@@ -694,7 +689,12 @@
     "MousePad Grande 90x40 70x30 20x20 Desk Pad Couro Gamer Office": 449,
     "Parafusadeira Furadeira 48v Profissional 2 Baterias Sem Fio Amarelo 127/220v": 450,
     "Cooktop de Indução Philco Portátil 1 Queimador PCT10A Preto": 451,
-    "Suporte de Mesa para TV e Monitor 12 A 32 POLEGADAS Ajustável Universal, Sem Fur": 452
+    "Suporte de Mesa para TV e Monitor 12 A 32 POLEGADAS Ajustável Universal, Sem Fur": 452,
+    "Mini Teclado Controle Sem Fio Para Smart Tv Pc": 453,
+    "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal": 454,
+    "Carregador De Chaveiro Portátil | 1500mAh Ultra-Compacto Mini Pacote De Bateria ": 455,
+    "Kit Gamer Para Celular Mobilador Teclado RGB Mouse Gamer Mouse Pad Hub USB Tipo ": 456,
+    "Kit Mobilador Gamer Completo Teclado Uma Mao Mouse Gamer Mousepad 30x90cm Hub Ti": 457
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -750,5 +750,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "xHequ1bmemOz8rC/Mnk1ZSlokU41EaA6EsB/qFF96BnTmgaYOfZdm7n2l7KPt8cB5DsKTEaKjpoEWC4/AKPZejxAw75fPLb2C7zCls4ebBC+Wq4NzTVC/OXQxMu7PUIlWC0/woEDnK1zaxxloy5WAFQZzTme3a+9snajdIJJavfUpmxPX8csaQACJBaa1A5cHaYCmICmWIjlYYuEU5iV7xeGkrTm+1j9WdW8oG7fewkyvX1WoOViUrHu/JOYfi3ecu7ffFP+j1H6ZaKSF6FI9706faEVgf/jAV9gDioHy/N9PFJJ3O1AkmH3Set8G3d0cC5dV0dQ7x92SZZo9mse+jVSfPRJfZYKTmp42vG12l+kUmAIR8GR4LyVnsO96gwKrnUJWLZ6oVnZAHnGEcDyWcszoNqjZrSRvjaZ6fPlpDWy/ZwM3pk8pXnlpTKTtl4itgy8CGuKYdcwxO/bn9ynl8T26OMhojd2wSPAV9HFNtn3fX+MnZYra3VEO/8MgGLbHkrH22I08ToLfDMEnS8npjHHU88v"
+  "cofre": "ha/L8G0MYhY4JqbWK1CFlbRJ1RsFZXjF8zAHkqzG5fTV3YIui/CbRJ1JlL54hvnNU9xy73dslQFNlvFg1YUPZ3Csb0+FoMIk2ewKOKyGpiT8QL1+sXLsB7VJZJJDVNwVrky/EfMYfUWJOCzZEWSSbuXkyMfu2DlaPJbuvz+xAw198b38GG/JBBOJB5yF44A0RiryWKyr0WGHkd7UT4qGM1oBjRX1kNBZ0mploHT5+kh3sjja+TJDV4cnfSEFJmWMEunREHwcDJR+u1tZJm8ypoJlqErcPonxyfjUeth0NSCRECTk/zPtcKYW4aChQkvhrRs6Idqf2kR6OWnJtl4IO5OH/f4LtZJvBK3zOR4aI4KwNk3pGEINTZuKpx6ZVDhKFQtbKEXehNxEwC5zSvt6UIqgqZFQVPr5LKkW94P0j80OEzOW/AKLqzefqq3TUqwVc1DA/SNBJBNOZcvn1lRAQCTOfERqHgEtNKw6LwIuVUB7rpjZMW0H5i5HkNha1KExhyXTsvJcLI26SCjjplul04B5EhNc"
 }
