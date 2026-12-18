@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "ratec_editor.py"
+      - "ratec_analytics.py"
       - "tests/**"
       - ".github/workflows/ratec-editor-ci.yml"
   push:
@@ -40,4 +41,4 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Verificar sintaxe
-        run: python -m py_compile ratec_editor.py tests/test_ratec_editor.py
+        run: python -m py_compile ratec_editor.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py
