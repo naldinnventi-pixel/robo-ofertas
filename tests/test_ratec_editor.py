@@ -32,6 +32,7 @@ class LayoutTests(unittest.TestCase):
 
 
 class RenderSmokeTests(unittest.TestCase):
+    # CI keeps this rendered sample as a short-lived artifact for visual review.
     def test_generates_a_real_mp4_without_external_services(self):
         persistent_output = os.environ.get("RATEC_SMOKE_OUTPUT")
         if persistent_output:
