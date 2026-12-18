@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 10
+    "vitrine_idx": 14
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -326,7 +326,12 @@
     "MLB4677436745": 1797562217.8500378,
     "shp_23098686875": 1797562217.8500378,
     "shp_58206269989": 1797562217.8500378,
-    "shp_23398892792": 1797562217.8500378
+    "shp_23398892792": 1797562217.8500378,
+    "MLB6836407210": 1797562825.7084682,
+    "MLB4841544035": 1797562825.7084682,
+    "shp_22893738408": 1797562825.7084682,
+    "shp_22197373105": 1797562825.7084682,
+    "shp_23998353125": 1797562825.7084682
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -334,11 +339,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Babá Eletrônica Monitor 2.4 Sem Fio Zoom Baby On Maxi Baby": 89,
-    "Placa De Video Clanm Amd Radeon Rx 580 8gb Gddr5 256 Bits": 70,
-    "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen": 71,
-    "Parafusadeira Furadeira De Impacto A Bateria 21V 3/8” Bivolt 1400 Rpm Com Acessó": 72,
-    "Placa De Vídeo Arvex Amd Rx 580 8gb Gddr5 Dual Fan 256 Bits Arx-rx580-8gd5": 73,
     "Placa-Mãe ASRock B450M Steel Legend AM4 DDR4 M-ATX com 2 Slots M.2": 74,
     "Teclado Mecânico Aula F75 Preto Contorno Gamer 75% Sem Fio Tri Mode Bluetooth 2.": 75,
     "Placa de Vídeo INNO3D GeForce RTX 5060 Twin X2 8GB GDDR7 128-bit": 76,
@@ -633,7 +633,12 @@
     "Antena Digital Interna Amplificada HD Portátil Cabo 5 Metros Sinal TV Digital Al": 394,
     "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha": 395,
     "Placa De Vídeo Rx 580 8gb Gddr5 Com Hdmi E Display Port": 396,
-    "Parafusadeira Furadeira Portátil Brushless 2 Baterias 16.8v": 397
+    "Parafusadeira Furadeira Portátil Brushless 2 Baterias 16.8v": 397,
+    "Lavadora De Alta Pressão The Black Tools Tblv150 Compacta 1500psi 1400w Cor Amar": 398,
+    "Suporte TV Fixo Universal 10 A 90 Polegadas Resistente para Parede e Painel Smar": 399,
+    "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil": 400,
+    "Fonte Gamer Pcyes Shocker Full Modular 500w - White Ghost Cor Branco": 401,
+    "Placa De Vídeo Zotac Rtx 3050 6gb Gddr6 Twin Edge Oc": 402
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -657,7 +662,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 29
+    "busca_idx": 32
   },
   "tiktok": {
     "usados": {
@@ -688,5 +693,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "9Ey2rIQkCAKzlVC0NcOUtcjbHa4A797/EAZDL7k/+lU3zSNW4HUzn481uTqMYlpdRdk8QWPYgD54gg25ZvZd7QOZ27IF77FjsZsaB8ucezvp8JTAkvyQj9UZdZsnUTJ9Y9y4HP3x0F0kRIEfy3nyIqp4OfZqso/Gi+FhLeIEKUnt/6pMK5o52S4CaunVYbQmvANzamg/nIz1RnLz2xzm9SO4DPfziEUHifvtISzFUp/FdVj45oM84NPzxEyOlrHjubAbR9ntUwg7xOGseRVaj9lT86G57qYfYNf2nwPgJERDcVrfAwwuHyehn41jw1sQQjEKw8bC9oreEg43qeyOEDyvvlUFIHKxxOX3g8zQY0UpRDfSwkSzTpHntqqX9O6gk0W8s8K1yRdm7qlsyafxZDnymolkWjUMaQkLFvdwNPGVLAe9RHGvpA0wI/4WROOJc5XxEmn6Ck6/mkxcYJbzHL9uC21NAOGOOuZwahkTxfwdiWEGvrcxJfzdQP1sKsS8QSyEQDCAIY6LscQJohkTGJ9m+LPw"
+  "cofre": "gMxb0n8znqoyXQy88Yg3cMoFQ4RA4MO9xSI/qRP3uFcoeWpZ+I8+34W3uNG2hzRmLl0n+bt6HHq1PoB39dYtk9GqFCaqILlqR7zYxEG/J/hJ6q6jipGXHR4s8KRn9xOGZm6tzHRWRdYZLulWLiWssTje9M+jZ1i6YGzCdmHqYWbHPSp7TqhV0Jvdy/bSKd7O8hq/I65hRTjGVkkqDdluScIaFEJf/790xwd45mn+wCUcf9Bv9MHZTeS1v72d7RBextEQoWIQJzqVUcuCRFRdo7qwzesDcbLAJ329g+mZvHLOL/lq87f3g32OKJxSgnYX3ZdIsLfxKNia7UL1f97KhL2mWCBuSisdWZfkXourS27Xah+WkXn5OBNw+PuLaJbT4HGcGeuO8YZ5u/RwHbTwiGWgKnICqwNjOeea6juYiBCPMnXlzbz82d4MajMhjAlX8AxIzTel/IpAtmxQ2gH+ytteBRp+VBytDSCKScWC7dD39iVnEJXUwpronXoUyNjbYBUobbRN3nKMb99Shbbcy+j1mPiA"
 }
