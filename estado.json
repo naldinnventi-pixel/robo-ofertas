@@ -674,7 +674,10 @@
     "shp_22398065506": 1797628223.346392,
     "shp_23592798319": 1797628820.8413637,
     "shp_12016728643": 1797628820.8413637,
-    "shp_58213432141": 1797628820.8413637
+    "shp_58213432141": 1797628820.8413637,
+    "shp_22592951690": 1797629425.750755,
+    "shp_25745811858": 1797629425.750755,
+    "shp_23294925206": 1797629425.750755
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -682,9 +685,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Kit Luminária Cob 3, 6 ou 9 Lâmpadas Led Sem Fio Controle Cor Branco Quente ou F": 458,
-    "Smartphone G17 Tela 6,7 Polegadas 256GB 4G Câmera 50MP Motorola": 459,
-    "Pulseira Oceano Silicone Para Smart Watch e Iwo 38mm 40mm 41mm 42mm 44mm 45mm 49": 460,
     "Babá Eletrônica Wi-fi 4.3  1080p Ptz 4x Vox Sd Slot Olanenem 127/220v Branco": 461,
     "Placa Mãe M-atx B450 Amd Am4 Ddr4 M.2 Nvme - Pcyes Cor Preto": 462,
     "Celular Samsung Galaxy A08 128GB, 4GB RAM, 6.000mAh - Azul Escuro": 463,
@@ -981,7 +981,10 @@
     "Bola Futebol de Campo Dualt Training PVC Resistente": 757,
     "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidad": 758,
     "Cesto De Roupa Grande 40x70/30x50CM Caixa Cesto Dobrável Para Roupas E Brinquedo": 759,
-    "Mini Lâmpada Led USB De Mesa Com Clipe Flexível UV Para Unhas Luminária LED": 760
+    "Mini Lâmpada Led USB De Mesa Com Clipe Flexível UV Para Unhas Luminária LED": 760,
+    "Jogo de Lençol Solteiro Casal Queen King Antialérgico 2 ou 3 Peças Liso - Várias": 761,
+    "Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro": 762,
+    "Jogo de Panela Pressão Antiaderente 4,5 Litros e 3 Litros Cozillar": 763
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1015,8 +1018,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 29,
-    "geral_pg": 4
+    "busca_idx": 32,
+    "geral_pg": 5
   },
   "tiktok": {
     "usados": {
@@ -1068,5 +1071,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "SgUFoorQ9R+jaG2JueWfgAYBJKPkZ//AiIbbBP6b5xxl8fsao57ILrnWL1MKMoBexH1zPuYYIvVOWt9ILQ408sa9uwICBhN7Nv16reZMNZpm7DOueqNi2aU3um1e8bYvTqqVU1KOsGpoJ8vzplbr9ip1iodYQN2GElv7syR2K53VUjZT210AeY2e/u9shY0QKgjWwhefxw0FMGVBQ1gPgpd9O+ebQsa0UEfHLvObuY92sGhpPr22hlNwgywdkfZRy6mC4VlhF9+cwry2Fims5eACsfK3U+mxwrQvK2jDewpTayJDOVwafuRKK/A2/iCBB4xrk3StOADC5/48ezB1hY9QntcYRDuPV2QCP8gScwRvDuFF/35mJkpYBDa0KswZGipNsIxCdgDyHdDr1EddOgulOJiHNabXHxJmQ6JSoa3NF4X7+EZ5000EN7Kn4/Lj9yN+goiR90Gwfe/jfHtnhnHSPKFo2iIuIcLIr/+tIMTvlHb5SNwv4cISj2uNEOLtBpUGkhdLK/Ol1Mfgf35Rl0qpnI1c"
+  "cofre": "UEkYWx3mJ4eVBKVFDbOFOcESbjYrpYQq7a07TNzOCmodyIQSsdDh4H/ye5ryM0VAE45tWWhi3RzfoXy2ifOAzJEwAFxFl/qilPRc+VueYFVBhp3McX0yMKXXgnex/rqJlng295eot+XSMKjD03RYdcNDp8Q71qWBHBmve3azVyy7am+WNwWqbxP2zT/kbuvVk07ReVZxAcRMoYvwPaNzmm0sMFv2M1ddBJOO00jFm4YpLXK0CjXW0gaTUgKQYzXdcSM0eVvaBMY8LCbxO02P05hWjnjhcM1eFFiD+9sBVabhA7Y651x4CL3ME6XUe0M/QPliStbgYFM8uBA2FhIAe3X6kntU78V1l0G+lEiQEvqIt8u5Sjp+F08l4YMtVX5u2Zffj1/mHRy7/S5YKgUez5X5i84AYUHQOF3DfYKVrTwHmWoq1q4ZhicfiX/elHXcXa9MBIiivspDOkJTZKwVAZZsqbCp3eyPVdUVpoF+Rk7OZdRkTe/EQuMzJ/YtCRQ0ekcFa15BoBy3QB/1cYB2ci09H00h"
 }
