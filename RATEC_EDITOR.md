@@ -6,7 +6,7 @@ O editor novo é independente dos geradores atuais. Não substitui os scripts ex
 - Vídeo vertical 1080 × 1920, 30 FPS, H.264/AAC.
 - Quatro cenas: apresentação, produto e preço, informações para compra consciente e chamada para ação.
 - Fundos em camadas, identidade visual RATEC, tipografia Inter já presente no repositório e movimento de zoom e transições suaves entre as cenas.
-- Imagem de produto com limite de tamanho e fallback visual quando a URL falha.
+- Imagem de produto com limite de tamanho, validação de HTTPS público, bloqueio de endereços locais/privados, redirecionamentos revalidados e fallback visual quando a URL falha.
 - Trilha opcional fornecida localmente. Sem trilha, gera áudio silencioso.
 - Não publica, não envia mensagens, não altera estado.json nem CSVs e não faz commit.
 - Sem APIs de IA, assinaturas ou serviços pagos.
