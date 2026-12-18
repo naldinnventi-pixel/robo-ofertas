@@ -650,7 +650,9 @@
     "shp_20699773493": 1797617422.2848568,
     "shp_43050661409": 1797618024.1361728,
     "shp_23799171599": 1797618627.5766556,
-    "shp_58220655673": 1797618627.5766556
+    "shp_58220655673": 1797618627.5766556,
+    "shp_22299582170": 1797619221.4172473,
+    "shp_27881066513": 1797619221.4172473
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -658,8 +660,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Complet": 434,
-    "Pasta Térmica Prata GD900 4,8W/MK Notebooks Computadores Videogame Placa de víde": 435,
     "Webcam Câmera Full Hd 1080p Microfone Embutido Zoom 360° Usb 2.0 Videoconferênci": 436,
     "HD Externo Exbom 500GB 2.5 polegadas USB 3.1 Tipo-C Slim para PC e Consoles": 437,
     "Kit 10 Marmitas com Travas 900ml BPAFREE Pote Plástico Freezer Microondas Fitnes": 438,
@@ -957,7 +957,9 @@
     "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada": 732,
     "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade ": 733,
     "Fone De Ouvido NOVO Ruído Cancelando Earbuds Bluetooth Sem Fio HiFi Stereo Com C": 734,
-    "Carregador Turbo 168w 125w 68w 50w Super Rápido USB Tipo C": 735
+    "Carregador Turbo 168w 125w 68w 50w Super Rápido USB Tipo C": 735,
+    "Mini Portátil Carregador Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning": 736,
+    "Suporte Articulado de Tv e Monitor 10 até 60 Polegadas led lcd plasma": 737
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -991,8 +993,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 15,
-    "geral_pg": 8
+    "busca_idx": 18,
+    "geral_pg": 9
   },
   "tiktok": {
     "usados": {
@@ -1044,5 +1046,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "WctSPtA2nyBi5P3yZ2i54QlzYLbLHGXOIAgQAcw3+4REMXVNTHkX6arzD1XeH/IHLOAo14cwkN/NN7Qzv2TwKuvsHWlQ5k+NstyqKPVeUj6auBVamPgsmLDp2W+6XqEbzI91V0yY30a7qZQKToiNUOfjTSyogIJNmH8Lypx9ndJRBHLm7GrZnEMry4RhIxGZ1++B4oExt10eMvdXtCZE59qDrF66naK3GoO8gr+z+O1fRdJdn+nBGF2lPll4AiAwAtmmlFpP/ZdWn4t+AsxrHHQfq9fD/8oc1U0yvEd47fTZDLtbmIchutB4k+Q0pXHLzIqTE0cd/ARv8ZRlGg7fNA8fmT9M8vsrGaiO6gjSRcWtNL6XFD4hqfiemjYPlhJurOgYn/y6OuhB7AhdcpntWY+dg5dDZVrz2/97i0SwSsIMNpMNwr5CTKmTU/XEe3WWfeWQxVGtCWSc3J2f5ERnxywxSHIkFalQfuk7s/WpEJ6pCpGG8B4kvid7Az5NoM3mOrFapD+lhHuy8WvfueRSMQR1QlvZ"
+  "cofre": "wocr6RT6qtAVDYkaDkQNKe19bXaZgWajqfghrwLxfGl/LgSsjcp6p0wAwyCweOIqg2lI1q5ifmKJ9Q9sg+3dVnHhaVMwiP0aBMpgvGqCDUtvJp/cMtQf2eRbWPwKIb9cjwaKN2+3KkzvME5OvsgZeoGNBei0vgf5BXmrUEpEKE+ylkWxKEZdT0O8RkcBRzhhVJq+lual3MXCXF06cICH+hbz4dHGly0/bjsTHWvBDHK9/bHd6G3Avf6g/Mp846PffELSGAASLZcD9ul0oEJNggrFz7tZCTBKzPOALOtE1HhOBTbfefy1bgaldpktg4B8ZwGPCFAAm+lrFgF5gqNbVbP92zSIA7U6tV6618K8B1YYl2yEDFgLezzYVkwipKvgjnWaKZ8LsFINqsrjMNww61YBWbMYk5PzRyq+BIj4zQhPHenel7hmt05YFTQB39hqJgPpELUP1kgIwc/PTTwEp2QNj0qviyqHPpVZn7uJxcYRTOWYL2Ey6OKDquzsJ6uSbJA4eExRWjt+jP2s1u/lGgkgnyRH"
 }
