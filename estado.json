@@ -689,7 +689,9 @@
     "shp_22393850703": 1797632423.37991,
     "shp_58253326285": 1797633024.6593053,
     "shp_58262473611": 1797633622.9572034,
-    "shp_58209955451": 1797635424.8989923
+    "shp_58209955451": 1797635424.8989923,
+    "shp_47550807236": 1797636023.1279862,
+    "shp_23798171733": 1797636023.1279862
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -697,8 +699,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Lavadora De Alta Pressão War Shark Carro Profissional Portátil Amarelo": 473,
-    "Fita LED RGB 5 Metros – Luz Colorida com Controle, Ideal para Quartos, Salas e G": 474,
     "Forma De Silicone 1 ou 3 peças Para Air Fryer Forno Fritadeira Assadeira Reutili": 475,
     "Repetidor WiFi Profissional 2800m 6 Antenas Roteador Amplificador de Sinal Modem": 476,
     "Adaptador Usb Tipo C Hdmi Dex Samsung S20 S21 S22 Macbook M1/3 EM 1 Hub": 477,
@@ -996,7 +996,9 @@
     "Mouse Pad Gamer Profissional Dragão Chines Japonês 70x35cm Desk Pad Speed 1856": 772,
     "Carregador Lightning Turbo Para 11 12 13 14 Pro X XR 20W Cabo Tipo C Lightning": 773,
     "Suporte Roteador Parede Sem Furo Fita Adesiva Organizador WiFi Universal": 774,
-    "Descalcificante Limpa Cafeteira Expresso Maquina Nespresso Dolce Gusto 3 Coraçõe": 775
+    "Descalcificante Limpa Cafeteira Expresso Maquina Nespresso Dolce Gusto 3 Coraçõe": 775,
+    "Jogo De Panelas Induçao Antiaderente Cerâmica 10 Peças Ppg Pfoa Free Vanila Prem": 776,
+    "Jogo De Lençol Berço Solteiro Casal Queen King 02 e 03 Peças Hipercal 400 Fios": 777
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1030,8 +1032,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 28,
-    "geral_pg": 15
+    "busca_idx": 31,
+    "geral_pg": 16
   },
   "tiktok": {
     "usados": {
@@ -1094,5 +1096,5 @@
     "expira": 1797638815.7151856,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "l0T0/0YG7oDf0w/p36SeBzrIiY01ZjaLtL1XoVWsRqenhUfvlnbRcftnzmQZ55+JcpmhplDkTgmEO5zzHAeH0/vjBQ0iAhD4ehPG+ocNbtCDxa37a+sjoOfx7e/b8f7510+Q030+dhWLcHC6F+yL7R+GXHcQorxFLGHHytTje1Do9MVMRmQYXLKDl9boD9Cp5JltZK8ZInU0Swhi7pEYiEx0LyA+R2lOxUrDMkjihUFmggwMqDglV4WOmBekvsV6JmXAHUbYe7WLDO2RmQ8z1zHG9unVT7v2f8O0oo+/ZFD73SXryN/on04doFXJhWc6jP45fpy82WVwUivMSvBGKUkh9w+I+2xGPbEFpeJrPB2OTJQhgCO3eLCoVrMypgjdc6IOsi6uXIJtL+HSmTL93Vvlkr9wRUGNLuSJcM8RQMqL+i04KrdNi9JJOi5kLVV13VqI+WuVn6Cu3LmXFRpP1dhe5ZRBUHQyev/84LVMJH3lPCH+vIOG9BVFBZWAaWnauuIIOmdjWvsPztCNTt4Tfb98/z3t"
+  "cofre": "E0AN+T6KYhbKjDo2fG9OH2z9PndRwiye7f8qVEnM9R2U+PEFIeJaFCsJ/jSZCt8C5X8ELYsN4eDaAe9Jjsh6hm9W3gT+Ca6GQ1pxuGYYqPjoiLEcxvyYaHh7htaTxHz2qgqPaikW6cnlDmb3zayJfXv00sOTfQRtD14GiS2Rlontz04lEycUVRiJ9JXSPz6+b4lHePjaXTa5sDhkqY718Lhmg6zMG26yDDCirWzk1MYiY03DuPDzb/k+9l2dqGvrUjuw5JO6xkVymHL9jfCGSwyg411/R6kATaDiRplheQGc3+8nKiLBIvhqfxR3VQ1Rw1VdiVnS5bsQHo/daWlU59HTUycXwurT+AwiYFdd1snKMNeFyViDuCL0Xu5RUrzRNDIBtDWkMd3Sca/854x706jPweq7wdxKwWKgK/F1LqTwdN8fMbeh/DB3KqaVm7I41mJNb+z6B2oMLT62EsXJ07Jr/bMGz2GMERcDwgvxsp5OY9B/Wi7TwpHC43VhgyUg+3e6shVs0y5Li5lgJDZKjxazZFdO"
 }
