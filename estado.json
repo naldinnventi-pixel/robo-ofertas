@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 26
+    "vitrine_idx": 30
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -275,7 +275,18 @@
     "shp_3580493544": 1797555630.5459466,
     "shp_22598826303": 1797555630.5459466,
     "shp_18099894367": 1797555630.5459466,
-    "shp_22393499078": 1797555630.5459466
+    "shp_22393499078": 1797555630.5459466,
+    "MLB4935801365": 1797556816.9361823,
+    "MLB4873930739": 1797556816.9361823,
+    "MLB7932496270": 1797556816.9361823,
+    "shp_19899586753": 1797556816.9361823,
+    "shp_18799900509": 1797556816.9361823,
+    "shp_18499604408": 1797556816.9361823,
+    "shp_22793090494": 1797556816.9361823,
+    "shp_58200115600": 1797556816.9361823,
+    "shp_23994912712": 1797556816.9361823,
+    "shp_29588922747": 1797556816.9361823,
+    "shp_14831203028": 1797556816.9361823
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -537,7 +548,12 @@
     "Abongbanghn DDR3 DDR4 DDR5 Portátil SO-DIMM Para Desktop Adaptador Conversor De ": 344,
     "Cabo Displayport Blindado 4k Reforçado 144Hz 1,8 Metros Pra Placa de Vídeo Conso": 345,
     "Monitor Gamer Mancer Horizon Z3B 23.8 FHD VA 100Hz 1ms HDMI e VGA": 346,
-    "Notebook Acer Aspire Go 15 AG15-71P-777T Intel Core i7-13620H de 13°G 16GB RAM 5": 347
+    "Notebook Acer Aspire Go 15 AG15-71P-777T Intel Core i7-13620H de 13°G 16GB RAM 5": 347,
+    "Suporte Organizador Multiuso para Micro-ondas e Impressora com Alta Durabilidade": 348,
+    "Pasta térmica dmix 1g / 5g / 10g / 30g Computadores, Pc Gamer, Placas de video, ": 349,
+    "Mousepad Gamer Preto Sem Desenho Extra Grande 90 X 40 Cm": 350,
+    "Puff Americano WePuff em Courino Premium com Enchimento incluso, Impermeável, Sa": 351,
+    "Monitor Gamer Gawfolk 32  Uhd 144hz 1ms Alto-falante Embutid Preto 127/220v": 352
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -561,7 +577,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 11
+    "busca_idx": 14
   },
   "tiktok": {
     "usados": {
@@ -592,5 +608,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "RNfdFjlqDWGPuroYcf2pSjfVEnouo3wYzPS3xddgudaxxq50L1+z5q3s2P/IVWNzk/ppBUznU4CyyAgKD08EmyMKgH8DnX/gFnP4RFGO9cSdFOOca7GV8Y+/lL6yn69npkAALd2jg1KlCoBT8HuT6rVBVLCUMsIjNtsmlGCUzByfwUpTlkqCIitDFQy0EiAzw9zPCy4KYvIIm273D4C9y3f3CB/bmh1WAfADULrTZ1PlQNX9puCHOi6CZHh1CKtQnKC4fWASUGIihaKv2f2qh6P4ZT7QwUfaavt24ldJeEPNgEGG4GlPgWf6h9iSQwoaM6jBNkZdouyvGGQu1v/vPLoG6aFz4GKJcUCDu/VDSPsCwx0eCeycCLXSKtfJWYQdp/QrqBh7y7myMUhqqEJwYsBl1lnUR2DkOAY/xQvCIid/lkVXer3LKnTxl+bAVWBu0Poo/RNxdG1LeONcnn9iqqKHcOhk1vrpyGHDf0a3dadHjezMnetvqEL2N5Dg2sAjVl+t5WJFUqZHEuZmlU9cf5GmIxSM"
+  "cofre": "AtqEGLaTTIrcM9oG3SgVspgh5aj0RLdAlLuEkFgesBOmUTGbWw58tN9kKB7OproYWxsZBkPddmLldp7wZA1pua9+aKMAQ0eTZa2HxHUdPriQIRg4At2Smv+a37x+x0U10g/RsH+sg3XCsf1EXLat5qXXJGAI62UniBCSMpnkC5WXipfCP1jnQ/W43LUs9lLyDa2jcE8n/Q+rqpJWV3gccMjeCap0Vn4spTxz82tHTGkNOCzCTxirIDIMQStGSt0bczlXP6622cGIXlcRE+FhT9K9ylf6aBjoWPeX73OlxcEptPR4dXNG8dXoOg5UNoshbhiAJdoEfURXN5a2nsIvwdktZgW1lIa2w8D+tqSBV6/zlvgG+08G90P69CroKYdDIcOB+eKK1mXQyDr8LwVutcJ6JzKLWSs2+l9JzW2kkt7BrlfoVL45s5Zh6l8jZB+1wgyuC89OVF3XH0OdoIBapseJHuFFz6swdUTDigLB+ZIPtqh1n0o7Y9bBQqF4IA4jsM2KPOX7lnpvwh0gf7hzbuxh4lOo"
 }
