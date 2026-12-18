@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 26
+    "vitrine_idx": 30
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -483,7 +483,14 @@
     "MLB8160529694": 1797580829.0736613,
     "shp_58201876118": 1797580829.0736613,
     "shp_11249524489": 1797580829.0736613,
-    "shp_22198455145": 1797580829.0736613
+    "shp_22198455145": 1797580829.0736613,
+    "MLB7285014438": 1797581424.3255408,
+    "MLB5534106729": 1797581424.3255408,
+    "MLB5568664273": 1797581424.3255408,
+    "shp_52557307480": 1797581424.3255408,
+    "shp_58263267581": 1797581424.3255408,
+    "shp_58269499294": 1797581424.3255408,
+    "shp_22697314322": 1797581424.3255408
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -491,11 +498,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Monitor Gamer Philips Evnia 27'' 200hz 0,3ms Ips Full Hd Preto": 241,
-    "Luminária Lustre Pendente Abajur de Teto Quarto Sala Decoração Iluminação Decora": 242,
-    "Babá Eletrônica Flybb ABM600 Com Câmera e Tela 3.5\\": 243,
-    "Memória RAM PC DDR4 8GB 2666Mhz Kingston - Kvr32n22s8/8": 244,
-    "Notebook Acer Aspire Go 15 AG15-51P-34KT | Intel Core i3-1215U 12ª Geração • 8GB": 245,
     "Webcam Câmera Computador Full HD 1080x1920p 2MP USB Plug Play Microfone Embutido": 246,
     "Thermal Pad Térmico 1/2/3mm Para PS4, PS3, PS2, PS1, XBOX, Processador, Memória ": 247,
     "Câmera de Segurança Babá Eletrônica Wi-fi 360° Visão Noturna Áudio Bidirecional ": 254,
@@ -790,7 +792,12 @@
     "Controle Tv Samsung Smart 4k Led Universal": 549,
     "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra ": 550,
     "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viage": 551,
-    "Monitor Curvo Gawfolk 24.5 Fhd 120hz Com Som Integrado Preto": 552
+    "Monitor Curvo Gawfolk 24.5 Fhd 120hz Com Som Integrado Preto": 552,
+    "Mini Pendrive original 4GB/8GB/16GB/32GB/64GB Modelo Chaveiro Metal Usb 2.0": 553,
+    "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar": 554,
+    "Luminária Solar Poste Rua Refletor Sensor Movimento Com controle 9 Led": 555,
+    "Notebook, Processador Intel, memória RAM de 16GB, SSD de 512GB, tela de 15,6 pol": 556,
+    "Monitor Gamer 27 Mini Led 4k Uhd 320hz 1ms Ips Freesync Rgb Branco 127/220v": 557
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -814,7 +821,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 33,
+    "busca_idx": 2,
     "geral_pg": 5
   },
   "tiktok": {
@@ -846,5 +853,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "rHiSrMrnASEitJQkmQ69uXHvfje5T5UjTMOWDK5NSkwjXQV/daayASUdiylfPTPQDeCOCIAnKUmOGRIFeeVJ4ca3Q/lH/zxbqmw3/f9LQSFsvMu8EN1LUaQVYbHbte390yieIbYqtAovGI+6V460Of2KjK4FajQ/eqhmhlhMFqxwRVtz/uPYbrxHF/m86q65W0N4opKNJhqdiQDuMzBRSZDDEFj/25uuWeip3kqsiB1ETuz3S5hUD4eQdL9zNar7UM9wnr75OzUZnTvptXbJ7+VmInwr1WGaCIzZW/8thiD4S9ZM0MCmQ/oLIdpET9meZmPaSn1CHVAZHPcoX3vdUEc//uqPihUIlR5t9rEGbwHGsbu6B8LovXwNPpSBNJOvPiXMg6b7RzPoKl/N9cbrQWUoJpZn6oKTa4Diay1X88teWBxqz5uGLSpytlB0+JVzz59xMswqcVd6xJA+s+Uu9BpvqCzbLdAVw47S4mNl+AHr3pNdbSC+1ujPCR8FKrdpHCL25hPLZgtjTvlNiMGI5qLgB9HP"
+  "cofre": "6l0gheMFZmC3xhq9TQsPP5UTQoxBKn5YoXVvZVHUfwvcnHoYkC9puJcL+X8wGSKZapeVxTZimal+pwEw6QDS+qZp8tRAYP+irFQFz+x2Veuc/uTW/xfMUPWCkNcQbi4M5qw8hwALLix1NRXGrVF76WNJ0qvpG7Wt2cZKkURfWPdh9RFanQWNCmBW6MpCuV0Xj78hIOrf0kFrNoehtk4hGgTh+756RHUqcdDwfrGEHKcd2MqCt3RUrdZL5BQvKoogn2XFMYL2mivxKq83aNPbKpMi9xGKPO6I9aveoR+AoZiLJdlmVO2uQkw/CPpTmP9gkozxqX0qhlyjm+Wy4VAt71pEUCfPr4l4gGHVYlCZjRrGAjQ07XDrOBUBx9VSGWy4fjhuHcOHGriVcxhD1Gf8OSISxkOqPeOrxvEsAsLK3XYyEKnWTM8tMJ00cEURr9MDo/MmuLmg+hXXrgWpqZP8ooCWfq6kueDQIBjqxyY1q994eaY4HrtjNAiTa3e+44gInWhmbzudMNut/WldHTBEeSQgqHmH"
 }
