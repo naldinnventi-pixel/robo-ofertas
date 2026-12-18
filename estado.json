@@ -561,7 +561,10 @@
     "shp_23792358483": 1797594023.6509786,
     "shp_58219445050": 1797594023.6509786,
     "shp_21999578406": 1797594023.6509786,
-    "shp_23597035403": 1797594023.6509786
+    "shp_23597035403": 1797594023.6509786,
+    "shp_53750943172": 1797594623.4721434,
+    "shp_21497454288": 1797594623.4721434,
+    "shp_19999844971": 1797594623.4721434
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -569,9 +572,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Cabo Displayport Blindado 4k Reforçado 144Hz 1,8 Metros Pra Placa de Vídeo Conso": 345,
-    "Monitor Gamer Mancer Horizon Z3B 23.8 FHD VA 100Hz 1ms HDMI e VGA": 346,
-    "Notebook Acer Aspire Go 15 AG15-71P-777T Intel Core i7-13620H de 13°G 16GB RAM 5": 347,
     "Suporte Organizador Multiuso para Micro-ondas e Impressora com Alta Durabilidade": 348,
     "Pasta térmica dmix 1g / 5g / 10g / 30g Computadores, Pc Gamer, Placas de video, ": 349,
     "Mousepad Gamer Preto Sem Desenho Extra Grande 90 X 40 Cm": 350,
@@ -868,7 +868,10 @@
     "Lâmpada LED Luminária Recarregavel Branca": 643,
     "Ventilador 100w de Teto Silencioso LED 3 Cores Bulbo 12w com Controle Bivolt 6 P": 644,
     "4 lED À Prova D'água Para Jardim Muro e Varanda Luminária Solar De Parede Promoç": 645,
-    "1/3/5 Pcs Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectiv": 646
+    "1/3/5 Pcs Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectiv": 646,
+    "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidr": 647,
+    "Jogo De Lençol Solteiro Casal Queen 400 fios 3 Peças Micro Percal Toque Macio": 648,
+    "Suporte De Parede Banheiro Caixa Organizadora De Papel Higiênico Sem Furar Pared": 649
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -892,7 +895,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 28,
+    "busca_idx": 31,
     "geral_pg": 16
   },
   "tiktok": {
@@ -934,5 +937,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "InPab7+hKM41/lj1OByeCQEbFu1Mu7629RQ0KOdN6XyrWOcFoM7C/jVHOZfW0empCzqmHsBmiRghUHqIGZzLT31Jewcqex7P+iMiJrSYSQYUmUPMBA0Zac6ePZhN1suqsIPyiGN6u6mSFYieOpmDjNQ7rKAC7mkGbgDOFWI6oOnVgHZqRec5kCeY/nO1dUAOrtkCHi3yT+kkJ6z8LRMwSFxBsKnK7xpXGJEzBkFc6wCpy5YxUjYFchwoglFbTQlvbIWj/lrg1+TN4w3OJ44sPoDBhaQz/4FB8CAK2kxjLchAvbFlgAe90dW5EqJgSJg861qIlzqeG3HbQus0Dd1xz7GKQxewOHEbTGRDhgPjoM/dd1K0VtEtTWuaefX+a5SHynklIwrOJoBwc+r+Hz+C9IfqR5WV5oZf87/me0+4qbLDOmfSR3uMNhwvgyDkunyqfyxB5uE4lzRlSZMvry3XgTNGueDK27Eyv/vdMiJA2soM32P+4wao38MAGw3GUMETmnoMtXp+r6irSxhIyh8auIS8TKtk"
+  "cofre": "99M/A+1CZCEtY+cMqd+tT5F4gGOmbTd1rrGalOqOiwUSdsydVv97uZjGzSjdEX9edBYOpXdPemFwrRjyb0y0T7MzK9C4J4Z28JuG8+lbcX92WCkI0hBmBGqEPdF5POD4HYNHMYUvGqoATFWm7RUPgG1HTtujqIFdb05gCLhgTXBBUwccFw/udCE9GzKvaLYXpxCru3b2hauyRTLHeR6phLZGCAdpnKZPCfu/r5qhubuSCrtT/HM3sGoolY0GY7O2CdmDrv/ZmaOQJEn7SJQbLuvC4JYIV+9VlbxIdEG4TTEKPiE1R/cwGcm0WzgTvV4XJyyk4SOPaJRoX6sX8Kauj5Fb3cXVnFAbiTvW7l7OB9tANN8LDSjQlFgJvO7HU5X5Ov7gyQ/qliR+d96LQYkeXslqO7nTPR0aao4ADMROz/kFC5zVBioo0MABfOBkUduXU35X0lrp8yV/Dy7LToF5jjHqPQYHHYevr1benEi0bVnhxI+Bl/YfiXVT3S06j9PulSIBAiat0Wr7Wo801d7bvKo35rWR"
 }
