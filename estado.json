@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 18
+    "vitrine_idx": 22
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -338,7 +338,14 @@
     "shp_22893475704": 1797563433.2769563,
     "shp_21299367155": 1797563433.2769563,
     "shp_58204057552": 1797563433.2769563,
-    "shp_58255488276": 1797563433.2769563
+    "shp_58255488276": 1797563433.2769563,
+    "MLB8022117076": 1797564023.1270459,
+    "MLB3293092499": 1797564023.1270459,
+    "MLB5244230163": 1797564023.1270459,
+    "shp_22798875695": 1797564023.1270459,
+    "shp_49605037206": 1797564023.1270459,
+    "shp_58258418041": 1797564023.1270459,
+    "shp_23093869008": 1797564023.1270459
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -346,11 +353,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Placa De Video Soyo Amd Radeon Rx580 8gb 256bit Gddr5 Hdmi": 79,
-    "Placa De Vídeo Gigabyte Rtx 5060 Gaming Oc V2, 8gb, Gddr7": 99,
-    "Placa de Vídeo XFX RX 9050 Gaming Edition Dual Fan com 8GB GDDR6": 81,
-    "Kit 3 Fone De Ouvido Para Capacete Moto Bluetooth Motoboy Headset Rgb Sem Fio Co": 86,
-    "Parafusadeira Furadeira de Impacto Profissional 2 Baterias 48v Mandril Mais Resi": 87,
     "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto": 88,
     "Intercomunicador Bluetooth para Capacete de Moto V10 com Fone Sem Fio e LED RGB": 91,
     "Chave De Impacto E Parafusadeira Profissional A Bateria 48v Amarelo 127/220v": 92,
@@ -645,7 +647,12 @@
     "Kit 100/200/300 Forro de Papel Descartável para Airfryer Antiaderente,Quadrado,A": 404,
     "Monitor Gamer Curvo 24 Ips Full Hd 180hz 1ms Freesync Hdmi Preto": 405,
     "Notebook Acer Aspire Go 15 com Processador Intel Core i5 13ª Geração 8GB de Memó": 406,
-    "Placa De Vídeo Gigabyte Rtx 5060 Eagle Ice Oc 8gb Gdrr7 128b": 407
+    "Placa De Vídeo Gigabyte Rtx 5060 Eagle Ice Oc 8gb Gdrr7 128b": 407,
+    "Aspirador de Pó Para Casa Robô Inteligente Com Sensores Anti- queda IDALI LIFE": 408,
+    "Abajur Recarregável Touch Luminária Retrátil em Aço com Luz de Led Branco Quente": 409,
+    "KIT Teclado 100% mecânico Punk Esports + mouse para jogos Um item obrigatório pa": 410,
+    "Fonte 600W Redragon RPGS GC-PS002 80 plus bronze": 411,
+    "Processador Intel Core I7 4790k Lga1150 4.4ghz 4ªgeraçao ": 412
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -669,7 +676,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 1
+    "busca_idx": 4
   },
   "tiktok": {
     "usados": {
@@ -700,5 +707,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "xZAvc2y5imKs+mC1w99Qesp78GZzCbdfPj48DN5K4cJg4t94JxnHow4dE/y9FTCSbenLQbF46oGbUezfoaxRHPz0kI/l5xC0mp1cXq5rUIu3qJE4LrZzHU3MP/qx5qeU8dqvXU2aBYV7EhHyd609gCnAyi+dYNlp7pVtsM7uV8pkxnsgVPxkzBk8ykYyfbxe4GjgTj6MlkJRgenQjkCkiSo60HtxDTPMgMANNJ0mDZN7jUZ54AhCJ3wOZjRAAjrgwQNFr71fUqYANnXOtmXKIxbfRu2KFQV6cNrBT50nLeDKZnw2VU/+cDFecP7DKWYbnScS26eDEhY8u06X8dxCVT1I4dWc4kVqOJlp7zWt1IKDFOk9tLvLUyz6Wt2eaJxc+x1nL07ngpm5kaMgXjtAjC0132SU+vh1/a0BIWfTg/9aD3tzLT5BOFS9p5XAZaDkSbyWrKNC58zL61T4xkXCFRbWJ7pXdLlBxAyUA0ceWjyDRzZeG/EuMu9Sl2LBasL0VAezKNwd8mQfbNtpcXOcSgBKbbhm"
+  "cofre": "PGaoddUjRPzZ51jnMRYlKLXAbdhGyhaMVp8FtYfmNONZACiA0oG/ntzr73daKRcRCTsgJMIpYYPABi2ZPJ72pL8YFMBdSGqjuHgrayXD4jKh9SiNRTAFq6d5cUDexMp8xbIiI0f0KotM1snWC6J39VfFw2vBxm6p8ewfuForp5ApobqhQr6WDQCFdr+mEP78XMwyl54h4tNKmlnfgsMmeD47DdYjm3alsD6SHMu9N7+fP2S/IdID2nAjEf/tUxQDdgRJsL7M9crbya2tZHK5C/pN6u52KAXmdltKLhC2tr0iP7vq4LAsj1Rb0uPqhH8/xr9dy5MbHZH1YYse928UBd0LrnuOLsXJqwRsVikz9kYBdAXVBQiVdFbd7olz+Zw4xe/7eUYSDF3fvNEtTSc4MbgG9R4tfH5a3gf8R7Fxwmnu0jGH/fkbsiftNPmm4eU5xP7NpnA/SYFv661ZXsUdrkP1sUx5fqX7SgreDxCJX1QQPXXFXh9Z0LSw1FtHa4eQyyZswiKl7oWCqqEuoNegWANQXCDk"
 }
