@@ -694,7 +694,8 @@
     "shp_23798171733": 1797636023.1279862,
     "shp_8020679826": 1797636628.466199,
     "shp_51607933821": 1797637225.9951591,
-    "shp_18199595185": 1797637225.9951591
+    "shp_18199595185": 1797637225.9951591,
+    "shp_23099201597": 1797637822.1142554
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -702,7 +703,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Pen Drives e OTGs USB 8GB 16GB 32GB 64GB Cruzer Lâmina 2.0 Flash Drive Pen Drive": 478,
     "Controle Remoto Para Tv Philco Smart Tecla Netflix Globoplay Youtube Prime": 479,
     "Mini Aspirador De Pó Robô Automático Inteligente Doméstico E Recarregável": 480,
     "Notebook Acer Aspire 5 A515-45-R2A3 AMD Ryzen 5 5500U Windows 11 Home 8GB 512GB ": 481,
@@ -1001,7 +1001,8 @@
     "Jogo De Lençol Berço Solteiro Casal Queen King 02 e 03 Peças Hipercal 400 Fios": 777,
     "Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades": 778,
     "Interruptores De Teclado Mecânico Linear Tátil Clicky , Interruptor À Prova De P": 779,
-    "Headset Fone Gamer Free Fire Pubg Cod Microfone Surround P2": 780
+    "Headset Fone Gamer Free Fire Pubg Cod Microfone Surround P2": 780,
+    "Monitor Gamer Mancer Horizon Z Pro, 23.8 Pol, IPS, FHD, 1ms, 144Hz, HDMI/VGA, MC": 781
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1035,8 +1036,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 3,
-    "geral_pg": 18
+    "busca_idx": 6,
+    "geral_pg": 19
   },
   "tiktok": {
     "usados": {
@@ -1099,5 +1100,5 @@
     "expira": 1797638815.7151856,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "3g+jIB1tNaH5LVL5dx3k6vmJW+d9epIQ3gHCoxcpj0Hn7i2p6lNAtJmoDSRv00SuGGTPFq018XLFtx6e4CCKuJtUIpWfuBJRviTlF32QTZ/n7TARICEBYPlJ8syt1XiW+6xtPJNP20K5U97XPHKhAF2uS6wgBliR2yCidhzw/wSch/EuZ+gXC7LTJusXMdacmweZz56aeZ3vYkZ+hynwzWCHcU2Jof2YLsWrSAdCTNfgdPKvgL6lYTkPRhktOfdpRr2rROfaEhNqubg7DgGyhWwwR5J0eUKycOrNFBMqlq1MUZZjMIj1zlzkihS13mKGlKk9ifkXXme0jx3Aiy9/Pp2SjqijtoOJSEto/e7R9C+rM2ygdejV63zUw2ZpNDluufavrj+ixvKK48q3L+IZHNwqKox3WUd3S17bjyUPVfCqEJ0bMfxBV9nJmdtpAnrSdBUKwzoe/fLN2Tls+n4ZUkSXBgoJ4E+Aj6pRsXMnPeMCdh13lbCFTo0z6u16oVpvZcfLkX8qPt5a3L9DR1YrY2rwSyQN"
+  "cofre": "P/Wgb1Senq+06BwYXN/MEohHV6dshvlHrwBJ8KDrC1QwbZu3rGhM0M90epGlBFxUCxHh089Qea1hpXB5GOK6GNM6LEKTSkyBWV8Q8BYnK7tZIDTbMiUVzVa7winZ4jVnW2ff+wcqdKsIb29TO6CjHvCymwl3JMGcLxtjPMHBD/+aTdeyldADLFhIArRW02J2egj07rf14MohzZ7JQN5DH07ijLRm+owyf2YdSi2sThrl0S4LoGPu/fpZpluvjTjlV3eKeK4YAZEiKbvGMJ1A31dPUPUXE/Gz/kEOC72+L3XRfUeTl3u8GeRad3wIt7FAcCYsykuxLA596DfirFFDoP6+aBa1RjUQHmeM4CYH9nHJ0piAvKiGQbdGYtS5lyduG7U1nTxNOOYnsnHzlhTgI3LR2D1HrQCszMvuNrV7PV5KKuILKzwx6QFyf9zxsTSfpKgzMn342Shynu4EzXivHUw3swd2QQhr9ATXmAfNpsDb7XH50e5+B/ovvpRZjkSY8VO407PgpLhZUoA7PiFAV3KiCJla"
 }
