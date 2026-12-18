@@ -671,7 +671,10 @@
     "shp_23198406346": 1797626442.24323,
     "shp_23295157943": 1797627021.6267142,
     "shp_58200560185": 1797628223.346392,
-    "shp_22398065506": 1797628223.346392
+    "shp_22398065506": 1797628223.346392,
+    "shp_23592798319": 1797628820.8413637,
+    "shp_12016728643": 1797628820.8413637,
+    "shp_58213432141": 1797628820.8413637
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -679,9 +682,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Carregador De Chaveiro Portátil | 1500mAh Ultra-Compacto Mini Pacote De Bateria ": 455,
-    "Kit Gamer Para Celular Mobilador Teclado RGB Mouse Gamer Mouse Pad Hub USB Tipo ": 456,
-    "Kit Mobilador Gamer Completo Teclado Uma Mao Mouse Gamer Mousepad 30x90cm Hub Ti": 457,
     "Kit Luminária Cob 3, 6 ou 9 Lâmpadas Led Sem Fio Controle Cor Branco Quente ou F": 458,
     "Smartphone G17 Tela 6,7 Polegadas 256GB 4G Câmera 50MP Motorola": 459,
     "Pulseira Oceano Silicone Para Smart Watch e Iwo 38mm 40mm 41mm 42mm 44mm 45mm 49": 460,
@@ -978,7 +978,10 @@
     "Carregador Tipo C Turbo Compatível com A20 A21S A22 A30 A30S A31 A50 A51 A70 A71": 754,
     "Suporte Babá Eletrônica Baby Monitor para Berço Ajustável Flexível Seguro Fácil ": 755,
     "Bomba de Ar Calibrador Digital Portátil Recarregável com Powerbank Compressor El": 756,
-    "Bola Futebol de Campo Dualt Training PVC Resistente": 757
+    "Bola Futebol de Campo Dualt Training PVC Resistente": 757,
+    "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidad": 758,
+    "Cesto De Roupa Grande 40x70/30x50CM Caixa Cesto Dobrável Para Roupas E Brinquedo": 759,
+    "Mini Lâmpada Led USB De Mesa Com Clipe Flexível UV Para Unhas Luminária LED": 760
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1012,8 +1015,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 26,
-    "geral_pg": 3
+    "busca_idx": 29,
+    "geral_pg": 4
   },
   "tiktok": {
     "usados": {
@@ -1065,5 +1068,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "nnAutUtiPE6KXrrV3aDpvbSsOcedLguEsVcSOctnuFISufnqwuMdPQT7X8BLEVmlGZRCSd2FRKNVs25+Rbx6N4Q07X45/x+4m6eg68WsEm8VxSu3SETOY4mDrRECbhQNDdmRmiu1XPdPNInz748K5Ngu0D/b2lbPe65agLjLj8NtHiqepgrD0/sEyebD/mCA+e8VroVX+FQl3eVXRIT2E/s9E6wh0i8RKWdGW8EiaGfNSt8n8ewsuBGBlCTVLwwZ+hSEOYtHVk1f53croctiNiqYdnTnK5xMOlQGnOY1S1djzNqokqdTj8VcvntZZm+YmXqVOoR6VRIsAVpmUKVg/6nYfG403j5NP2ymZywQ4DTKiT0eryXgQAjLDcIy/EH+UsdevK5JQXZFuZwdxe0w23JuQP2XOL9//M4p6d5nfU5f4wf3G3N5618hOubZkGgSYL0TSsG654n7N8ztxtvVlyxW5ZDnexAieN2ga4i1yKGkjywVlhqWkvV/hSaWfSptHnXkhPPlaxNF9pTv3NamWROh3J4l"
+  "cofre": "SgUFoorQ9R+jaG2JueWfgAYBJKPkZ//AiIbbBP6b5xxl8fsao57ILrnWL1MKMoBexH1zPuYYIvVOWt9ILQ408sa9uwICBhN7Nv16reZMNZpm7DOueqNi2aU3um1e8bYvTqqVU1KOsGpoJ8vzplbr9ip1iodYQN2GElv7syR2K53VUjZT210AeY2e/u9shY0QKgjWwhefxw0FMGVBQ1gPgpd9O+ebQsa0UEfHLvObuY92sGhpPr22hlNwgywdkfZRy6mC4VlhF9+cwry2Fims5eACsfK3U+mxwrQvK2jDewpTayJDOVwafuRKK/A2/iCBB4xrk3StOADC5/48ezB1hY9QntcYRDuPV2QCP8gScwRvDuFF/35mJkpYBDa0KswZGipNsIxCdgDyHdDr1EddOgulOJiHNabXHxJmQ6JSoa3NF4X7+EZ5000EN7Kn4/Lj9yN+goiR90Gwfe/jfHtnhnHSPKFo2iIuIcLIr/+tIMTvlHb5SNwv4cISj2uNEOLtBpUGkhdLK/Ol1Mfgf35Rl0qpnI1c"
 }
