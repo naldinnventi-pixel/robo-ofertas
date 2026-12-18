@@ -648,7 +648,9 @@
     "shp_45867755711": 1797616850.6221302,
     "shp_22096373751": 1797617422.2848568,
     "shp_20699773493": 1797617422.2848568,
-    "shp_43050661409": 1797618024.1361728
+    "shp_43050661409": 1797618024.1361728,
+    "shp_23799171599": 1797618627.5766556,
+    "shp_58220655673": 1797618627.5766556
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -656,8 +658,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Suporte Ajustável Placa de Vídeo GPU Anti-Sag Universal 2,6cm a 12cm Suporte Ver": 432,
-    "Conjunto 2/3/5/10 Potes 370/640/640ml Vidro Hermético Mantimentos Marmita Fitnes": 433,
     "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Complet": 434,
     "Pasta Térmica Prata GD900 4,8W/MK Notebooks Computadores Videogame Placa de víde": 435,
     "Webcam Câmera Full Hd 1080p Microfone Embutido Zoom 360° Usb 2.0 Videoconferênci": 436,
@@ -955,7 +955,9 @@
     "Monitor TCL 25\" Gamer FHD QD MINI LED 300HZ HDR10 F-SYNC AJ ALTURA D-PORT 25G64": 730,
     "Kit Microfone Condensador Profissional Estúdio de Mesa para Criador Podcaster": 731,
     "Webcam Câmera Full Hd 1080p 360 Graus Videoconferência Streamcam Web Cam Entrada": 732,
-    "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade ": 733
+    "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade ": 733,
+    "Fone De Ouvido NOVO Ruído Cancelando Earbuds Bluetooth Sem Fio HiFi Stereo Com C": 734,
+    "Carregador Turbo 168w 125w 68w 50w Super Rápido USB Tipo C": 735
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -989,7 +991,7 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 12,
+    "busca_idx": 15,
     "geral_pg": 8
   },
   "tiktok": {
@@ -1042,5 +1044,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "30RKY3UC7iLvJsc/fvRi+5SZFDI4HFc9u3HDArxiQ7zHUS7+oMV70GwMznhT1hwmMFyEFVTW6rIJMv8zc3LCz7DzRqpJ4jQL9LZof5IBtFT+8SlOfUJmA6tdg+2+nChPpuEKqjKomS2GH+mbQLUPF95L8Z2DMJVGEbTehbA0TVib8q+JiWxi/z7aO9sDp+VooQ8koqGE6FsVFqk0f33hqko3yKw+hH2nBQoIqD4e9rsQeDOBipefoesBKT26Epdbdu5o7ySxYEZ8bXGLV8cGQ4EoBaFjSt9whokSH51EAcinfvlXP8PVPatjvF/c1aY0mv6dG+vdESogFQJlFWVnzc9i4bO+2ctr16QeTTzh+PCnh0C/tt5/s0KC6BVM5nhOK7+H891S7jolGCkl/8VIbCCDvKlUb0sKTDrpVd/SYmY5SlDwvw57FXAQjpbmYa7mse3FAMLKAwmOPzNfgasrVR9RrGOJXsqvkrjm1EM1vQ/HLBZmt6Mqx3SxU2bZXLJT14VHdi04YoY/KkYEDJCMSohDmtrG"
+  "cofre": "WctSPtA2nyBi5P3yZ2i54QlzYLbLHGXOIAgQAcw3+4REMXVNTHkX6arzD1XeH/IHLOAo14cwkN/NN7Qzv2TwKuvsHWlQ5k+NstyqKPVeUj6auBVamPgsmLDp2W+6XqEbzI91V0yY30a7qZQKToiNUOfjTSyogIJNmH8Lypx9ndJRBHLm7GrZnEMry4RhIxGZ1++B4oExt10eMvdXtCZE59qDrF66naK3GoO8gr+z+O1fRdJdn+nBGF2lPll4AiAwAtmmlFpP/ZdWn4t+AsxrHHQfq9fD/8oc1U0yvEd47fTZDLtbmIchutB4k+Q0pXHLzIqTE0cd/ARv8ZRlGg7fNA8fmT9M8vsrGaiO6gjSRcWtNL6XFD4hqfiemjYPlhJurOgYn/y6OuhB7AhdcpntWY+dg5dDZVrz2/97i0SwSsIMNpMNwr5CTKmTU/XEe3WWfeWQxVGtCWSc3J2f5ERnxywxSHIkFalQfuk7s/WpEJ6pCpGG8B4kvid7Az5NoM3mOrFapD+lhHuy8WvfueRSMQR1QlvZ"
 }
