@@ -616,7 +616,10 @@
     "shp_19199682322": 1797606625.525164,
     "shp_23093825328": 1797606625.525164,
     "shp_20999203046": 1797607243.2048407,
-    "shp_49912454334": 1797607243.2048407
+    "shp_49912454334": 1797607243.2048407,
+    "shp_22893111141": 1797607841.0946817,
+    "shp_23397600706": 1797607841.0946817,
+    "shp_23892379352": 1797607841.0946817
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -624,9 +627,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil": 400,
-    "Fonte Gamer Pcyes Shocker Full Modular 500w - White Ghost Cor Branco": 401,
-    "Placa De Vídeo Zotac Rtx 3050 6gb Gddr6 Twin Edge Oc": 402,
     "36 Etiquetas para Potes de Condimentos Temperos Mantimentos 3,8x3,8cm": 403,
     "Kit 100/200/300 Forro de Papel Descartável para Airfryer Antiaderente,Quadrado,A": 404,
     "Monitor Gamer Curvo 24 Ips Full Hd 180hz 1ms Freesync Hdmi Preto": 405,
@@ -923,7 +923,10 @@
     "Kit Gamer RGB Teclado Semi Mecanico Mouse RGB Mousepad LED Headphone Fone Gamer ": 698,
     "Suporte para TV Universal Fixo Smart LED LCD 4K Parede Painel 32 40 42 50 55 60 ": 699,
     "Ventilador Mondial 30cm Vsp 30 B 60hz Loi": 700,
-    "Maria 5D Wm Curl Cílios Fácil Ventilador Extensões De Atacado Volume Pré-Fabrica": 701
+    "Maria 5D Wm Curl Cílios Fácil Ventilador Extensões De Atacado Volume Pré-Fabrica": 701,
+    "Caixa De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas 100": 702,
+    "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador": 703,
+    "1/2/4 PCS Luminária Parede Solar 100 Leds Com Sensor de Movimento Jardim Externa": 704
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -957,8 +960,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 26,
-    "geral_pg": 12
+    "busca_idx": 29,
+    "geral_pg": 13
   },
   "tiktok": {
     "usados": {
@@ -1010,5 +1013,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "FAlAiKb0OC61f5GrngP7O0w7AUS6hWxht2OM6UW9SmV5Lbt+/Qng1KzTDFhDgV4vXFaYbGn2z3AKDGCOxtYUa5CigLOj6dF8VHwGBAKggygv0dBkh8YFjThchAXHv2tL0BeCaac29LrXG+Bo069XHLaqAaEGLAw3ii/kO5dMNHx6Ph+OPLHVc1Spf+8O1ILGKnUivGCZr0kn/ITe4M1SpEu0lm06S0vEqtadClAYLShVuYa1gHkNhViQuBLTyIAojpkBvKGCiXMI7jwZ05DpS9WYiQ5QFRZmvTvs81akhGH/DzhsfHo5QEKj3OMNzOHLoe4uYc4EPF/EH8FhBVfeG16to2ClzMxO37vBt+QLjwSA3axzdU4sD4Xy1sZDkxffd6e26Z5n5ETycI46FKBr3svsOR/QpKLvifDVHOZpFipeXpqKcfSCWdguO3jeTFTteb/NGqTI/3hqgvdrPXn/bsWL1zHyI5YpG9YvtfnSsj439kPsA99uHb8KXT5ISq7oxqNe0+YePaxRgHBm7/IOGZAMsE3b"
+  "cofre": "N0G6OhKMOV/5b9suK24+6Az9whb3Je2Upv6vFRk+SGIB+aD20pHdQiBQiX9GRqILH9s+Gn7kE5Iv2hgWJHlgX87hPH9I3FIu1UXAk2twqGi/QDfnOB6tv4RjfU0c6kP4Ool+KWd7aNrVEu+k1MQ6X5e2VQIEuayY09bzEPTHauPUOven0pOWCPkniMS/FYBz8yF6J/d6HlhMAtl7edoqOk+TnsEs+tCbGozSz18DaNsDc+ALVaImGM+VhDAKuFG97MK2DbmpshvA2IQ6W8TGhBpl4HMlCFYtDUMtUl6L0c6xM4KhpiCS0DLUnzlcew7EA8xe9wylfa3cb+5a4s4BMthhkRltEOuwy98JTGOc1xn0HLq/m46DmXGtcHJvcc8b7cNOPWuhe99DKQPBlaV6CJZ862tu4c76F+hZsdoskGMGQYyYOjHM2g38jP5ZhxI/obp5CdnQXq47f2W0cyfT2+H62sPp9RWFKS8KEMQGmjoqK/BZckN9qeR2uw8NiodH75LlIQJd6ZGZHw/BYEIFB7SdIApp"
 }
