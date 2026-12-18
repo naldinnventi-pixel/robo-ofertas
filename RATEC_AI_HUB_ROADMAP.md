@@ -1,0 +1,81 @@
+# RATEC AI HUB — plano de evolução
+
+Este documento descreve a evolução incremental do Robô de Ofertas. O objetivo é preservar as integrações que já funcionam e adicionar capacidades profissionais sem colocar a operação atual em risco.
+
+## Princípios
+1. **Não interromper o robô atual:** Mercado Livre, Shopee e Telegram continuam sendo a referência até que cada substituição seja testada.
+2. **Evoluir em paralelo:** todo desenvolvimento novo acontece em branch própria e entra em main somente após revisão e testes.
+3. **Publicação segura:** nenhuma rede recebe publicação automática até que credenciais, permissões, limites e fluxo de aprovação sejam validados.
+4. **Conteúdo original:** analisar padrões de desempenho (gancho, duração, ritmo, estrutura, retenção e CTA), sem copiar vídeos, roteiros, imagens ou áudio de terceiros.
+5. **Falhas recuperáveis:** tarefas com logs, tentativas controladas, idempotência e fila de erros; uma falha numa rede não deve interromper as demais.
+6. **Segredos fora do Git:** credenciais em secrets protegidos, nunca em código, CSV, artefatos ou logs.
+
+## O que já existe
+- Coleta e publicação de ofertas do Mercado Livre e Shopee.
+- Bot do Telegram, tópicos, fila de ofertas e estado persistido em JSON/CSV.
+- Geração de vídeo vertical em Python/Pillow/FFmpeg.
+- Integração TikTok Content Posting API com modo rascunho/direto e leitura de métricas.
+- Publicação de Reels via integração Meta em publicar.py.
+- whatsapp.py prepara pacotes de ofertas e envia ao Telegram para publicação manual; ainda não é um atendente conversacional WhatsApp Business.
+
+## Arquitetura-alvo incremental
+### Dados e integrações
+- Preservar inicialmente os adaptadores existentes de Mercado Livre, Shopee e Telegram.
+- Definir contratos comuns para oferta, produto, vídeo, publicação e métricas.
+- Migrar gradualmente o estado operacional de JSON/CSV para PostgreSQL/Supabase, com backup e migração reversível.
+- Guardar mídia em armazenamento de objetos (S3/R2), não em commits Git.
+
+### Inteligência editorial
+- Pontuar ofertas por desconto real, preço, comissão, qualidade da imagem, categoria, disponibilidade e repetição.
+- Criar biblioteca de formatos e roteiros configuráveis por marca/canal.
+- Gerar variações de gancho, roteiro, CTA, duração e enquadramento.
+- Analisar métricas por publicação e aprender com amostras suficientes.
+
+### Produção audiovisual
+- Manter FFmpeg como motor de renderização.
+- Evoluir de slides estáticos para cenas compostas, motion graphics, animação, legendas temporizadas, narração opcional e mixagem.
+- Usar templates versionados e parâmetros de marca.
+- Validar automaticamente proporção, duração, resolução, codec, volume e áreas seguras.
+- Permitir trilha nativa adicionada na plataforma; não incorporar música protegida sem licença.
+
+### Distribuição e analytics
+- Adaptadores independentes para Instagram, TikTok, YouTube e Telegram.
+- OAuth/token refresh, verificação de status, limites e registro de IDs de publicação.
+- Quando a API exigir aprovação ou não permitir publicação pública automática, criar rascunho e solicitar aprovação humana.
+- Consolidar visualizações, retenção quando disponível, curtidas, comentários, compartilhamentos e cliques.
+
+### Atendimento WhatsApp
+- Integração planejada pela WhatsApp Business Platform/Cloud API oficial, com webhook, catálogo verificado, janela de atendimento e templates aprovados quando aplicável.
+- Respostas consultam dados atuais; nunca inventar preço, estoque, cupom ou validade.
+- Escalonamento para atendimento humano.
+
+### Operação
+- Painel web para fila, calendário, prévias, aprovações, métricas, contas conectadas e logs.
+- Worker/fila para renderização e publicação; agendador separado da interface.
+- Ambientes de desenvolvimento, homologação e produção.
+
+## Etapas
+### Fase 0 — proteção e diagnóstico
+- Branch isolada, inventário de integrações, revisão de dados públicos, dependências e fluxos.
+- Definir testes de regressão para os fluxos atuais.
+### Fase 1 — base confiável
+- Configuração tipada, validação de ambiente, logging estruturado, erros uniformes e testes.
+- Persistência com migrações e backups.
+### Fase 2 — editor audiovisual
+- Motor de cenas e templates variados, legendas temporizadas, voz opcional, efeitos e renderização em fila.
+- Prévia e aprovação antes de habilitar postagem automática.
+### Fase 3 — inteligência de conteúdo
+- Coleta de métricas permitidas, experimentos controlados e seleção adaptativa de formatos/horários.
+### Fase 4 — distribuição multicanal
+- Homologar cada conta individualmente, começar em rascunho/teste e habilitar automação conforme permissões.
+### Fase 5 — WhatsApp e painel
+- Webhook oficial, respostas com catálogo verificado e transferência para humano; painel operacional.
+
+## Critérios mínimos para produção
+- Testes de regressão aprovados para ofertas e Telegram.
+- Nenhuma credencial em arquivos versionados ou logs.
+- Backup e restauração testados.
+- Publicação duplicada impedida por chave idempotente.
+- Falhas e tentativas visíveis.
+- Aprovação humana disponível para novos formatos e contas.
+- Cada plataforma homologada separadamente.
