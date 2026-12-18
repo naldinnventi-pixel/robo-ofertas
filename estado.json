@@ -463,7 +463,12 @@
     "Borrifador Spray de Azeite 220ml em Vidro Óleo Vinagre Shoyu Pulverizador Air Fr": 304,
     "Fone de Ouvido para Capacete DUOSEG Y10 Bluetooth 5.3 com Microfone e Redução de": 305,
     "Placa de vídeo Geforce Rtx3060 Gaming Oc 8gb Gdr6 Nnet Nx": 306,
-    "Pen Drive Tipo c/Micro OTG De Alta Velocidade 64GB 128GB 256GB 2TB USB 2.0 512GB": 307
+    "Pen Drive Tipo c/Micro OTG De Alta Velocidade 64GB 128GB 256GB 2TB USB 2.0 512GB": 307,
+    "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carr": 308,
+    "Fone Bluetooth Capacete Tora Zenkai 5.3 Voz Resistente Água 36h": 309,
+    "Cafeteira Italiana Moka Inox 600ml 12 Xícaras para Fogão Café Expresso Tradicion": 310,
+    "300 Folhas Notas Adesivas Auto-De Leitura Books Bookmarks Bloco De Papelaria Est": 311,
+    "Parafusadeira Impacto Brushless Kinetx 48vf Com 2 Baterias Amarelo 127/220v": 312
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -491,9 +496,10 @@
   },
   "tiktok": {
     "usados": {
-      "shp_19651910894": 1797544892.3958874
+      "shp_19651910894": 1797544892.3958874,
+      "shp_22794156375": 1797552094.1333709
     },
-    "busca_idx": 3,
+    "busca_idx": 6,
     "posts": [
       {
         "quando": 1797544892.3958678,
@@ -501,13 +507,21 @@
         "gancho": 0,
         "pid": "shp_19651910894",
         "titulo": "Luminária Lustre Pendente Abajur de Teto Quarto Sala Decoração Iluminação Decora"
+      },
+      {
+        "quando": 1797552089.842872,
+        "cat": "eletronicos",
+        "gancho": 3,
+        "pid": "shp_22794156375",
+        "titulo": "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carrega"
       }
     ],
     "feitos": [
-      "2026-12-17 19"
+      "2026-12-17 19",
+      "2026-12-17 21"
     ],
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "Dg2Gg7D04afvFhpt8oxMwxCMk//hvamEv+StqHYy7zht7c+Jt8ygwIFDZaF5zgUnDv+riyn3d0MfoK/iwTzoY0ci1RhOt/yneZ4D8NZEzsfUgAE9YMeWpgiN7LIziU/ExJ4CgKOJ0xczvDHjKY7fBh7mgNT4LmmzCP8jrq+MtYALuJn4f4WFf6eGbEBxUuGPLweonTlOP/mfFP7j6FmAIyH+GyJ7JjvJZp91ac5JgyRNw060iHpyllFQ+KfHIqqG7A43AcOaZ39ww3vviXZ+qSrCErgycOubqRGPLnzRyDUpCvmq7AoO5J1ul9qlSkHeZQgsnTNdN8lQIA5NLKv4r4imciW+Y6kw6auB/dTCJ8SuFi01adqYsxuEA6VjjVjIF9EZkOa6WQ5w101Agx36hzR8+rtGRqc2732094+EQ13VGM9q1NT9iMGrPi7VT2jLjK4JAtpQDKJN1ZZ1WJdNzNkcdGahYzAR23AMmzt3283f3kx8BfIQ/5QrSzWfxi5Pa+DmW1HrklPG3q4iCoboSQhmt7Z3"
+  "cofre": "WlX9qLYo/CeSmCUzQltmniNvcOBzzmGA2tpitOTwSVsVEhBK/FFjO95eBtQC90LTIuanpKoyHeDrkjYi0DFitaj5SICT2ZvZUnxX6ZrX667YoKUWiFMRI56Xt6dV0jkfj68NezObQDAjW/6+C91PWnIyk1dDox+/wp0Ca9rCBcaABy87ykoQkGw1QEJoyTSpQKWufBwotNswB2Gr64fDvZXezyEveXidtjUdUupGogehi2CcLZR6yDejLqhbB6saonI+TuzZDdvtuBSx1mLGkuU+HhTgqlwihiry62+9Ea+Cq6dlCxYnQ3AILmZ1zMG4MH64Kia6b8xoBu9aUaEeADhsePD/BJwOuLyzyoFOX4HzPnbsxyKXhaE3O949IK8MHPW5KX3CVlvmZtzTKAnvsrl2bKIw37Z/kMo1U7RxkQlzTYqnEzyrba0QtFyclV/DZy0dRGcZqBLosGiq3G1y70PKX0GqGn2VUf5aZx6xdUBYCst0ln9nU7gYxZ+Lc1y+W55dJ7ve+0saNe2+8J0Zi7yJ0FHi"
 }
