@@ -684,7 +684,9 @@
     "shp_51905027232": 1797630023.1585119,
     "shp_58254652098": 1797630622.8710856,
     "shp_22398929983": 1797631825.7524993,
-    "shp_58250941930": 1797631825.7524993
+    "shp_58250941930": 1797631825.7524993,
+    "shp_58270300105": 1797632423.37991,
+    "shp_22393850703": 1797632423.37991
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -692,8 +694,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Furadeira Parafusadeira Elétrica 26v Sem Fio 2 Baterias 35nm 3/8 10mm Com Maleta": 468,
-    "Fone De Ouvido Capacete Bluetooth Moto Comunicador Sem Fio Lançamento Com Visor ": 469,
     "Kit Setup Gamer Completo Teclado Uma Mão Mouse Gamer LED RGB Mousepad 30x90cm Hu": 470,
     "Placa De Vídeo Amd Radeon Rx 590 8gb 256bits Pcwinmax Gddr5": 471,
     "Adaptador de Tomada Ultra Resistente de Porcelana para Secador Air Fryer Benjami": 472,
@@ -991,7 +991,9 @@
     "Cortina Premium De Porta Divisão De Ambientes Decoração Sala, Quarto e Sala": 767,
     "Mouse Gamer Laser 3200dpi 1400dpi Led Rgb Usb 7 Botões Fio USB 7D Extreme 7 Core": 768,
     "Webcam Câmera Computador Full HD 1080x1920p 2MP USB Plug Play Microfone Embutido": 769,
-    "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodi": 770
+    "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodi": 770,
+    "X55 Fones De Ouvido Para Dormir Bluetooth 5.3 Sem Fio HiFi Estéreo Com Cancelame": 771,
+    "Mouse Pad Gamer Profissional Dragão Chines Japonês 70x35cm Desk Pad Speed 1856": 772
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1025,8 +1027,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 10,
-    "geral_pg": 9
+    "busca_idx": 13,
+    "geral_pg": 10
   },
   "tiktok": {
     "usados": {
@@ -1089,5 +1091,5 @@
     "expira": 1797638815.7151856,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "Rr9l6+Oavjmx3Tica7/aXN4xQgwPTb63R4gHCyPkaqAA6FTAfbzFmq78yRy7QUeHJ+S0hzGMsqCaYcqDUdFXZiG/+w5ggn/IaHUeI9VQ8ptVMV9KmUcVnib8JYSUmFFuJvq0fXmvKhPVPWsHawJFUaEaL+zjlwQoaqF5ZbuF9F+ItrFEZuY+z5ynUu9aw80OwrQ7PdniK9w6DrjD03eTsQGE7ZuBN5dQt4ToMNBi+2/VWHYw6MCuXMfTbNDVJhNxW6etf+r2QiTguQB/NoukRHb95nx0QA5FGH2gyCDBuLdfrAiasB/DGhKtIQgbEKXbZRu9dm7b3xYKx9bUCj2XqSYQu1ygGe/JiVIYh6vERWQeWeI4lZxi3OOh66qWQANHMzI3XRg8I7WdhRMRcyzAk66ueGO+hyhf4Nbf347OFAkDMr96v440XJ8AdzzAIGMK21E/ypm+sAWidLzlJ1zYaGOxn23e0/ZSLCpuVZPIJUj3ljf3ZIekNNMuVSCP4d5TLc3CkEVpALH944FdkwwRZ2OJRv2t"
+  "cofre": "Fxx7vUar29GC7Ob5PwB1ehpklp2jduFb8mTtqd17KKHn5dvsVLFmfYqxPvMne7hj3v6IF0tGEYJITkOQhpLUBjRJgukXPcxp/L8+DrtyPySyXx8nM+hplw8/ysQE6AoVOdLCv9tsivlAyYOkf99rYc8p0hlFpd5Q7W5ycfDpw2MSrasGl/vXCwwFltVrrOiBTB9ken0a9Cis4EIoKFXDdF6IxfJxi4ILE1dd7/Jpic7Z/eANJSNVIj8+Wmf+tKMXRZb4OPtXKMsWS4YPLctmVj5q+E8k7PfFtDezv08BCYudpOFGzJjf/8yxMG7bq8mWbAvO5ZAwwB4H0wxIfh8CUKywuMvznAgz53brtn9jVL+35K4WNrXIxrTdZicUPyrdmXjjzr/QdX8UHv/g9vXG0SbobnyNhxiSksmn1D2yzwhQrE1Ne8/HVL4wuYuAuP/CbKrUrTuOXZJL7W8qB1Cm9j+GqSQGPMbrle2BxUKCghoJMfMPsp5ouQF8kmBLqpGFprtnsfs5OfaV8RLAxp2izSjr/0I9"
 }
