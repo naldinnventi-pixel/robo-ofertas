@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 10
+    "vitrine_idx": 14
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -245,7 +245,12 @@
     "MLB4763469634": 1797552619.5520868,
     "shp_23218022612": 1797552619.5520868,
     "shp_23498808630": 1797552619.5520868,
-    "shp_22798224799": 1797552619.5520868
+    "shp_22798224799": 1797552619.5520868,
+    "MLB7113557154": 1797553217.525831,
+    "shp_23598220274": 1797553217.525831,
+    "shp_51665428662": 1797553217.525831,
+    "shp_20999381894": 1797553217.525831,
+    "shp_22393975400": 1797553217.525831
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -477,7 +482,12 @@
     "Luminária 80W 52CM 42CM 60W Ventilador De Teto 6 Hélices Luz Ajustável Controle ": 314,
     "BASIKE Suporte De Carregadores 3 Em 1 Sem Fio Para iPhone Mini Magnético Carrega": 315,
     "Placa de Video AMD Radeon rx 550 4gb": 316,
-    "High Quality Non-Toxic Reusable Pour Over Coffee Filter Stainless Steel Coffee T": 317
+    "High Quality Non-Toxic Reusable Pour Over Coffee Filter Stainless Steel Coffee T": 317,
+    "Ventilador 100w Turbo de Teto Silencioso Oval 6 Pás LED 3 Cores E27 Controle Fun": 318,
+    "Luminária de Mesa Abajur Cabeceira Escrivaninha LED 3 em 1 Recarregável Tipo C P": 319,
+    "Fonte Atx 2.52 650w DXFOPRO650WBFSE+ Full Modular Pfc Ativo - Duex Preto": 320,
+    "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos": 321,
+    "FADVAN 8D W Cílios Dupla Camada 4D Extensões De Forma Ventilador De Volume Macio": 322
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -501,7 +511,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 33
+    "busca_idx": 2
   },
   "tiktok": {
     "usados": {
@@ -532,5 +542,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "zjenw9tFhKIzqbCfhbXEl989JcQwuCy6N1ZlfUjp36lmukw2oJH/e3YEzd2lpT+v9LPC2hRTds1wN6ShVcTK4GdEIr/GTaiZKeOMZ3Y0nL6p4RERRqcp0o3j/ww/jgWKFll0ablR1LgTm1WbO4wZfa1lt6Dlhn6ZW+kuXfyKMjpk0aVztaqG3mT6x1kJESwprHYi07JgOeQ4hVIP8hM31dptoqVeEfZmKLD2qmnTyt7QNdWtOqSkwPdNwnaJixAe6mSqCYhFyPIbjE9lMcTAV6yWLkANzWJMwv2x/hsBJQ5Na1LRIsu4HlRop4cHSc8iWCmGp0N5YnF184KdNzXm/4wTkbiJ/3AJ2Bst6JkjQmPyaQZ8bN9xx3N34uVq47RriS0NoRBHruxUe8I7guTJpfPMiNovZL1M1KmRNiTXWsTRl9k2LqxfDbdSHGAZs3VVPUU0gYWifBA6IMManwlVgegZl9Sxu/0xUS9vS887bEZTk9Ilyrc4oWeFwNYvq8PDj3Sb3ZPkoPpLV5GLocWVw57qHBRy"
+  "cofre": "mAjXncXFc3K0/ex5Ux6uH2hpnzuTKj506he8yHx7CeK2OMBcDgeV3F2wrAEoCEC1A/UKqObIezR9MQ3bJjdLp9dNQb9c1UpbPRPjtVmCj0x9bU0cBt9XiIdJ/OfF68zVP31jz3aTGhQFlbvxuZQ66KmcIR5DWWwVsIw1duEWwrVaNru0XYrzpYYGAasVthLzoX910sXV2P4LNn5ceEC3v6rZGHmQOazvMmwfWmG0YbEYW/Zfi2XUlLyzNto+ZIG6joeeFxNj7trWLv2eIad4Ke12d+nirTE+dyT4ffOWruVt6Hzd3RPweDOLNw31TFC4pMbL7z3+bg3oahxzvuEhag50184tvhJG6GASlU12XWOqYhGP1tkao+IN6inUH25Us00J4VbrfByFMTWSmT+/KV3PbZ3iWmWsmMd/R05kSixPKcY4hXxhpbWuPTDfTi554x2Edt3o955FAieQAWubgi1qFWcWEQ/1g6e/e+5liwLwp0KaV3bR9lGAQKfZLmUsUN7TdT3JUpbf9owsybsHQ4j2B0YB"
 }
