@@ -1,1 +1,52 @@
-# robo-ofertas
+# Robô de Ofertas → RATEC AI HUB
+
+Projeto Python que reúne automação de ofertas, conteúdo promocional e integrações de publicação. A evolução para RATEC AI HUB está sendo feita em etapas, preservando os fluxos atuais.
+
+## Módulos existentes
+- Bot de ofertas para Mercado Livre/Shopee e Telegram.
+- Geração de vídeos e artes promocionais.
+- Integrações de rascunho/publicação para TikTok e Instagram, conforme configuração das contas.
+- Preparação de pacotes de ofertas para WhatsApp.
+
+Consulte [LEIA-ME.md](LEIA-ME.md) para a operação atual.
+
+## Ferramentas novas em desenvolvimento
+
+### Editor audiovisual local
+O módulo ratec_editor.py gera vídeos verticais 1080 × 1920, com quatro cenas, tipografia, movimento de zoom e trilha local opcional.
+
+    python ratec_editor.py --input oferta.json --output saida/oferta_ratec.mp4
+
+Guia: [RATEC_EDITOR.md](RATEC_EDITOR.md).
+
+### Análise editorial gratuita
+O módulo ratec_analytics.py lê as métricas TikTok existentes e gera um relatório Markdown local. É somente leitura e não faz chamadas de rede.
+
+    python ratec_analytics.py --input estado.json --output relatorios/analise_editorial.md
+
+Guia: [RATEC_ANALYTICS.md](RATEC_ANALYTICS.md).
+
+## Dependências dos módulos novos
+- Python 3.10 ou superior.
+- Pillow 10 a 12.
+- FFmpeg instalado no sistema ou imageio-ffmpeg.
+- A análise editorial usa somente a biblioteca padrão do Python.
+
+Instalação para testar o editor:
+
+    python -m pip install "Pillow>=10,<13" imageio-ffmpeg
+
+## Testes
+
+    python -m unittest discover -s tests -v
+
+O workflow RATEC Editor - testes isolados executa os testes e gera uma prévia MP4 temporária no GitHub Actions.
+
+## Segurança e custos
+- Orçamento inicial de APIs externas de IA: R$ 0,00.
+- Os módulos novos não usam APIs pagas nem publicam automaticamente.
+- Não compartilhe .env, tokens, estado.json ou backups com dados operacionais.
+- O repositório atual é público; consulte [SECURITY.md](SECURITY.md) antes de usar dados reais.
+
+## Plano de evolução
+Consulte [RATEC_AI_HUB_ROADMAP.md](RATEC_AI_HUB_ROADMAP.md).
