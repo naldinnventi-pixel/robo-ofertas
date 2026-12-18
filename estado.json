@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 14
+    "vitrine_idx": 18
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -250,7 +250,16 @@
     "shp_23598220274": 1797553217.525831,
     "shp_51665428662": 1797553217.525831,
     "shp_20999381894": 1797553217.525831,
-    "shp_22393975400": 1797553217.525831
+    "shp_22393975400": 1797553217.525831,
+    "MLB7359554438": 1797553828.5879896,
+    "MLB7734421540": 1797553828.5879896,
+    "shp_58266642553": 1797553828.5879896,
+    "shp_23199472544": 1797553828.5879896,
+    "shp_46806231294": 1797553828.5879896,
+    "shp_23497336319": 1797553828.5879896,
+    "shp_41165421078": 1797553828.5879896,
+    "shp_58268712668": 1797553828.5879896,
+    "shp_19498104885": 1797553828.5879896
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -487,7 +496,12 @@
     "Luminária de Mesa Abajur Cabeceira Escrivaninha LED 3 em 1 Recarregável Tipo C P": 319,
     "Fonte Atx 2.52 650w DXFOPRO650WBFSE+ Full Modular Pfc Ativo - Duex Preto": 320,
     "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos": 321,
-    "FADVAN 8D W Cílios Dupla Camada 4D Extensões De Forma Ventilador De Volume Macio": 322
+    "FADVAN 8D W Cílios Dupla Camada 4D Extensões De Forma Ventilador De Volume Macio": 322,
+    "Babá Eletrônica 3,5” Sem Wi-Fi Áudio Bidirecional Visão Noturna Temperatura Dete": 323,
+    "Pasta Sanfonada Com 12 Divisórias ou Pasta Prancheta Tamanho A4 Escritório Escol": 324,
+    "MousePad Grande Rosa Desk Pad Couro Gamer Office": 325,
+    "Monitor Gamer 27\\": 326,
+    "Notebook Acer 15.3\\": 327
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -511,7 +525,7 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 2
+    "busca_idx": 5
   },
   "tiktok": {
     "usados": {
@@ -542,5 +556,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "mAjXncXFc3K0/ex5Ux6uH2hpnzuTKj506he8yHx7CeK2OMBcDgeV3F2wrAEoCEC1A/UKqObIezR9MQ3bJjdLp9dNQb9c1UpbPRPjtVmCj0x9bU0cBt9XiIdJ/OfF68zVP31jz3aTGhQFlbvxuZQ66KmcIR5DWWwVsIw1duEWwrVaNru0XYrzpYYGAasVthLzoX910sXV2P4LNn5ceEC3v6rZGHmQOazvMmwfWmG0YbEYW/Zfi2XUlLyzNto+ZIG6joeeFxNj7trWLv2eIad4Ke12d+nirTE+dyT4ffOWruVt6Hzd3RPweDOLNw31TFC4pMbL7z3+bg3oahxzvuEhag50184tvhJG6GASlU12XWOqYhGP1tkao+IN6inUH25Us00J4VbrfByFMTWSmT+/KV3PbZ3iWmWsmMd/R05kSixPKcY4hXxhpbWuPTDfTi554x2Edt3o955FAieQAWubgi1qFWcWEQ/1g6e/e+5liwLwp0KaV3bR9lGAQKfZLmUsUN7TdT3JUpbf9owsybsHQ4j2B0YB"
+  "cofre": "2g+toQ2MyZ5QbPfZ+4pJqPC5kjimZiNKHHENPzEdghWxDd6HyNgSvfPhPYT1AW51wR50sMjyWc7EGE7DKazdDk8KZjm4a8BRLPkle1TQoychK8x9XHHAUNcUYyrP0fA8icVYc5645NnaGCycyCgUT0San5fAPuv738+gCyFHIk4oDTJjzsxefob+a4Bgy6VF5WpeJGpL/yuJ1WBuF7tUwX0HKGGQJCp5ul7+MWP/G5Ce/cBVDgyrJ8d+sWcrHdo04BwDbkRknOLspXjJXTZznoxAHrAjkpMfH3FuftDbU57zZbkdPJlG3+ttxiqtfmjanQ0e0yLAClbhjYSFf7v16QFeTYXpz5NS2FpPi463+Y5i7ToLZHkh8C4TNMfVqITMFlqCk/ADB68mJ4VIoRaz+ldH+hs+At2Lu+Fq3segI4ZNI2foyfiY08tchN7ukXGLeULIrPhLH6Iisdavpi36QAz1gJndqE+Dd0erAzpUMm67+dVQxipnTFwyDiK+2/ZW9IzL1NP0dTuz/5eP+ZrDbdI6C4M3"
 }
