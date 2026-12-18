@@ -657,7 +657,9 @@
     "shp_19499549872": 1797621023.373557,
     "shp_23092250306": 1797621622.6634378,
     "shp_23698029372": 1797621622.6634378,
-    "shp_23794994613": 1797621622.6634378
+    "shp_23794994613": 1797621622.6634378,
+    "shp_51608731933": 1797622224.9111865,
+    "shp_23099337262": 1797622224.9111865
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -665,8 +667,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Pc Computador Completo Intel I5 16gb Ssd 480gb Monitor 19 16 Gb": 441,
-    "Microfone Condensador Cardioide USB RGB Profissional para Games e Lives com Trip": 442,
     "Robô Aspirador VONKO S6 para Pisos Duros, com Wi-Fi e Funções de Aspirar, Varrer": 443,
     "Cadeira Gamer Ergonômica - Escritório, Casa e Universitário com Reclinação e Alt": 444,
     "Webcam Full Hd 1080p Microfone Pc Notebook Home Office": 445,
@@ -964,7 +964,9 @@
     "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inte": 739,
     "Jogo Lençol Solteiro 02 Peças Microfibra Estampas Infantis Criança Azul Rosa Ver": 740,
     "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto Pia Kitchen Rack ": 741,
-    "JOGO DE CAMA Queen 500 Fios Percal Toque Algodão + 2 Fronhas 50x70 | Cobre Leito": 742
+    "JOGO DE CAMA Queen 500 Fios Percal Toque Algodão + 2 Fronhas 50x70 | Cobre Leito": 742,
+    "Panela de Pressão 4,5L Com Visor Fechamento Interno Antiaderente MTA CORES": 743,
+    "Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100": 744
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -998,8 +1000,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 30,
-    "geral_pg": 13
+    "busca_idx": 33,
+    "geral_pg": 14
   },
   "tiktok": {
     "usados": {
@@ -1051,5 +1053,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "lTdCAnOfSmP0oyZZnrkRbxQmENFLB6fHS7OSWW6CJ44EU2SKtSLZborv0AUtklPz+Umr0YdNvJbnYF5QlFPVvq0NOM/vMJiMYXu4J2Vh/0cQ+QClx6n8XqufkTjO/JJ2Zl8lCxpoUgAToGK4appj+On+dAqG90vGga+CBFW30iAgpeP2+a79aDaYpt5oh3+fT+7TRXcgxs9PffJzQYyKrIIbbg8WB2OmOB/Fdv2pYrOomTF2UAUMet+jAznw1b1mws3LX97zr77c0SJ9doXIsRJbvwZnRiRDKqCKbjM3breBv2TpjP60O4Ndn19oZBUp2p4dl6Iu1IYunDbmoWJcrY056KXZxDauP/NNDwUf1lp2ZTDWqPeRJU2qqM4hdry6+26fgvzofkib0lK3Qzr+LNhQceL2lxlL+968eaB3ItEHr4xoh4hOsOViZTjL20jA7gCNYyjTy/UMMJ8QpvSVCsFIHrKvMAIG9CdwMk9W9FZ61uN+YEcAtAjfgHQdM3sX8OhqrKflNW9aBta6l8e7foBvoUZt"
+  "cofre": "x7tc+OC4fBM3rNDHvatNRSfKyvz9MhztLJgnroXhOBDpjSTrVr44s9xDfXaI7clBdztw5k/yx22XsUNaSLFqg6JpdzvrLUdnuYMLBH+zUCLzfPKm3WkG4u6tq4qZ2v9rBMuJGjC8xOqp5k+pcvhOKE00VXd+dIg6cTszUQb8FXlWAbX6nbWLM5hX52qQ8W748XEGuvPQloajO6HG3jeZy5YFMAMPbMnq4MIQCWzOzX1WLfzA0Kx7bl/OIxuW0LSLhZw0BfM7eH2J30TRQPy+6gS3XeV/K0a3H8p1rMLBkYlQeixYtr/W/I+yCOF/lj9wQKbSuUVYEbLw95pKMmMd16qvGS2BIoO2OrQvjWUZqYjXEUV1Bj+AbEtamA9fvOVFNrgJxRNS/hMX+xvZcacZuZ31aA4XoKWd4SXpYBzU5t14dvOGirEaabaQD7Wkz3ZuZiESpppvVy//Eekyuny9i7CjGUmS1CNl1AMaQKBOtVt3BPSyZ9Z1dyF2xE8KpIekQfsu/F3I4hurCLEG2z7Nx5YH1+RU"
 }
