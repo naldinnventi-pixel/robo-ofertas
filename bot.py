@@ -1,8 +1,8 @@
 """
 Robô de ofertas do Mercado Livre para UM grupo do Telegram com TÓPICOS.
 
-Cada categoria (placas de vídeo, processadores...) é um tópico do grupo.
-Quem entra no grupo silencia os tópicos que não quer ver.
+Cada categoria é um tópico; ofertas no grupo são silenciosas.
+Alertas privados são opt-in por categoria ou modelo de produto.
 
   - topicos.txt  : lista de categorias e o nome de cada tópico
   - ofertas.csv  : as ofertas; a coluna categoria diz o tópico
@@ -379,10 +379,9 @@ def ler_atualizacoes(estado, ofertas, topicos):
             continue
         remetente = (msg.get("from") or {}).get("id")
         dono = int(os.environ.get("TELEGRAM_DONO") or 0) or estado.get("dono")
-        if not dono:  # a primeira pessoa que falar com o robô no privado vira a dona
-            estado["dono"] = dono = remetente
-            print("Dono do robô definido:", remetente)
-        if remetente != dono:  # participante do grupo: menu de alertas no privado
+        if not dono:  # nunca promover um assinante a administrador automaticamente
+            print("Configure TELEGRAM_DONO para os comandos administrativos.")
+        if not dono or remetente != dono:  # participante do grupo: menu de alertas no privado
             assinantes.mensagem(msg, estado, topicos)
             continue
         texto = msg.get("text") or msg.get("caption") or ""
@@ -390,7 +389,7 @@ def ler_atualizacoes(estado, ofertas, topicos):
             import tiktok_api
             tg("sendMessage", {"chat_id": dono, "text": tiktok_api.comando_telegram(texto, estado)[:4000]})
             continue
-        if texto.strip().lower() in ("/alertas", "alertas", "/parar"):  # o dono também pode testar os alertas
+        if assinantes.comando_alertas(texto) or texto.strip().lower() == "alertas":  # o dono também pode testar
             assinantes.mensagem(msg, estado, topicos)
             continue
         links = RE_LINK.findall(texto)
@@ -511,9 +510,12 @@ def tg_foto(dados, jpg):
     return resp["result"]
 
 
-def enviar(o, grupo, topico):
+def enviar(o, grupo, topico, *, silencioso=None):
     texto = montar_mensagem(o)
-    base = {"chat_id": grupo, "message_thread_id": topico, "parse_mode": "HTML"}
+    if silencioso is None:
+        silencioso = topico is not None or str(grupo).startswith("-")
+    base = {"chat_id": grupo, "message_thread_id": topico, "parse_mode": "HTML",
+            "disable_notification": "true" if silencioso else "false"}
     foto = (o.get("imagem_url") or "").strip()
     if foto and os.environ.get("FOTO_REAL", "1") == "1":
         try:
@@ -625,6 +627,10 @@ def rodada(teste=False):
     if not teste:
         if ler_atualizacoes(estado, ofertas, topicos):
             salvar_ofertas(ofertas)
+        import assinantes
+        pendentes = assinantes.processar_pendentes(estado)
+        if pendentes:
+            print(f"Alertas adiados entregues: {pendentes}")
         salvar_estado(estado)
         busca_automatica(estado, ofertas, buscas)
     escolhidas = escolher(ofertas, topicos, por_rodada())
@@ -665,7 +671,7 @@ def rodada(teste=False):
             print(f"[{topicos[cat]}] enviado: {o.get('titulo')}")
             try:
                 import assinantes
-                n = assinantes.avisar(o, cat, estado)
+                n = assinantes.avisar(o, cat, estado, origem=(estado["grupo"], r.get("message_id")))
                 if n:
                     print(f"   + alerta no privado de {n} pessoa(s)")
             except Exception as e:

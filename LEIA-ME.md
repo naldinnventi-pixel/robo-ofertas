@@ -1,7 +1,7 @@
 # Robô de Ofertas Mercado Livre — grupo com Tópicos
 
 Um grupo só no Telegram, dividido em tópicos (Placas de Vídeo, Processadores, Periféricos...).
-Cada pessoa silencia os tópicos que não quer ver. O robô posta cada oferta no tópico certo.
+O robô publica as ofertas sem som no tópico correspondente. Cada pessoa pode optar por avisos no privado apenas dos interesses escolhidos.
 
 ## Arquivos
 | Arquivo | Para que serve |
@@ -42,7 +42,7 @@ Para desligar a busca: adicione `BUSCA_AUTOMATICA: "0"`.
 ⚠️ O `estado.json` guarda o acesso à API do ML: mantenha o repositório PRIVADO.
 
 ## Adicionar ofertas pelo celular (jeito fácil)
-Mande no PRIVADO do seu robô (a primeira pessoa que falar com ele vira a dona, então fale com ele logo):
+Mande no PRIVADO do seu robô (configure TELEGRAM_DONO antes; o primeiro assinante não vira administrador):
 ```
 Placa de Vídeo RTX 4060 8GB
 de 2399,90 por 1899,90
@@ -52,7 +52,17 @@ https://mercadolivre.com/sec/SEU-LINK
 ```
 Pode mandar com a FOTO do produto (a mensagem vira legenda): o post sai com a foto.
 Na próxima rodada (até 30 min) ele confirma "✅ Na fila" e posta no tópico certo.
-Para travar o dono, crie o secret `TELEGRAM_DONO` com o seu id do Telegram.
+Configure o secret `TELEGRAM_DONO` com o seu ID do Telegram para os comandos administrativos.
+
+## Alertas pessoais no Telegram
+
+- Abra o bot no privado e envie `/start`; marque categorias ou siga modelos com `/seguir RTX 4060`, `/seguir Ryzen 5 5600`, `/seguir air fryer`.
+- Para receber somente produtos específicos, deixe as categorias desmarcadas. Categorias e modelos combinam por **OU**.
+- `/meusalertas` mostra suas escolhas; `/remover RTX 4060` retira um modelo; `/silenciar` e `/som` controlam o áudio do aviso; `/parar` remove preferências e fila de avisos.
+- O grupo continua com todos os tópicos. O envio silencioso não força a configuração de notificação do aparelho; o participante pode silenciar o grupo por completo.
+- A cópia do post chega uma única vez por publicação para cada assinante correspondente. Limite do Telegram (429) adia a entrega para uma rodada futura; a fila tem validade de 48 horas e limite de 5.000 itens. Se o bot for bloqueado, a assinatura é removida. Falhas de entrega não garantem reenvio ou leitura.
+- Preferências e fila são guardadas na seção cifrada existente; não registre IDs nem termos em logs.
+- Execute `boas_vindas.py` no ambiente autorizado após integrar a mudança para atualizar a mensagem fixada.
 
 Também dá para editar o `ofertas.csv` direto.
 
