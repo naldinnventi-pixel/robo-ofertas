@@ -619,7 +619,10 @@
     "shp_49912454334": 1797607243.2048407,
     "shp_22893111141": 1797607841.0946817,
     "shp_23397600706": 1797607841.0946817,
-    "shp_23892379352": 1797607841.0946817
+    "shp_23892379352": 1797607841.0946817,
+    "shp_23998549773": 1797608421.5445104,
+    "shp_23193594761": 1797608421.5445104,
+    "shp_22198068260": 1797608421.5445104
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -627,9 +630,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "36 Etiquetas para Potes de Condimentos Temperos Mantimentos 3,8x3,8cm": 403,
-    "Kit 100/200/300 Forro de Papel Descartável para Airfryer Antiaderente,Quadrado,A": 404,
-    "Monitor Gamer Curvo 24 Ips Full Hd 180hz 1ms Freesync Hdmi Preto": 405,
     "Notebook Acer Aspire Go 15 com Processador Intel Core i5 13ª Geração 8GB de Memó": 406,
     "Placa De Vídeo Gigabyte Rtx 5060 Eagle Ice Oc 8gb Gdrr7 128b": 407,
     "Aspirador de Pó Para Casa Robô Inteligente Com Sensores Anti- queda IDALI LIFE": 408,
@@ -926,7 +926,10 @@
     "Maria 5D Wm Curl Cílios Fácil Ventilador Extensões De Atacado Volume Pré-Fabrica": 701,
     "Caixa De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas 100": 702,
     "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador": 703,
-    "1/2/4 PCS Luminária Parede Solar 100 Leds Com Sensor de Movimento Jardim Externa": 704
+    "1/2/4 PCS Luminária Parede Solar 100 Leds Com Sensor de Movimento Jardim Externa": 704,
+    "Jogo de Panelas 8 Peças Marfim decorado Antiaderente Teflon Premium 5 Camadas co": 705,
+    "Jogo Lençol Casal Padrão 3pçs Box 120 Fios Toque Aveludado": 706,
+    "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB-SE3095": 707
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -960,7 +963,7 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 29,
+    "busca_idx": 32,
     "geral_pg": 13
   },
   "tiktok": {
@@ -1013,5 +1016,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "N0G6OhKMOV/5b9suK24+6Az9whb3Je2Upv6vFRk+SGIB+aD20pHdQiBQiX9GRqILH9s+Gn7kE5Iv2hgWJHlgX87hPH9I3FIu1UXAk2twqGi/QDfnOB6tv4RjfU0c6kP4Ool+KWd7aNrVEu+k1MQ6X5e2VQIEuayY09bzEPTHauPUOven0pOWCPkniMS/FYBz8yF6J/d6HlhMAtl7edoqOk+TnsEs+tCbGozSz18DaNsDc+ALVaImGM+VhDAKuFG97MK2DbmpshvA2IQ6W8TGhBpl4HMlCFYtDUMtUl6L0c6xM4KhpiCS0DLUnzlcew7EA8xe9wylfa3cb+5a4s4BMthhkRltEOuwy98JTGOc1xn0HLq/m46DmXGtcHJvcc8b7cNOPWuhe99DKQPBlaV6CJZ862tu4c76F+hZsdoskGMGQYyYOjHM2g38jP5ZhxI/obp5CdnQXq47f2W0cyfT2+H62sPp9RWFKS8KEMQGmjoqK/BZckN9qeR2uw8NiodH75LlIQJd6ZGZHw/BYEIFB7SdIApp"
+  "cofre": "MXPEIwI9ZKe9J8zRTGi9f4ZdLrgPsq5CeKdQgwDPaVXjWANpQupAVzNTZGJOvMNgOBD4FI3lbnIQk0SHcwHsuXYqDxZPw1a/2dQVBkcZDTOHoeI27bKuGZwMUEC1X2ZSotjDHXXM1KqGWp7Nrkxl4XkyAKKlQpM+BBbpSDtVklc7O4ftOPb97qPZ8Vd2Dx8sJAhiqUrD6f1QFDSrIKFliMg0LYilRzT1OvT7BSWtDTtRPi/lw7fuQorze25tfsBdu8FYWjQRtjHwyi4eVN723JcIR9asaUBQp17yfqGrZyatWkuqKN0HvnUvCIh6gNwnH9TY/DctslnjjRd43mQX+gJNx2U72HSQCUk6PANJBEIt0KroX9tCcBRpyaX94lDt9BIVLVNpz7NyTddIqen3kltE73ljua1zAQcHY76eeHVkFIsa05lce+26O6McyevooPw3SNhojnOXFGRaaDJsCvMu9NqPdxki1veSnIYlNTLs42/9qrklpDO1U044sSXJAvh/0muPEhZCcxfzRzlBhZA/dh94"
 }
