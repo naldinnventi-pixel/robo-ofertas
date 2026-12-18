@@ -609,15 +609,15 @@
     "shp_22892686035": 1797604844.1609342,
     "shp_21297968280": 1797604844.1609342,
     "shp_23899017576": 1797605424.4538062,
-    "shp_21032420237": 1797605424.4538062
+    "shp_21032420237": 1797605424.4538062,
+    "shp_58212490237": 1797606042.4195201
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
-  "whatsapp_vaga": "2026-12-17 18",
-  "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
+  "whatsapp_vaga": "2026-12-18 12",
+  "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Amplificador de sinal Wi-Fi repetidor e roteador sem fio rede sem fio através da": 393,
     "Antena Digital Interna Amplificada HD Portátil Cabo 5 Metros Sinal TV Digital Al": 394,
     "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha": 395,
     "Placa De Vídeo Rx 580 8gb Gddr5 Com Hdmi E Display Port": 396,
@@ -916,7 +916,8 @@
     "Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth": 691,
     "Smartwatch Original X10 T900 T900 Ultra Série 9 Bússola 45mm Esportivo Fitness R": 692,
     "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh": 693,
-    "Bateria Portátil Power Bank 10.000mah e 5000mah Universal": 694
+    "Bateria Portátil Power Bank 10.000mah e 5000mah Universal": 694,
+    "SUPORTE Articulado de Parede para Tv/monitor 32\" A 55\"": 695
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -950,23 +951,25 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 17,
-    "geral_pg": 9
+    "busca_idx": 20,
+    "geral_pg": 10
   },
   "tiktok": {
     "usados": {
       "shp_19651910894": 1797544892.3958874,
       "shp_22794156375": 1797552094.1333709,
-      "shp_58267928915": 1797588170.1959507
+      "shp_58267928915": 1797588170.1959507,
+      "shp_23494413505": 1797606143.831191
     },
-    "busca_idx": 9,
+    "busca_idx": 12,
     "posts": [
       {
         "quando": 1797544892.3958678,
         "cat": "geral",
         "gancho": 0,
         "pid": "shp_19651910894",
-        "titulo": "Luminária Lustre Pendente Abajur de Teto Quarto Sala Decoração Iluminação Decora"
+        "titulo": "Luminária Lustre Pendente Abajur de Teto Quarto Sala Decoração Iluminação Decora",
+        "video_id": "7720591769246649620"
       },
       {
         "quando": 1797552089.842872,
@@ -982,15 +985,24 @@
         "pid": "shp_58267928915",
         "titulo": "TWS Fones De Ouvido Bluetooth 5.3 Sem Fio Com Controle De Toque Pro4 Para Androi",
         "publish_id": "v_inbox_file~v2.7720582264971626497"
+      },
+      {
+        "quando": 1797606142.2587965,
+        "cat": "perifericos",
+        "gancho": 1,
+        "pid": "shp_23494413505",
+        "titulo": "Microfone Gamer Condensador Podcast Alta Sensibilidade Rgb Microfones e Gravador",
+        "publish_id": "v_inbox_file~v2.7720659552018122753"
       }
     ],
     "feitos": [
       "2026-12-17 19",
       "2026-12-17 21",
-      "2026-12-18 7"
+      "2026-12-18 7",
+      "2026-12-18 12"
     ],
-    "expira": 1797595057.783051,
+    "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "Q8UDe2kicUPYxYNAkgFhCL5Im29KUBuRHY6RMxni0FTYrcAXO0JTTpjnR7BlHLCwDer6inosryB/aPkiXvOwsxLvZai2qtm6AmS4JvLQVGuZ+r284wAzWOq5vxYxbHsCXYAX1cP187DbrRnG0acxUSuu2J6Yo+UZeHK83/V48PYlhPIu4kmwVBjc13BGHT659rOTaX/IXhB6Vg3vwHZbu0hMkd7LO7kBLwzZQadZYT1OLCcvgPHQE/NFHgeFfIvL/mMQ+KdC93SoaGJ5SbCdir/otwKf24I2Z2XlGNeeoxrvjQybzWEbwihxeZ1s3hDM1bZM0oHxe4E3vpA9dk4xtafXVKYg+7bde/owmJlJSJXtwBGALj+B5o8z2Zh4LvZdN9xtTfsirnGG41qtmk/etisTRC3TG3Sd3PiNqzlmlZsfV4qawx+We1fKFIoPxdVx11jy6cP7VO799upxUlgZecx6iUT8aAA0wPDxIbDMCkzTOPAkwOZD3UVdPA0mIXEjmcOguVAuxg64zdfjHARFvsPaELO7"
+  "cofre": "SkfLMknWwbWgsrU4V+UhDYBdCvhMSLKG3OAG2V2GRCk/Ttdkq4yfEeqbxP0nQ8jAjwPtptxyCuSNApSG9gPcydeeU9URDjbR45zhkXQG5dotlQUMcKjgSPlnImdUNxBeU5wslUhVEbshPBHtm3q3d9q9xqneN4C7G/eAH4W0DUGNIGsV4AJbkhe2ddITDxtuHdl3PUgiMmRWt1BQXrV5mQLhF/2fDVjimcu7897L4km6gbZb0c7rQrPa78lFg7O0d/qQJYbiRA8rKPQPUsJVhGkJ2k3Zy8YuPoR+Q3YacxuAm46495Ui13ZkKeqSetiut581n/wIO8RzI4xlctjo3eCTzISPF+sKvG0knU7fPMJE8fQxbFE7oe7RkWbx24er3U01CWD8WTxS8fMha35h/PBVdlZENY7kRDW1T2q0pXSC8X/y0KT8LsHs00Z0Kc2hyEDUS+0e5ZAYPtHT1JA//uRRtjrbsUqidOl01rwfQeWY+3/K7nazGd+2VYbYs4i89QHskjTzRyKutS7EUeK+06gQeaAk"
 }
