@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 14
+    "vitrine_idx": 18
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -467,7 +467,13 @@
     "shp_58207663151": 1797579020.8928862,
     "shp_4887787214": 1797579020.8928862,
     "shp_58252572971": 1797579020.8928862,
-    "shp_20297921812": 1797579020.8928862
+    "shp_20297921812": 1797579020.8928862,
+    "MLB6188317774": 1797579624.645305,
+    "MLB5249123295": 1797579624.645305,
+    "shp_20399323829": 1797579624.645305,
+    "shp_19697980846": 1797579624.645305,
+    "shp_58257288693": 1797579624.645305,
+    "shp_54557028525": 1797579624.645305
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -475,11 +481,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Intercomunicador Capacete Ip65 Fone Ouvido Bluetooth 500mah": 220,
-    "Placa De Video Clanm Geforce Nvidia Gt730 4gb Ddr3 128bit Gt 730": 221,
-    "Headset Gamer 7.1 Surround Rgb Delta-f7140 Com Microfone Para Pc E Console": 222,
-    "Parafusadeira Furadeira Impacto Kinetx 48vf Brushless Maleta Amarelo 127/220v": 223,
-    "Lavadora De Alta Pressão Vonder 1400w Lav 1600 Amarelo 127 V": 224,
     "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organiz": 225,
     "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Vermelho, Preto, TGT-": 226,
     "Fone De Ouvido Bluetooth5.3 M25 TWS Sem Fio Gamer Com Tela LED Som Surround Case": 227,
@@ -774,7 +775,12 @@
     "Lavadora De Alta Pressão The Black Tools Tblv175 1750psi Potência De 1500w Com A": 534,
     "Pen Drives e OTGs USB 2.0 8GB 16GB 32GB 64GB 128GB Flash Drive Memória Portátil ": 535,
     "Fone de Ouvido Bluetooth Kimaster TWS300 TWS350 | Touch | Estojo Carregador | Or": 536,
-    "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Frit": 537
+    "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Frit": 537,
+    "Luminária LED Sobrepor Bastão Recarregável Sem Fio Suporte Magnética Touch 3 Cor": 538,
+    "Smart Watch Q11 Três em Um Original Masculino Feminino Esportivo Tela de Toque H": 539,
+    "Kit 12/24/36 Forminhas Silicone Cupcake Empadinha Air Fryer": 540,
+    "Monitor Gamer Pivot 24 Ox Órbita Ips Full Hd, 165hz, Hdmi Preto": 541,
+    "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD": 542
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -798,8 +804,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 24,
-    "geral_pg": 4
+    "busca_idx": 27,
+    "geral_pg": 5
   },
   "tiktok": {
     "usados": {
@@ -830,5 +836,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "jo9s+4zqqof6Hcv2hvym/h1LCBH3oVbixPE3HTjmtSHzAQBhwnzVwe0AORjz8yX0Z4OQcJisBouVy1sdrnNOIoZy9s8eEPUt3SkAyM+r81HaVThy/vSWIMtHPOI2AbzQBcq1nFiLEEvZGSbeCezYWYEpiKMgKWgcCM74clW/0/7QtsW5ao5PvuJEfM5pfgfujd/SIMyd3i+5bMfwqaPiv11smNaSLwSzGNLvFtFLjFK1SONb6gmTpLMHvGAM5r5BfhP0UpYtrgwAcAg89D3193LfB9gPw97o01V0sQRwB7RHiWMGLuHU1PPrpvTJCRARY3hFkuV5D+UnkHs5yyvrxF3IgmLd6VSV7SdSthqvqyGtSgDy1RpafEvRe5V2SQIIqz03ZxqZEZ0iQX2uh7V8bag25zjDbQUhbQFeY7dUihYiTs5QECRtHKNSVTdaoFpRNDBPEYW8IDU/OLzn4adQWyMdgp5N4QwLnjQQA5FJOZHwr5ZIeEWHO/GURl1Q0jMvQTWEMilJkcxG1aODm6+X4Cn7kwzE"
+  "cofre": "AsOnhZ8iazfgOrixhuN9nOInfCkTFKnVRDg8rsF0yldak04xnGiU1D2Gr3K72jTnT4NbH3RVnXo0z9GESVZP3rp/2AUHq1FyKcCnZ01seLe3eRhfhMFgZsXWZNgUKvouUI4lfPp4fkCXH5+qPNqc6f0aLMc0G5VYI3SLdcYln/zyXQIv6etYQ+xYr73T/PplL67/N86wtHIYdvwy8KWig9L4EZt0gPE6+XvW8LnF8OnXDrqyblJ6MgpAqFGDI5kuQbFBebMil+UMDQaP3diIp//GYJMSayYi67RLnjtR3TnnVbIQxbJpdihcZyNFBIQWWyWppmmomfAZh2zDHJOOdaaxpQ0z/PEHdsg+v8h3EPDA0NL9nClSTVfaniI7jFfAJZiABYPixVDHUsF7LyBK0QOXzDF0CPGj3dci5fKt4bISAQvortdWLoC95nZ1JQsM5/Ia9Nz5DIk4qRARdt0KpoUumaHxR4YnKIl6jh0eRXxFU2kcZ6iMLGe0kIhHl+K6d1E+NSlawfqpRiWA7omxb/phyEL1"
 }
