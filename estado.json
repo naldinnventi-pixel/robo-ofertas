@@ -654,7 +654,10 @@
     "shp_22299582170": 1797619221.4172473,
     "shp_27881066513": 1797619221.4172473,
     "shp_58269277076": 1797619821.288989,
-    "shp_19499549872": 1797621023.373557
+    "shp_19499549872": 1797621023.373557,
+    "shp_23092250306": 1797621622.6634378,
+    "shp_23698029372": 1797621622.6634378,
+    "shp_23794994613": 1797621622.6634378
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -662,9 +665,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Kit 10 Marmitas com Travas 900ml BPAFREE Pote Plástico Freezer Microondas Fitnes": 438,
-    "Luminária Maço de 10kUSD dólar inspirado no GTA VI Roda apoiado com LED USB pres": 439,
-    "Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto": 440,
     "Pc Computador Completo Intel I5 16gb Ssd 480gb Monitor 19 16 Gb": 441,
     "Microfone Condensador Cardioide USB RGB Profissional para Games e Lives com Trip": 442,
     "Robô Aspirador VONKO S6 para Pisos Duros, com Wi-Fi e Funções de Aspirar, Varrer": 443,
@@ -961,7 +961,10 @@
     "Mini Portátil Carregador Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning": 736,
     "Suporte Articulado de Tv e Monitor 10 até 60 Polegadas led lcd plasma": 737,
     "Suporte Universal para Roteador e Modem | Instalação sem Furos | Organizador WiF": 738,
-    "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inte": 739
+    "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inte": 739,
+    "Jogo Lençol Solteiro 02 Peças Microfibra Estampas Infantis Criança Azul Rosa Ver": 740,
+    "Escorredor Kitchen Rack Aço Inoxidável Organizador Louça Preto Pia Kitchen Rack ": 741,
+    "JOGO DE CAMA Queen 500 Fios Percal Toque Algodão + 2 Fronhas 50x70 | Cobre Leito": 742
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -995,8 +998,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 27,
-    "geral_pg": 12
+    "busca_idx": 30,
+    "geral_pg": 13
   },
   "tiktok": {
     "usados": {
@@ -1048,5 +1051,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "rRgjXrA73VZHJAgDSunV1lmnSfSeetDm+KafjPghpicOt9r0APZovVX4W1zDK+Azz3iHW9Em+zGwuVJbPEaPS4zCh+EQWGdphLKq7SzzIhv1JVl+Nu0sCOOVCwiU/60lTN/UB+8uao7LHgAgWlK8MHFBYLXQ9VCe6XCnSaz6XX7Z2Np5PF4bxIra+yIBqpF8TlysYorLLCfD4YjimDFKX5PP1Z/q6x9ENF0cp5l/3PtYFRJVtJ8OJ1pXzSgqmug+CUlwjFpIBQbKF0CqY4XPtr0E+8fd2XwENVbtNxQ3DoDjVO3qxDg/PHR/jfCn+PxAm0P7AVxhrNLwKizPdScIatA7CVZB5Z0HZzWRrvSgPNzfrH6ARpCakxXIKO5FFaUQrM6/MYHQtL1KaoXhU/87tYr5W0q3YhE5xsQzT0RXfVH8QbZDfii+o8NCC372SerLUF5adGoIcMUJSyaqMTTEjtF8zfC4Il4UokpWXJUsYfoxNsWSplWq60oyhYO/IfZlJu8QTgo9NIfqxAmcwIgT9vneLuO8"
+  "cofre": "lTdCAnOfSmP0oyZZnrkRbxQmENFLB6fHS7OSWW6CJ44EU2SKtSLZborv0AUtklPz+Umr0YdNvJbnYF5QlFPVvq0NOM/vMJiMYXu4J2Vh/0cQ+QClx6n8XqufkTjO/JJ2Zl8lCxpoUgAToGK4appj+On+dAqG90vGga+CBFW30iAgpeP2+a79aDaYpt5oh3+fT+7TRXcgxs9PffJzQYyKrIIbbg8WB2OmOB/Fdv2pYrOomTF2UAUMet+jAznw1b1mws3LX97zr77c0SJ9doXIsRJbvwZnRiRDKqCKbjM3breBv2TpjP60O4Ndn19oZBUp2p4dl6Iu1IYunDbmoWJcrY056KXZxDauP/NNDwUf1lp2ZTDWqPeRJU2qqM4hdry6+26fgvzofkib0lK3Qzr+LNhQceL2lxlL+968eaB3ItEHr4xoh4hOsOViZTjL20jA7gCNYyjTy/UMMJ8QpvSVCsFIHrKvMAIG9CdwMk9W9FZ61uN+YEcAtAjfgHQdM3sX8OhqrKflNW9aBta6l8e7foBvoUZt"
 }
