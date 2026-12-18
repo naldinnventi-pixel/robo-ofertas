@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 30
+    "vitrine_idx": 34
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -490,7 +490,14 @@
     "shp_52557307480": 1797581424.3255408,
     "shp_58263267581": 1797581424.3255408,
     "shp_58269499294": 1797581424.3255408,
-    "shp_22697314322": 1797581424.3255408
+    "shp_22697314322": 1797581424.3255408,
+    "MLB5175267011": 1797582628.4509752,
+    "MLB5034087297": 1797582628.4509752,
+    "MLB7586004260": 1797582628.4509752,
+    "shp_23698065593": 1797582628.4509752,
+    "shp_20398291119": 1797582628.4509752,
+    "shp_58201950240": 1797582628.4509752,
+    "shp_58261918789": 1797582628.4509752
   },
   "ultimo_update": 975740735,
   "avisou_grupo": true,
@@ -498,11 +505,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Processador Intel Core i7-9700 8 Núcleos 4.7GHz Integrado UHD 630": 257,
-    "Notebook 2 em 1 Positivo Duo C8128E Intel Celeron N4500 - 8GB RAM 128GB eMMC - W": 258,
-    "Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto": 259,
-    "Painel Placa Flexível Efeito Mármore 2,80x1,20m Revestimento de Parede Sala Cozi": 266,
-    "Enfeite de Natal Grinch para Porta de Entrada Placa Redonda Guirlanda Pendurador": 267,
     "Selfie Stick Tripé 1.8M/2M/1.7M, 4 Eixos 360° Rotação Anti-tremor+ Controle Blue": 268,
     "Monitor Gamer Samsung Essential S3, 24\\": 269,
     "Notebook VAIO FE16 AI PC Intel Core 5 320 (Superior ao Core i5) 16GB RAM 512GB S": 270,
@@ -797,7 +799,12 @@
     "Webcam For Business Logitech Full Hd Graphite Brio 105 Grafite": 559,
     "Kit Com 10 potes 800ml Tampa Com Trava Marmita Fitness Lavavel Freezer Microonda": 560,
     "Pen Drive de Metal USB 2.0 DataTraveler SE9 - 8GB/16GB/32GB/64GB/128GB/256GB": 561,
-    "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Ca": 562
+    "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Ca": 562,
+    "{ORIGINAL} KIT Carregador Cabo E Fonte Tipo C Lightning XR,11,12,13,14 LACRADO l": 563,
+    "Macaron Teclado Fidget Chaveiro ASMR Clicky Interruptor Mecânico Brinquedo Alívi": 564,
+    "bobina picotada sacos plásticos saquinhos para alimentos freezer microondas": 565,
+    "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 Azul 40 Br": 566,
+    "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case FLUX": 567
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -821,8 +828,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 2,
-    "geral_pg": 5
+    "busca_idx": 5,
+    "geral_pg": 6
   },
   "tiktok": {
     "usados": {
@@ -853,5 +860,5 @@
     "expira": 1797554252.030949,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "ltVEn7A6AH7y5LvxjcoGI3W+LNgbhDZwR85/hLFmD/r94ogQ4uRI+j8x/vfbTPN/AoEI22y8VHNUYZHJS0I+1TE7tb3DHbP3IzUUUNuXMwCb2jsqcwe25wdkRj6gqjZkBVnFTLqcBq6O2y0DwGIEwwoi27pA6WjfSZ/WKFRWSy8ZQLsGYeUxD68aA1q88HwtW6JPWdHwfeabP5mft9x0hvNJC2N61n/0xW7p5ElJWQV7nqfm0+sRwM1HkkAbD1XBwvmIzX6Q6CqGhVWC2td10BS4bK4v0uUfhUYdOsu8SgzYiF2wWJ0Y6gV4BaIf6A3DeYeLU7waqdTmyhzYCLdncfzsarANc86EEycywyBMbHwiJ/lhzc1wlMXkFuQbXCeMX8ejBEQPLkFeO46VFmcpij/Yw0K7wFMy6vTH6yLdsI3iJH6zkXcJHt0rtBPR+JostUyzSMhJlHBIWrgNr+XuHxCjx9A9Q4umt4N1+Oek+pQqb6r9aVdm7r03aROl2ORFNCxQuRUhQks0hs2FtLboH9eIDcIN"
+  "cofre": "NG9L6WopkgPS1yks1EN5EDJjqEaKOahoL8/uHD6zflEo2dpAUEhTlAclEvIKtVxmhtj8WgkX3VJuidQqXce6aH/LMDmkEOkNiKqDQ2eh5AfYRH6cQCLUPSZT6wRUUpv5Vj3MdAEGrtLH4QAwtFo89733bP6VF+wUqa9SDrxkD8l4M4jMUPscoMWS7JmvTTv5Sn/dCndQEM/1HZ3qEevFSUSpX6Wwb/W4nHuuHIRlcXX8xsVQ2LRfsyfWQRMlOb7aaxaDwg3PacPQQ0NWShJfPPuta/JxDNIpAqBfJNxs/8tTrn/RO+4VcMxAzx/C2NTkhYauzW3eMe76JyUDc07M/6drIlQbCVi4u1IV7vWRIvfFDaE2xbb6suOCsWd071wjz7UJnnSxK91VB98sUD6uJGiG0bACfQW/kDzj3yLMyEnqKPFolSJFhGbmWzua1MU1QguxvLOxN3pbb315EuCo9yDfd4LgwXri4gk44iXtYBmzlDcknyi9lU6SR6IZgcygwYfinvJ1l56lq0/ZUwAJehKFL9GA"
 }
