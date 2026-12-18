@@ -40,8 +40,6 @@ def valid_posts(state: dict[str, Any]) -> list[dict[str, Any]]:
             "hook": str(post.get("gancho") if post.get("gancho") is not None else "sem gancho").replace("|", "/").replace("\n", " "),
             "views": views,
             "likes": _number(post.get("likes")),
-            "comments": _number(post.get("comments")),
-            "shares": _number(post.get("shares")),
         })
     return valid
 
@@ -54,7 +52,7 @@ def _aggregate(posts: list[dict[str, Any]], field: str, min_samples: int = 3) ->
     for name, items in groups.items():
         views = [p["views"] for p in items]
         total_views = sum(views)
-        total_interactions = sum(p["likes"] + p["comments"] + p["shares"] for p in items)
+        total_interactions = sum(p["likes"] for p in items)
         result.append({
             "name": name,
             "samples": len(items),
@@ -76,7 +74,7 @@ def _hook_label(value: str) -> str:
 def analyze(state: dict[str, Any], min_samples: int = 3) -> dict[str, Any]:
     posts = valid_posts(state)
     total_views = sum(p["views"] for p in posts)
-    interactions = sum(p["likes"] + p["comments"] + p["shares"] for p in posts)
+    interactions = sum(p["likes"] for p in posts)
     categories = _aggregate(posts, "category", min_samples)
     hooks = _aggregate(posts, "hook", min_samples)
     eligible_categories = [x for x in categories if x["eligible"]]
@@ -118,10 +116,10 @@ def render_markdown(report: dict[str, Any]) -> str:
         f"- Publicações com métricas: {report['posts_analyzed']}",
         f"- Visualizações somadas: {report['total_views']:,}".replace(",", "."),
         f"- Mediana de visualizações: {report['median_views']:,.0f}".replace(",", "."),
-        f"- Engajamento observado: {report['engagement_rate']:.2%}",
+        f"- Curtidas por visualização: {report['engagement_rate']:.2%}",
         "",
         f"## Categorias (mínimo de {report['minimum_samples']} publicações)",
-        "| Categoria | Amostras | Mediana de views | Engajamento |",
+        "| Categoria | Amostras | Mediana de views | Curtidas/views |",
         "|---|---:|---:|---:|",
     ]
     for item in report["categories"]:
@@ -134,7 +132,7 @@ def render_markdown(report: dict[str, Any]) -> str:
     lines += [
         "",
         f"## Ganchos (mínimo de {report['minimum_samples']} publicações)",
-        "| Gancho (numeração a partir de 1) | Amostras | Mediana de views | Engajamento |",
+        "| Gancho (numeração a partir de 1) | Amostras | Mediana de views | Curtidas/views |",
         "|---|---:|---:|---:|",
     ]
     for item in report["hooks"]:
