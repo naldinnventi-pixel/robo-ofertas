@@ -585,7 +585,10 @@
     "shp_58258491270": 1797598223.4968717,
     "shp_17255136776": 1797598223.4968717,
     "shp_53815909753": 1797598850.1685333,
-    "shp_22092998564": 1797598850.1685333
+    "shp_22092998564": 1797598850.1685333,
+    "shp_58258835199": 1797599422.1680484,
+    "shp_23013528406": 1797599422.1680484,
+    "shp_20497679378": 1797599422.1680484
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -593,9 +596,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fideli": 369,
-    "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH": 370,
-    "HUB 4 Em 1 USB USB3.0 OTG Tipo C Adaptador Para Teclado Lenovo Macbook Mouse PC ": 371,
     "Cooktop Indução 2 Bocas Panda Plus 3500W Preto Turbo Embutir Bancada Vitrocerâmi": 372,
     "Pulseira de silicone para Smartwatch 44mm 40mm 38mm 42mm cinto de borracha smart": 373,
     "HUB 7 em 1 Tipo C USB HDTV 4K 30Hz Vídeo USB 3.0 USB 2.0 SD TF Cartão Slot Leito": 374,
@@ -892,7 +892,10 @@
     "Carregador Turbo 2 Saídas Fonte 50W 2 Entradas USB e USB-C com Cabo Lightning Ul": 667,
     "Relógio Smartwatch D20 Pro Bluetooth Coloca Foto na Tela Monitor Cardíaco Pressã": 668,
     "Suporte Universal Para TV e Monitor Fixo Parede 10 a 100 Polegadas": 669,
-    "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab": 670
+    "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab": 670,
+    "Suporte Roteador Parede Sem Furo Fita 3M Organizador WiFi Universal": 671,
+    "Kit Gamer Teclado Semi Mecânico Com Mouse 1200 DPI E Headset Microfone Fone Ouvi": 672,
+    "Creatina Monohidratada Pura Refil 500g Dark Lab - Creatina 100% Pura": 673
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -916,8 +919,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 18,
-    "geral_pg": 20
+    "busca_idx": 21,
+    "geral_pg": 1
   },
   "tiktok": {
     "usados": {
@@ -958,5 +961,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "OJ0rRPTa41ztC2jGjMZ+hpaiAh9zBb/1vwD2iYMuPYW74cvoMca+fSTqp3k1PPRzEE0q6Wuo7rBFhc6uZNE+jWNFGrlaiNXSrpXT8L6ov9ECtvV1hMsuHnuYBtj3BjFBJYAsvalt9TYvFGCmi81Vsa4EVDw57BPu0mIKL05ktsTunOurS6C3kwaaTcC2pg12/ykUUgttbXHMX91mJijoriM3d2MuD/gjr2cNZ6paqNv2ESi00jlxFI2UclcXBCYsDbZx2ld5NOh86CzEHkQKqV3ZAT53ur+p58vidOl45sYjb8jts+xtZKmAlll89JocvWWQUHSjcR01JCTmIwKDBQuZVjxqxj0L2XrHKxKGeVVVgIMobmpfcHNrX4NjmbtX0ZVxosrCGJVnBshxYBhuPu619pNDsHpwWGBZLO2/JkLO9RNsDfXYOacb/j+H6EloRkfJmS6pgL2YPC/WAQZhvAs9b7OXXtWv9coiCUfDSI1+UciDRW32q9qqrFD7EeWzNXLRfDB8NCbZ/5YSfqyUe99Z7+Xb"
+  "cofre": "RhqKvhWbCEhQVbQSxGCTU87JGiPzSidBuCOX9ZsSvHygMFKsWzQCCNLTWgrz57Z+z1feUemmX5fyP6vtMz0BAXkL1sSx+/eq1KDExkTPTEhBf2g1tITPnagIVAJPp2bxH7LN/bPmOZM1jyKDd21VTVqscgv0acJRORslmefv7rwzubV9BZbIfJCQwcuiQJZW85/P3ivWGsAIcem8aTdrubZOenzI9mzCzk4GShMZKeoE0qanO0k6RACvnJiIowCGWdle9K4wUYOq/DnLmQtE2of8nJlC9O+alyJNxyCrKF8njg8Ru8nftw9oaCaHVnEFI2W+NczwCHMsxiLmHBOrkAgEz4n0q7z75TBwd9lvy7z9i9LSB5ApYILPFRo765dbpsNf/F6fkpm+x4GuxYSqsR43W4KM92bBAqdQj0s8qtfOjzIW9qOCYtYuCGN1hUjJrCpmU6Q38VhPI72CRuPO0rxwkj8URMa/U7RaRBYWlDH9sFyyl3XuiGxoN3xyYQHznwXQTaeizemmMFlJvb4WrLGALEvC"
 }
