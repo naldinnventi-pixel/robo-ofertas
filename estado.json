@@ -610,7 +610,11 @@
     "shp_21297968280": 1797604844.1609342,
     "shp_23899017576": 1797605424.4538062,
     "shp_21032420237": 1797605424.4538062,
-    "shp_58212490237": 1797606042.4195201
+    "shp_58212490237": 1797606042.4195201,
+    "shp_58256029412": 1797606625.525164,
+    "shp_52118993857": 1797606625.525164,
+    "shp_19199682322": 1797606625.525164,
+    "shp_23093825328": 1797606625.525164
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -618,10 +622,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Antena Digital Interna Amplificada HD Portátil Cabo 5 Metros Sinal TV Digital Al": 394,
-    "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha": 395,
-    "Placa De Vídeo Rx 580 8gb Gddr5 Com Hdmi E Display Port": 396,
-    "Parafusadeira Furadeira Portátil Brushless 2 Baterias 16.8v": 397,
     "Lavadora De Alta Pressão The Black Tools Tblv150 Compacta 1500psi 1400w Cor Amar": 398,
     "Suporte TV Fixo Universal 10 A 90 Polegadas Resistente para Parede e Painel Smar": 399,
     "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil": 400,
@@ -917,7 +917,11 @@
     "Smartwatch Original X10 T900 T900 Ultra Série 9 Bússola 45mm Esportivo Fitness R": 692,
     "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh": 693,
     "Bateria Portátil Power Bank 10.000mah e 5000mah Universal": 694,
-    "SUPORTE Articulado de Parede para Tv/monitor 32\" A 55\"": 695
+    "SUPORTE Articulado de Parede para Tv/monitor 32\" A 55\"": 695,
+    "Adesivos Personalizados 4x4 cm - 1000 unidades, 500, 300 ou 200 unidades - Com s": 696,
+    "Smart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V": 697,
+    "Kit Gamer RGB Teclado Semi Mecanico Mouse RGB Mousepad LED Headphone Fone Gamer ": 698,
+    "Suporte para TV Universal Fixo Smart LED LCD 4K Parede Painel 32 40 42 50 55 60 ": 699
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -951,8 +955,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 20,
-    "geral_pg": 10
+    "busca_idx": 23,
+    "geral_pg": 11
   },
   "tiktok": {
     "usados": {
@@ -1004,5 +1008,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "SkfLMknWwbWgsrU4V+UhDYBdCvhMSLKG3OAG2V2GRCk/Ttdkq4yfEeqbxP0nQ8jAjwPtptxyCuSNApSG9gPcydeeU9URDjbR45zhkXQG5dotlQUMcKjgSPlnImdUNxBeU5wslUhVEbshPBHtm3q3d9q9xqneN4C7G/eAH4W0DUGNIGsV4AJbkhe2ddITDxtuHdl3PUgiMmRWt1BQXrV5mQLhF/2fDVjimcu7897L4km6gbZb0c7rQrPa78lFg7O0d/qQJYbiRA8rKPQPUsJVhGkJ2k3Zy8YuPoR+Q3YacxuAm46495Ui13ZkKeqSetiut581n/wIO8RzI4xlctjo3eCTzISPF+sKvG0knU7fPMJE8fQxbFE7oe7RkWbx24er3U01CWD8WTxS8fMha35h/PBVdlZENY7kRDW1T2q0pXSC8X/y0KT8LsHs00Z0Kc2hyEDUS+0e5ZAYPtHT1JA//uRRtjrbsUqidOl01rwfQeWY+3/K7nazGd+2VYbYs4i89QHskjTzRyKutS7EUeK+06gQeaAk"
+  "cofre": "mm3dUSCjXLLa/qg7P4osOvMaXTTkVWQtga3VuhbCgc+6Wb3r030EUcmvfOXXmqfximEbGZanL/1mh/SNhdLKPzV8Q0sq77LsrMyJJYGPQxxhTN6rit3mNBKr6xg4wf/uTeL3IQafjblg6C7zmdJy7esLIK1lxRj3KLy2ysFqCt3UQeH6i5CvmDtZtNe5b/DcUTe0mFxi+wLc/WBESOoQWRdrgkQUCS9t+yoET5TjAbM+k0jzZ0wgM/S0CSdoq2mhP8CcKh7bHwD41VIxDSxnztAJJT+YB4WiqP5SgTbYPzfa40LNY7mXnUVdMOXG36qhdNixOL7Ycy1L/qxZszEcTaNzp3u84sccTP4zK5T/XMtVwxm80mZzA6twuaO4gPG1YAFjQggGke+HpA3b22PxJyfbMVY1JlLpTmetfS+e1EN6LKytqEl9htFQuE/AWbUinhTSUZji5hwGTt0b4MewFUfK5ZmnbdF1Hz+2E3qylaNR3k71PCMF8piqZIqSiGvMmLH28mHVDsu7D48ceCLL9TmuAtpK"
 }
