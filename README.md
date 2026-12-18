@@ -13,7 +13,7 @@ Consulte [LEIA-ME.md](LEIA-ME.md) para a operação atual.
 ## Ferramentas novas em desenvolvimento
 
 ### Editor audiovisual local
-O módulo ratec_editor.py gera vídeos verticais 1080 × 1920, com quatro cenas, tipografia, movimento de zoom e trilha local opcional.
+O módulo ratec_editor.py gera vídeos verticais 1080 × 1920, com quatro cenas, tipografia, movimento de zoom, transições suaves e trilha local opcional.
 
     python ratec_editor.py --input oferta.json --output saida/oferta_ratec.mp4
 
