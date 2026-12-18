@@ -570,7 +570,11 @@
     "shp_58208348035": 1797595840.0860364,
     "shp_23394342239": 1797595840.0860364,
     "shp_23197677281": 1797595840.0860364,
-    "shp_58267789647": 1797595840.0860364
+    "shp_58267789647": 1797595840.0860364,
+    "shp_40826099262": 1797596422.57776,
+    "shp_23694320879": 1797596422.57776,
+    "shp_23494194002": 1797596422.57776,
+    "shp_19099682372": 1797596422.57776
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -578,10 +582,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Colete Resfriamento Memória Desktop Banco Alumínio Para DDR2 DDR3 DDR4": 354,
-    "Kit Mobilador Completo Teclado Mouse Gamer Rgb Mouse Pad Hub Tipo c Tripe": 355,
-    "Kit 5 Rodízios Rodinhas Cadeira de Escritório ou Gamer Silicone Anti-Risco e Ruí": 356,
-    "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up": 357,
     "ACASIS Estação de Conectividade com Bloco para SSD 10Gbps USB-C Magnético com Ve": 358,
     "Webcam Hd Full 1080p Com Microfone Usb Plug Play Para Pc Notebook": 359,
     "Computador Completo Intel Core I5 4570 16gb 240gb Monitor 20 240 Gb 16 Gb Placa ": 360,
@@ -877,7 +877,11 @@
     "Mouse Pad Gamer Traxen Vários Tamanhos Abstrato Base Emborracha + Porta Copo": 652,
     "Fone De Ouvido ONEX USB-C Tipo-C Com Fio Intra-Auricular Gamer, Microfone, Contr": 653,
     "Teclado Mecanico TGT Sherman V3 C1, Rainbow, ABNT2, Switch Marrom, Preto, TGT-SH": 654,
-    "Calculadora Colorida Morandi 12 Dígitos com Teclado Mecânico p/ Escola e Escritó": 655
+    "Calculadora Colorida Morandi 12 Dígitos com Teclado Mecânico p/ Escola e Escritó": 655,
+    "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F": 656,
+    "Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025": 657,
+    "Memória Kingston RAM DDR4 8GB HYPERX 3200MHz HX432C16FB3/8": 658,
+    "Dissipador Alumínio SSD M.2 NVMe NGFF + Thermalpad para PC PS5 Notebook": 659
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -901,8 +905,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 3,
-    "geral_pg": 16
+    "busca_idx": 6,
+    "geral_pg": 17
   },
   "tiktok": {
     "usados": {
@@ -943,5 +947,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "0QZRpWsYM1G0S5g1Lk7mfiw96gE1+fwx50VCpKybn3W2z0EEJfrOja8tKRgeGZI95dFccRzgCSm/PwWDBt2WXby5rAPsIaoZIRvpk8VIHrE2NKMI2kBd9P0xoRTav1zLm3NKpapn3RAE1XwcC/Bemlk5RoZgLMcBAxsC7KNfaNVU6TQ/lZSeui5S8Fsq9IHARRNc0TQcmUKKrYkztV9u8zulVHnvp6H+4zGSW5yCQLsAPleLqMkxgx/khjtXwlL79Cg5qqNGTBprOL/3v+5ACGx/fkpu43GtttUmlm7ivyhg/wpWfg9iepL5olbkkKdJA07MyeN3LdM7UEW97FrCKygjguaod1puMQiw/mZgy2AhuMEVCS5/ZoUzrIEEaFFX1Y054CvcSLJeEOZ0TWWfugnWFDwioshHQk2j3Q4/AVp9QjiaKfgypX81vdFaEiDY6OUqa46NfRahPmMVtVpRK5CDiYeNVweM6CG2YlULMKERhVdsdoaM9JOtZmq1mFEpR/aKiiLuzulOlJwfBPAtVOH7OzkD"
+  "cofre": "EvqJEwVsqU+fhdsnizYWz5G7KAyJj5484+AG9NrVwnEwZYTIt5c9kcR0BaFqikf1gr21UiD7ygVkGqcyG5poOm1Rwqeda48t/HfctMEOavLLutQ5M/oZi4FfDZDosKnCOYV77joRDeBqWAyzdU/QaUGaWwAoEbksJkP3vDs/7TRvHNT8BfXrSYo42L9P0LlhPxxhfgXsbQT521Yox+ewQ9F25IkTWqhqe24Qn2hkguY9tp8KwqsuK45dkDYRMAPanIxpiaHp64F+WDEG7PaWy4LRgm16CsPdCV2Y0EzygTGXft8mEp+nNuLGru+z9jQDPFDIcYOdYt7P1daKqQMBIvvW1rkildtt7csHMDaPWWOhg5XfF5i/cQ3Yl//9MoNlQqFK7OWEjfefXbJvKv6zfuYANgqwAvelkwFxyODkYreGwGLGbVQkMdoCsIs/yjlPhDXzAJnGz6pjh27WEc//V6kH+rnfmEFjfAV9z0oOFxCfx48MeGsfEKGt8yNnGXRSrXPR+96VUcrtKcgQeGcUcdAU4ldA"
 }
