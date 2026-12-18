@@ -577,7 +577,10 @@
     "shp_19099682372": 1797596422.57776,
     "shp_23494413505": 1797597025.025791,
     "shp_58257515643": 1797597025.025791,
-    "shp_26392930357": 1797597025.025791
+    "shp_26392930357": 1797597025.025791,
+    "shp_19253571158": 1797597624.9628859,
+    "shp_52606084679": 1797597624.9628859,
+    "shp_26095727849": 1797597624.9628859
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -585,9 +588,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde": 361,
-    "2026 Novo Watch S20 PRO Max Relógio 10 Smart Watch Homens BT Chamada Sempre Em E": 362,
-    "Robô aspirador Robot W90 varre aspira e passa pano 30w Wap cor preto": 363,
     "Air Pro 4 Tws Fone De Ouvido Sem Fio Bluetooth 5.1Mini Fones Esportivos Para And": 364,
     "Kit 3 Lâmpadas Luminária De Led Spot Sem Fio Controle Remoto Cor Branco Pilha AA": 365,
     "Monitor 19\\": 366,
@@ -884,7 +884,10 @@
     "Dissipador Alumínio SSD M.2 NVMe NGFF + Thermalpad para PC PS5 Notebook": 659,
     "Microfone Gamer Condensador Podcast Alta Sensibilidade Rgb Microfones e Gravador": 660,
     "Mochila para Homens Nova Impressão de Dentes de Boca de Tubarão para Estudantes ": 661,
-    "Webcam Computador Full HD câmera 1080x1920p Com Microfone 2MP USB Plug Play Home": 662
+    "Webcam Computador Full HD câmera 1080x1920p Com Microfone 2MP USB Plug Play Home": 662,
+    "Mini Teclado Air Mouse Controle Remoto Sem Fio 2.4GHz para Smart TV Box Android ": 663,
+    "Kit 2 Regata Top/cropped Femenina Canelada Forrada Basic Mod": 664,
+    "Mouse Pad Gamer Emborrachado Tamanho Especial 40x40cm Tema Abstrato": 665
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -908,8 +911,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 9,
-    "geral_pg": 18
+    "busca_idx": 12,
+    "geral_pg": 19
   },
   "tiktok": {
     "usados": {
@@ -950,5 +953,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "D6Ekdhgc2QPVDeSWvZjGKkk3/eC50anIhi+ca2HdMcyzJMirKcRt9Gk/7bO/fZAvD2sn6czLz552SnZ4/7u344D3y9GvrvJ9PS+fA+/WOqEAzEwXcNZoRpNyJVgWgF5XyXpzwY+K1ETMXTz21qd3CZRALoP0q/du2U6qGozMtc8pBEgWslEjwbitAZ4T2GO+J8l01SuiWS1igURHP3Pme5C+SWKn53dTLhxgWOPoULH4zJdXrKComCOoUby6EeA6Bye1CKIelITZZUWxUKtfSbmH4IUIapnubprJ1/jqdUSBj568skEl5guGjwhUZpY+EuFWmVWMzii+Hs21Yjf13sdHSSo8Ppziq8Dk8HHPx3PyetKon0V+rYN0/7B6RiNJipvJnRdhBgLCrEEizvRRqiMUyIP/nfILcf1kozTASFDXd+VJat1kbP4jdwvQMIyTla5QW2Suo/M1A5OcnKcyM358IfHyNU8FUqVFhJcD1OzuA2rcDUiaPAOZA3HJAyyWqjg52aXLVIi+SPLtORmSPhBwomWY"
+  "cofre": "dY/j8WD9XG+dmyJI8CFCUmU3nXHiW3bwJ2BGIJYDa5apfqyOopLenS8oJYDmXx/APm2UcP2TWkrLTaaxlmD6akY+tqyfWIndbgAgXqa7+GLDXMsSE8FV+mBuhhK1ZnUMlrEszSbVWdtay1HdrSwsTYAxX3tlTD1xMIgoB9gRApicJ1wMbGnUhAxN9ViqsDXBBSE1ymaCB1yNXEMDG9TuIkaAzqojqNlNZ+wMdhi8advQ4jo/Ua6rmjfwVLKpMO5yIGlivBxQydqMoyO65ltZUTrk5u1WyLIxjBOL5TihY652bud74YkOyRM9xpVgB9/iWAj4SJtHsKA8vxzfVRVTdhD8le058FBe8cpmncRbDXXoSfjD7jy9ov3UM/LZgNd2VYcvp233HXC/EkRDDN6dwQU0qr4MRH2aLus0MayiTE9OPgZBAtJJoBdjw5SqYiq0yBESXrB08wB9f/8ujbK+RJQ+er4aUzZ3ST0aZfhQrXEl1IoEN8nHCQOcxr+kYpY+ZOm0crtt1sMzK1eGL1qT++rybg9P"
 }
