@@ -66,6 +66,13 @@ def _aggregate(posts: list[dict[str, Any]], field: str, min_samples: int = 3) ->
     return sorted(result, key=lambda item: (item["eligible"], item["median_views"]), reverse=True)
 
 
+def _hook_label(value: str) -> str:
+    try:
+        return str(int(value) + 1)
+    except (TypeError, ValueError):
+        return value
+
+
 def analyze(state: dict[str, Any], min_samples: int = 3) -> dict[str, Any]:
     posts = valid_posts(state)
     total_views = sum(p["views"] for p in posts)
@@ -85,7 +92,7 @@ def analyze(state: dict[str, Any], min_samples: int = 3) -> dict[str, Any]:
     if eligible_hooks:
         best = eligible_hooks[0]
         suggestions.append(
-            f"O gancho #{best['name']} teve a maior mediana de visualizações entre os grupos com amostra suficiente."
+            f"O gancho nº {_hook_label(best['name'])} teve a maior mediana de visualizações entre os grupos com amostra suficiente."
         )
     else:
         suggestions.append("Ainda faltam amostras por gancho; evite declarar um vencedor com poucos vídeos.")
@@ -119,7 +126,7 @@ def render_markdown(report: dict[str, Any]) -> str:
     ]
     for item in report["categories"]:
         lines.append(
-            f"| {item['name']} | {item['samples']} | {item['median_views']:,.0f} | {item['engagement_rate']:.2%} |"
+            f"| {_hook_label(item['name'])} | {item['samples']} | {item['median_views']:,.0f} | {item['engagement_rate']:.2%} |"
             .replace(",", ".")
         )
     if not report["categories"]:
@@ -127,7 +134,7 @@ def render_markdown(report: dict[str, Any]) -> str:
     lines += [
         "",
         f"## Ganchos (mínimo de {report['minimum_samples']} publicações)",
-        "| Índice do gancho | Amostras | Mediana de views | Engajamento |",
+        "| Gancho (numeração a partir de 1) | Amostras | Mediana de views | Engajamento |",
         "|---|---:|---:|---:|",
     ]
     for item in report["hooks"]:
