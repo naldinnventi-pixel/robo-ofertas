@@ -554,7 +554,10 @@
     "shp_22693976865": 1797592221.3581936,
     "shp_22293667458": 1797592221.3581936,
     "shp_23194308436": 1797592823.5700116,
-    "shp_45817702405": 1797592823.5700116
+    "shp_45817702405": 1797592823.5700116,
+    "shp_50858131149": 1797593428.2157834,
+    "shp_23592875532": 1797593428.2157834,
+    "shp_20698460713": 1797593428.2157834
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -562,9 +565,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB": 338,
-    "Fone Q71 Bluetooth Sem Fio para Gamer e Esporte, Baixa Latência e Fixação Segura": 339,
-    "Notebook Positivo Vision C14 Lumina BAR Celeron 8GB RAM 128GB eMMC Windows 11 Te": 340,
     "Webcam Full Hd 1080p Microfone Pc Notebook Home Office Nova Pronta Entrega": 341,
     "Suporte para Placa de Vídeo GPU Ajustável Nvidia e Radeon Universal": 342,
     "Painel Placa Flexível Efeito Mármore 300CM×60CM Revestimento de Parede Sala Cozi": 343,
@@ -861,7 +861,10 @@
     "Suporte De TV Universal Fixo Parede LED LCD 10 a 80 Polegadas Compatível Monitor": 636,
     "Kit calças jeans masculina skinny com elastano original direto da fabrica NF": 637,
     "Papel Fotográfico Adesivo 130G A4 Glossy 20 a 100 Folhas MASTERPRINT (PAPEL ADES": 638,
-    "Luminária Gamer RGB – Monster / Call of Duty Warzone LED Setup Gamer Decoração": 639
+    "Luminária Gamer RGB – Monster / Call of Duty Warzone LED Setup Gamer Decoração": 639,
+    "Smart Tv AOC 32\" LED HD 32S5155/78G Roku Wifi HDMI Dolby Audio": 640,
+    "1/2/3 Formas de Silicone Quadrada 18x18cm Assadeira Air Fryer e Forno Forma para": 641,
+    "Coturno Masculino Bota Motociclista Motoboy Militar Cano Médio Tático": 642
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -885,8 +888,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 22,
-    "geral_pg": 14
+    "busca_idx": 25,
+    "geral_pg": 15
   },
   "tiktok": {
     "usados": {
@@ -927,5 +930,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "bEzLhL6rbmZeqiNntefKMWVAqaunNmYawR1xdFaXzlak55ARB9mHa4fXFA4UoBY6ciUnpHcQaj/rQQ26HN169t66nO62r5pSpHtnS4a3hYOHv9a+BU3CrD4a5xX852Ezlan6fRlVKytiTJ/5aVAHwQPaSPIbKfN4ICtNX3TKgHRocNscIY1Kw/3J7yZuPXczQP4l2tYwWLEoLguORtWY6s1y7uVMO6DfLO6D9zDqGxKos7AFeKqmibPKqGzIYePqlY+90KlC1ZxhZF4tBzTopwp2+UVF2YCqLccqPp9FsL+ceO8CxNUzXkDeShaWDe/TBXGJe9lDyRlWyFRtjLH97+V5kPVYQnnBNB1QChvj8OZCqzMJ4ew7/HHUf62VOPL2u+AqeONpxi3EYLE2Dc8OdIuC5QWPXjaC5JsIDjhag5W9d/bfGx6toliwkGdJA1u1w9UmDzba2vDEdvLGFbuiik1whQaJeKTkKBTkaHQGEpZKEG3Z00o0Mr0z3da/AZBA3JxI7NAZD5405YkJsvhMW59l3fZ3"
+  "cofre": "TRPmHguru6Zjfos9pFy3ByQhNXDRp2xJtz6ZIyCk1EC044GRPzhtnwH8/FDqjkOMhDvCSIde7ABEM0XBjpLmcGFV1eCk24mnVCF/tfJFo+DEVxu9TtwoRhUlQGNh06ADVqLF+vIAGRaf9N7PGAjWIOp3RV8uaawRV7xZ1frx4y45D+KwLRhNMp6YqiPDtzi8Cw27ktjswDdZinG0/Ftq7p9QDYaGLRH09wGtAk7nOi1xBcpw1SxQShPr1FAFVIQA+zykyy2TBY/eDMvvvYBf2V9p7DOiBDNwQSMNiDUyXso4N1fkAB00IFtjHphcrBuU8Fjd7A19tZbsRz48/3GpkzSqPtjmPyhAC62gq0VBisQeP073etxMVRfa+RX8Z0bwRzljSCABySiz8MuxulauLDshD/vLdVgdTzQcaxDx4tEYW4SzqmskSHGyUL9yTuSq+Kg/clm4YWhyHewKTITu8CtUfBMHXe0MexvaG8URAIxPelxU40X5ne3nRAnU0XthhTy40axCbcPsGUujc0/VBWno+mFd"
 }
