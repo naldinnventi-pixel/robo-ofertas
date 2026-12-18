@@ -10,6 +10,8 @@ on:
       - "ratec_local.py"
       - "ratec_local_check.py"
       - "ratec_desktop.py"
+      - "ratec_support*.py"
+      - "tools/build_ratec_support.ps1"
       - "tools/build_ratec_desktop.ps1"
       - "ratec_queue.py"
       - "ratec_publish.py"
@@ -33,6 +35,8 @@ on:
       - "ratec_local.py"
       - "ratec_local_check.py"
       - "ratec_desktop.py"
+      - "ratec_support*.py"
+      - "tools/build_ratec_support.ps1"
       - "tools/build_ratec_desktop.ps1"
       - "ratec_queue.py"
       - "ratec_publish.py"
@@ -62,7 +66,7 @@ jobs:
           python-version: "3.12"
       - name: Instalar dependências gratuitas
         run: |
-          python -m pip install "Pillow>=10,<13" imageio-ffmpeg
+          python -m pip install "Pillow>=10,<13" imageio-ffmpeg cryptography
           if ! command -v ffmpeg || ! command -v ffprobe; then
             sudo apt-get update && sudo apt-get install -y ffmpeg
           fi
@@ -78,7 +82,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
       - name: Verificar sintaxe
-        run: python -m py_compile ratec_editor.py ratec_batch.py ratec_verify.py ratec_queue.py ratec_publish.py ratec_hub.py ratec_local.py ratec_local_check.py ratec_desktop.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py tests/test_ratec_local.py tests/test_ratec_local_check.py tests/test_ratec_desktop.py
+        run: python -m py_compile ratec_editor.py ratec_batch.py ratec_verify.py ratec_queue.py ratec_publish.py ratec_hub.py ratec_local.py ratec_local_check.py ratec_desktop.py ratec_support.py ratec_support_kb.py ratec_support_desktop.py tests/test_ratec_support.py ratec_analytics.py tests/test_ratec_editor.py tests/test_ratec_analytics.py bot.py assinantes.py cofre.py boas_vindas.py tests/test_telegram_alertas.py tests/test_ratec_local.py tests/test_ratec_local_check.py tests/test_ratec_desktop.py
 
   windows:
     runs-on: windows-latest
@@ -91,7 +95,7 @@ jobs:
       - name: Instalar dependencias gratuitas
         shell: pwsh
         run: |
-          python -m pip install "Pillow>=10,<13" imageio-ffmpeg
+          python -m pip install "Pillow>=10,<13" imageio-ffmpeg cryptography
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           if (!(Get-Command ffmpeg -ErrorAction SilentlyContinue) -or !(Get-Command ffprobe -ErrorAction SilentlyContinue)) {
             choco install ffmpeg -y --no-progress
@@ -107,7 +111,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          foreach ($file in @("tools/setup_ratec_windows.ps1", "tools/narrar_windows.ps1", "tools/build_ratec_desktop.ps1")) {
+          foreach ($file in @("tools/setup_ratec_windows.ps1", "tools/narrar_windows.ps1", "tools/build_ratec_desktop.ps1", "tools/build_ratec_support.ps1")) {
             $tokens = $null
             $errors = $null
             [System.Management.Automation.Language.Parser]::ParseFile((Join-Path $PWD $file), [ref]$tokens, [ref]$errors) | Out-Null
