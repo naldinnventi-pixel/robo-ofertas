@@ -583,7 +583,9 @@
     "shp_26095727849": 1797597624.9628859,
     "shp_22593832914": 1797598223.4968717,
     "shp_58258491270": 1797598223.4968717,
-    "shp_17255136776": 1797598223.4968717
+    "shp_17255136776": 1797598223.4968717,
+    "shp_53815909753": 1797598850.1685333,
+    "shp_22092998564": 1797598850.1685333
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -591,8 +593,6 @@
   "whatsapp_vaga": "2026-12-17 18",
   "whatsapp_ultimo": "2026-12-17T18:02:05.938584-03:00",
   "mensagens": {
-    "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4": 367,
-    "Controle sem fio Compatível com PS3 ,Celular e Windows,Vibração Dupla": 368,
     "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fideli": 369,
     "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH": 370,
     "HUB 4 Em 1 USB USB3.0 OTG Tipo C Adaptador Para Teclado Lenovo Macbook Mouse PC ": 371,
@@ -890,7 +890,9 @@
     "Mouse Pad Gamer Emborrachado Tamanho Especial 40x40cm Tema Abstrato": 665,
     "Fones De Ouvido Bluetooth HiFi Estéreo Com Redução De Ruído ENC À Prova D'água i": 666,
     "Carregador Turbo 2 Saídas Fonte 50W 2 Entradas USB e USB-C com Cabo Lightning Ul": 667,
-    "Relógio Smartwatch D20 Pro Bluetooth Coloca Foto na Tela Monitor Cardíaco Pressã": 668
+    "Relógio Smartwatch D20 Pro Bluetooth Coloca Foto na Tela Monitor Cardíaco Pressã": 668,
+    "Suporte Universal Para TV e Monitor Fixo Parede 10 a 100 Polegadas": 669,
+    "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab": 670
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -914,8 +916,8 @@
     "https://www.mercadolivre.com.br/monitor-lg-fhd-gamer-office-com-telaips-24-1ms-mbr-144hz-nativo-freesync-hdr10-srgb-modo-leitura-flicker-safe-hdmi-black-stabilizer-dynamic-action-sync-preto-24u411b/p/MLB84721396?matt_word=samuel10santos06&matt_tool=96833758"
   ],
   "shopee": {
-    "busca_idx": 15,
-    "geral_pg": 19
+    "busca_idx": 18,
+    "geral_pg": 20
   },
   "tiktok": {
     "usados": {
@@ -956,5 +958,5 @@
     "expira": 1797595057.783051,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "NPZTc+9IwvBUWqcWgPmf636ch76ulGhPpEbNhD120N1P3dS5d2jNrYNppRg9sgTVr0A+/8XWhUntO/rMw7lsryK7JZ8lNgZbjuaNzMTNspcrU6rB6QcZj3JApJeYDwRYrquM5/z28V7lZLcRZLC0M9e9m/wcvlyX0sRd4WRqI1syQrZrva8k62q8ikxuGxYE3OCJx/AzXn5lDP0sRxyA0PQdkTSxyp6EtZ2LRZdWKuu4Zj523anvS6etvAyqR5RkVL//yvstfbi9M2CRMMP3LKQtBCGH7bAKjovOJNElEcdoAGg3fghCVLftbLTPb8b34Mzjb4s1caeK6YMM2lc1MrUyq9aVsAVgrdK63UA+ZeHEAL9galqVKJx4A+Y1dpf5UlePCQiAzO0i2AC11tlmKhiTeVQaWlSZ2i5qKEOdscsZO6eyKXJ0t3i+gStNqDNKOZ7kRDhhQTZwaiLyXhTaFtiXhEwv9OeuxV5z4qvPcEyZKoBeZRRq6i2asH27pdTGbmbd2tlRhwD8LgwyMnGUfOUZpiFB"
+  "cofre": "OJ0rRPTa41ztC2jGjMZ+hpaiAh9zBb/1vwD2iYMuPYW74cvoMca+fSTqp3k1PPRzEE0q6Wuo7rBFhc6uZNE+jWNFGrlaiNXSrpXT8L6ov9ECtvV1hMsuHnuYBtj3BjFBJYAsvalt9TYvFGCmi81Vsa4EVDw57BPu0mIKL05ktsTunOurS6C3kwaaTcC2pg12/ykUUgttbXHMX91mJijoriM3d2MuD/gjr2cNZ6paqNv2ESi00jlxFI2UclcXBCYsDbZx2ld5NOh86CzEHkQKqV3ZAT53ur+p58vidOl45sYjb8jts+xtZKmAlll89JocvWWQUHSjcR01JCTmIwKDBQuZVjxqxj0L2XrHKxKGeVVVgIMobmpfcHNrX4NjmbtX0ZVxosrCGJVnBshxYBhuPu619pNDsHpwWGBZLO2/JkLO9RNsDfXYOacb/j+H6EloRkfJmS6pgL2YPC/WAQZhvAs9b7OXXtWv9coiCUfDSI1+UciDRW32q9qqrFD7EeWzNXLRfDB8NCbZ/5YSfqyUe99Z7+Xb"
 }
