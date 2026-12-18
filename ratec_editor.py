@@ -249,21 +249,41 @@ def render_offer(data: dict[str, Any], output: str | Path, music: str | Path | N
             scene.save(png, format="PNG", optimize=True)
             _clip(ffmpeg, png, mp4, seconds, zoom)
             clips.append(mp4)
-        concat = work / "concat.txt"
-        concat.write_text("".join(f"file '{p.as_posix()}'\n" for p in clips), encoding="utf-8")
         temp_output = work / "final.mp4"
-        total = sum(item[1] for item in scenes)
-        cmd = [ffmpeg, "-y", "-hide_banner", "-loglevel", "error",
-               "-f", "concat", "-safe", "0", "-i", str(concat)]
+        transition = 0.35
+        total = sum(item[1] for item in scenes) - transition * (len(clips) - 1)
+        filters = [f"[{i}:v]settb=AVTB,setpts=PTS-STARTPTS[v{i}]" for i in range(len(clips))]
+        previous = "[v0]"
+        elapsed = scenes[0][1]
+        transition_types = ("fade", "smoothleft", "fadeblack")
+        for i in range(1, len(clips)):
+            offset = elapsed - transition
+            label = f"[x{i}]"
+            effect = transition_types[(i - 1) % len(transition_types)]
+            filters.append(
+                f"{previous}[v{i}]xfade=transition={effect}:duration={transition:.2f}:offset={offset:.2f}{label}"
+            )
+            previous = label
+            elapsed += scenes[i][1] - transition
+        filters.append(f"{previous}format=yuv420p[vout]")
+        cmd = [ffmpeg, "-y", "-hide_banner", "-loglevel", "error"]
+        for clip in clips:
+            cmd += ["-i", str(clip)]
         audio = Path(music).expanduser().resolve() if music else None
+        audio_index = len(clips)
         if audio and audio.is_file():
-            cmd += ["-stream_loop", "-1", "-i", str(audio), "-map", "0:v:0", "-map", "1:a:0",
-                    "-af", f"atrim=0:{total:.2f},afade=t=in:d=0.35,afade=t=out:st={total-1:.2f}:d=1,volume=0.72"]
+            cmd += ["-stream_loop", "-1", "-i", str(audio)]
+            filters.append(
+                f"[{audio_index}:a]atrim=0:{total:.2f},afade=t=in:d=0.35,"
+                f"afade=t=out:st={max(total-1.0, 0):.2f}:d=1,volume=0.72[aout]"
+            )
         else:
-            cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-map", "0:v:0", "-map", "1:a:0",
-                    "-af", f"atrim=0:{total:.2f}"]
-        cmd += ["-t", f"{total:.2f}", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
-                "-movflags", "+faststart", str(temp_output)]
+            cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+            filters.append(f"[{audio_index}:a]atrim=0:{total:.2f}[aout]")
+        cmd += ["-filter_complex", ";".join(filters), "-map", "[vout]", "-map", "[aout]",
+                "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+                "-r", str(FPS), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+                "-shortest", "-movflags", "+faststart", str(temp_output)]
         subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=600)
         if not temp_output.is_file() or temp_output.stat().st_size < 20_000:
             raise RuntimeError("O FFmpeg não gerou um MP4 válido.")
