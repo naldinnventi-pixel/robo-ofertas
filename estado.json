@@ -662,7 +662,8 @@
     "shp_23099337262": 1797622224.9111865,
     "shp_22997611303": 1797622822.4421983,
     "shp_23798828685": 1797622822.4421983,
-    "shp_45567883841": 1797622822.4421983
+    "shp_45567883841": 1797622822.4421983,
+    "shp_22492844651": 1797623423.2844648
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -670,7 +671,6 @@
   "whatsapp_vaga": "2026-12-18 12",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Kit 5 Rodízios Rodinhas Para Cadeira de Escritório Gamer Silicone Anti-risco Pin": 446,
     "Monitor Samsung ViewFinity S5 34” UWQHD VA LS34C500GALMZD 100Hz 5(GTG) HDMI Head": 447,
     "Fone de Ouvido Sem Fio PRO5 airpods Com Cancelamento De Ruído Bluetooth Pop-Up p": 448,
     "MousePad Grande 90x40 70x30 20x20 Desk Pad Couro Gamer Office": 449,
@@ -969,7 +969,8 @@
     "Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100": 744,
     "Teclado Mecanico Gamer TGT Sherman Compacto, Rainbow, ABNT2, Switch Azul, Preto,": 745,
     "Kit 6 Potes Com Tampa e Trava 2,2L Alto Cinza Freezer E Microondas Marmitas Fitn": 746,
-    "Caçador De Ovos De Micro-Ondas De Cavidade Dupla Reutilizável Microondas Antiade": 747
+    "Caçador De Ovos De Micro-Ondas De Cavidade Dupla Reutilizável Microondas Antiade": 747,
+    "Fones de Ouvido gamer Bluetooth Com Microfone": 748
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1003,8 +1004,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 2,
-    "geral_pg": 15
+    "busca_idx": 5,
+    "geral_pg": 16
   },
   "tiktok": {
     "usados": {
@@ -1056,5 +1057,5 @@
     "expira": 1797613037.588442,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "SjM4mmnye597p4YXgEe21aWwwEuxhgiL8kTzhOLAukhxdiV7n3YCdbeeKvMSQOX8nnqKEP1ul71g+IbPMp9D7VBy6NZP/A+znxplGGTJqQQFzBjCYzurROAf5K2amGO1srca5rAAOZMoo4FVJq9CjaNO28ZQFWAx8XEFPbpg0Nv8zHQsVpM1YGPb4L2M94HDVh1mXgZBJUEuoAKoj7d4HxxEPpKJhBKck77/zzD1FfBCg8QjHr/SFhS77oQYRXzklh7L8+Y6vTa/nqxbsHrLhDc5zqOshtC9mj3N1CSiigY2mkrdk2aNMmNttkBGnIQJ4xc8ej9STZjSNM4ta/At3IeubVJP3qtYIWcUINC+TBGGR7hVAi80nRxI3OboTfZM+MLms7C4nEuV7sdaCCyiG03k+NKUQ1U+141c9megdyJ5FcHwSHbhN/3r0nyta26H9KyMgQ4IDfWCScDvVZkmpFbGq9r9FoxFRo5P7Iq9gitloX8OrfT3fbCC7VGSjxWnsfpRzqH20cmVy6FAFAOaajNqUQCP"
+  "cofre": "3EvYTxNrC8mi4irTUfp4gbsA3khUf4uAMS11IU9V2zY9HPNvpcYvAY0zRfcsxIgPmUQVYOR4M3LShes0t6cBjB9HMlnj7Es16FoOJn90gEWeYEI2ymO6P+1bsabizl09Vqj9/458D91wgxarI33J0UzHvKw9o4AGO4Y3+9mA6G0rL86zm/JsfpYzlfQbgK3Z1hXH2mTlTwF7wY4v5cVg4jTSr6oltrZ8G0uG3h9r5b4dMKfVokYcsb8cEBXieQOf1udID/KRnxnm4GFADCHYhOJHLkhrWvUV6u9lu5Wt9+r/kSa2itpu5nBaT3wUEGwht24I7RYg96QMJHSsuBQhpj68QWIEjTSFiv5XJnye7sLXQYJKf3dkwbS0g3ysBPz0zfkT6YxwvhEVFUJWOSS5VMpcG8V4Fe/tLlyG2z19GFb9v64Gjs40Y2l0dl/Biv98cpHucsNSP7eOIpX/MOxABU3FRZrKWq3g48/NLLTEwYEvUm9+8HKvpM4+4SGGY+UnfTb/mFPJ5n3yXfMAM6D6M7aFEjC1"
 }
