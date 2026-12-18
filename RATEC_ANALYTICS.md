@@ -5,7 +5,7 @@ O módulo ratec_analytics.py lê as métricas já registradas em estado.json e g
 ## O que analisa
 - Visualizações totais e mediana por publicação.
 - Categorias e índices de ganchos com quantidade de amostras.
-- Taxa observada de interações (curtidas, comentários e compartilhamentos) por visualização.
+- Taxa observada de curtidas por visualização, pois são as métricas de interação efetivamente armazenadas pelo fluxo atual.
 - Sugestões cautelosas apenas quando existe amostra mínima configurável.
 
 ## Segurança
@@ -26,4 +26,4 @@ Exigir pelo menos cinco publicações por grupo:
 
     python ratec_analytics.py --input estado.json --min-samples 5
 
-O relatório é descritivo. Visualizações não são vendas, cliques ou comissões. Não trate amostras pequenas como prova de que um formato é melhor.
+O relatório é descritivo. Visualizações e curtidas não são vendas, cliques ou comissões. Comentários e compartilhamentos não entram no cálculo porque o fluxo atual não os armazena. Não trate amostras pequenas como prova de que um formato é melhor.
