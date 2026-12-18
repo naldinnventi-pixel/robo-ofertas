@@ -71,6 +71,32 @@ Este documento descreve a evolução incremental do Robô de Ofertas. O objetivo
 ### Fase 5 — WhatsApp e painel
 - Webhook oficial, respostas com catálogo verificado e transferência para humano; painel operacional.
 
+
+## Política financeira inicial — orçamento zero
+O orçamento inicial autorizado para serviços externos de IA é **R$ 0,00 por mês**. A referência anterior de “até R$ 50” foi substituída por esta política.
+
+### Regras obrigatórias
+- Não contratar, ativar ou consumir APIs pagas de IA no MVP.
+- Não cadastrar cartão, habilitar cobrança automática ou iniciar teste que possa virar assinatura sem autorização explícita.
+- Serviços com camada gratuita só podem ser usados se não exigirem compromisso financeiro; respeitar cotas e limites gratuitos.
+- Implementar controle de custos com padrão `0`: chamadas pagas bloqueadas por configuração, sem fallback silencioso para serviço pago.
+- Se uma funcionalidade depender de serviço pago, ela deve ficar desativada e explicar o motivo; nunca gerar cobrança para concluir uma tarefa.
+- Qualquer futura mudança de orçamento exige aprovação explícita do responsável antes de habilitar o serviço.
+
+### Estratégia do MVP sem custos de IA
+- Aproveitar o Python, Pillow e FFmpeg já presentes no projeto para edição, composição, legendas, animações, efeitos e renderização local. FFmpeg oferece filtros e processamento de áudio/vídeo documentados oficialmente: https://ffmpeg.org/ffmpeg.html
+- Começar a inteligência editorial com regras, templates, pontuação heurística, testes A/B simples e métricas das próprias publicações, sem depender de chamadas a LLM.
+- Usar recursos locais/gratuitos apenas após validar requisitos de hardware, licença, privacidade e custo operacional.
+- Priorizar ferramentas oficiais e limites gratuitos das plataformas; separar custos de IA de eventuais custos de infraestrutura ou serviços de publicação.
+- Medir resultados e reinvestir somente depois que houver receita, com orçamento aprovado e teto mensal configurável.
+
+### Critério para liberar IA paga no futuro
+1. Demonstrar qual resultado concreto o serviço pago melhora.
+2. Estimar custo por vídeo, publicação e mês antes da ativação.
+3. Definir teto mensal e bloqueio automático ao atingir o limite.
+4. Obter aprovação explícita antes de inserir credenciais ou habilitar cobranças.
+
+
 ## Critérios mínimos para produção
 - Testes de regressão aprovados para ofertas e Telegram.
 - Nenhuma credencial em arquivos versionados ou logs.
