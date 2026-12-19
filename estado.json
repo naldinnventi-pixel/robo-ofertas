@@ -1150,8 +1150,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 1,
-    "geral_pg": 2
+    "busca_idx": 4,
+    "geral_pg": 3
   },
   "tiktok": {
     "usados": {
@@ -1246,5 +1246,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "g4htdtNfgIoe0bQO2O+xskMaUx96FmEvwVQUOegjsBulVeKjkFSMiLK/N9wdz25leIeOK+kOOHO4Z0npp+i/Dr0Wy1qoaW/ugwQLAdfm2C2D75mh94gKhpzZSSnuZ/hLeFen38LdUVwkdFdJtkgck5SjcPfu1bE/xnQHJg46a0WeaDAo79ALmJvWiWEGYgDby9tR8lAjJMS1ARmZ5goQi/AR6sIncAAOIdXbes5tD/QjjpPV266hC/ZwtZEeCPgC2wOFdYwNH/5cf3UQTgckEX/Yqgeco+4BjK5t7ZKo55BgpOUOoYlgGPuGgnEKgoBw2w/RHyNCsxgmeb4672ngqwq6VvR5L7fxX8UNCJz3dYRbkLkfzC5uqq7WJT5yuMulUzOUZb2M9v2SX5S9wX/eLGfuLuD2tW3flOQxZB+/+qrSLgCAr2qrfIdn/nIjsLxJqZ0xZ9n4TU0J8flirwgBaIQfzW/0s4ok3hF9mVUYS6UedfCgv+LQzfb+qTAQyLyIwAXQBWJyetpbuBAFgmCuhCu1tbAI"
+  "cofre": "R1L6b68T1G4dvbeNNaa4pi3z4QSHLl62ecgs22S/bM6d90BU69tQpvCQMwj3H5qDn6zjd02G5KVSsa1ngZuPyExQ8jCNfj+RUTRt0d0LhpbTvU7nG5wbsOx9hflTGsd2gGDK/nqKjhN2yDobRJv/+6XavxM/m7pO/VQ5NNbqCYIeedKHINWa1cIUafuo3ZNSR1gPDDgApQzLGoITqrGg/oEoPNZLKEoUtPXxejDxxoiXyuHLxd8Thmv6+43jk9ZBmnmB6j+ACnJWz0Rtp6de9U3tP2UoM4/VEWm+LUHHF6mH7+aym0gpjtEDs+Wkg4u6zKesNvQ+uCOQC6/DTPL+KTPizGK/q5G1/6lbJCkGFoCl7f8dP0icmALsAff8GVOPCdc2Yry8Ry7fxsol9DCZ26LsoacCktNFOPT0cIXdP0Bq6IC1Uo/C1LMg059S1K4XJTxnWBKnA+GV4o79GjT+Xeu9iiKEw5OHUNOExgpsRxlMXAHRVMIJl6OY6rexNLt0hYahW5aXbW+wSPrsXew5MQNarIcq"
 }
