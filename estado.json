@@ -795,7 +795,9 @@
     "MLB5561915277": 1797703247.4224486,
     "MLB5692432081": 1797705026.545583,
     "MLB5042031983": 1797705026.545583,
-    "MLB8131863758": 1797706225.4211688
+    "MLB8131863758": 1797706225.4211688,
+    "MLB4878871089": 1797706830.2026076,
+    "MLB5425801181": 1797706830.2026076
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -803,8 +805,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Novo Smartwatch Relógio Inteligente Assistente De Voz Bluetooth Chamada À Prova ": 585,
-    "Placa De Vídeo Gigabyte Rtx 5060 Windforce Max Oc 8gb Gddr7": 586,
     "Frigideira Eletrica Antiaderente Chapa Assadeira Grill Multifuncional 600W 110v ": 587,
     "Parafusadeira Furadeira A Bateria 12v Bivolt Com Acessórios Amarelo 127/220v": 588,
     "Mousepad Gamer p/ PC Diversos Tamanhos Estampas ALEATORIAS": 589,
@@ -1102,7 +1102,9 @@
     "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto": 887,
     "Parafusadeira Furadeira Impacto 48v 2 Baterias E Acessórios 127/220v": 888,
     "Teclado Mecânico Gamer 60% Led Rgb Switch Blue Anti Ghosting Preto Português Bra": 889,
-    "Carregador Motorola Turbo Power 30w Original Para Moto G34 Cinza-escuro": 891
+    "Carregador Motorola Turbo Power 30w Original Para Moto G34 Cinza-escuro": 891,
+    "Carregador Portátil Power Bank 20000mah Turbo Beexcellent Preto": 892,
+    "Furadeira 48v Com 2 Baterias E Mandril Sem Chave Laranja 127/220v": 893
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1146,8 +1148,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 8,
-    "geral_pg": 13
+    "busca_idx": 11,
+    "geral_pg": 14
   },
   "tiktok": {
     "usados": {
@@ -1242,5 +1244,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "OVeERBctkbUeGAq6Ue7sDoSHmaEK2h8jcECQi7Rzz9T5pQ6ptOo2Bd/BNEfFM/o1nui7Xxn3ujAGGJnzmaaZVn4tZosrTPz7mgUiqZ0pyQibA72NbwX8cy6zCChqUyg+3cdd2+9mnUw+xZUygSWNgNvi0nhD2KLMU7CDNLXnB8xBJxn+4SYHjkKjbw81hL01zL1rS+6jyv7JKyxadhDJzyWHmYeW9QL/AxIIzoyGWPEFORz6OKi8re+tlUWKT7DM01cAJl9FrJqDje3q4TKRCYQLjQwqZmvYHbvts7twBQQTIGKODHDodvy8DHkuX9DegfOdTwxIzUHUajA2fL0aoTp4TOdIPKrFg49Hd0F/f8CXokK6vaYeQgcTd0v7oy4KLXc0BtTWE3d2PtYIWZeUXDyBUjaD2vajQEV/ROYS2SgB+ojy3hRd71Q/eVrQr06FIfBI0FeSTSvHkv8deX32Ck881ajjj6Zro+rcFvy4GDDpm7xdo6+TTOxTLyj3jVoB0k4xQmloWRHQkf17oMTZ1kI93SYv"
+  "cofre": "nYIyGlUVnB1bmcoqAdzc9VEbOkaEwNsowT0LHDfXzawUYg6iXxAHolwtsYy5xR0glcHXoVhMZmtUPfKkpyMGjLMfWxfaa89uagVA4gyFHSggecSrdr8aeKFdGuXoWXu/dKh7e+GtBsuxFF93QpIQNtRL3XEPU5WnpJ4aNaHKQArjBCcALRRMcCmi/AMmLKz+tcEtwpVEIaN6Me6Im3aegimW2G8YNrabCj3328Isvc+sWwc1QHShNC8kovF8KpESM920Vnms2sc2KxDBvsyTkk8bes9xQH+BpPc6OhnSEoTDyq+YZnBKqAzAI0vw6/5nxJU+j8DNdCRd0EW7sXOBUFyWW0JRz3sORD6zGyRYkLyUpAcaB5vqusWJGxy4+3bfb1/UIF2SChIXW9TB+Rtau3xHsU8ufunQNVa8ICkbYjhcQELDqhZXo6u44pomNSZUNrxRVQEdC/zrT1APTPqYd5uI7J+6LEENRk32UFnUMPWG1UNNRu0DhK1NuvuiQoZJT48mtsC5EgOgkaSnqGaLY0x3yMEv"
 }
