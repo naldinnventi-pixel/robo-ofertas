@@ -699,7 +699,8 @@
     "shp_21197619864": 1797639022.1009324,
     "shp_58212806016": 1797639022.1009324,
     "shp_22698825515": 1797639022.1009324,
-    "shp_22192883552": 1797639022.1009324
+    "shp_22192883552": 1797639022.1009324,
+    "shp_23798855636": 1797639620.2707393
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -707,8 +708,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "PenDrive Tipo-c/Micro OTG 64GB/128GB/256GB/512GB/1TB/2TB USB2.0 Pen Drive 16GB/8": 483,
-    "Ventilador de Teto com Luz para Pequenos Espaços Controle Remoto Instalação Fáci": 484,
     "Notebook Positivo Vision C15M Intel Celeron N4500 Windows 11 Home 4GB RAM 128GB ": 485,
     "Fonte MSI MAG A650GN II 650W 80 Plus Gold ATX 3.1": 486,
     "Pen Drive De Alta Velocidade De Metal À Prova D'água , 2TB , 64GB , 128GB , 256G": 487,
@@ -1006,7 +1005,9 @@
     "Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto": 782,
     "Cadeira Gamer Preta Ergonômica Reclinável Confortável Com Rodinha": 783,
     "Controle joystick sem fio Playstation Dualshock PS4": 784,
-    "Luminária De Led Sobrepor Bastão Recarregável Sem Fio Com Suporte Magnético E To": 785
+    "Luminária De Led Sobrepor Bastão Recarregável Sem Fio Com Suporte Magnético E To": 785,
+    "Garrafa 1700, 900ml Térmica Prática Versátil Aço Inoxidável Com Alça Transporte ": 786,
+    "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo H": 787
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1040,8 +1041,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 12,
-    "geral_pg": 1
+    "busca_idx": 15,
+    "geral_pg": 2
   },
   "tiktok": {
     "usados": {
@@ -1114,5 +1115,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "OUY0HVoaBz9DSbyg+Oa5zO9/Dbpk96RrEBwjnyfg2c1zTJxctWZWFkECpMberMLCNazoCatHGawoaOSEo01M8TxPbkdQv+812HkyzWM1OWL6JzUZOVVsvs6VtBAXhVdsvUE/WIGaGiKuDZBqdP6vxWaMClvcxfvS/+r+mZaMX7ETW9yUIwHgiL4IcaJPwmhpff2iIoJNI/WjwEH2DBdG6HUf9CbPYW8r4po255SrWDHvtru7OSzGBe2bBApl3hxompUlY6J2mOwOk2zqDvrtMQBECWaLaVlLrMql9bLuquDq0qBqvb6F4OWy2oB3hkh9h0V3vNNp9lcr/firPG1EnHYXwMtuDhypXkN2iy1Ie10sws+UJAZD59Xn10kOcUQ7D27kEPZ/F6vAgBt4zFMW2AZKVwqVRaACZi1RyUW0rE+CcrXhJcpOmDkjrP44L8BJMGh2+fZIt9/kEKhA7528fNnm9P+BAHdYF8bmzuSYydh8myJ4aIRjSYq+JU2Snq9u1jqAnQM2cb5yP/HcwmO4Pns0vHV1"
+  "cofre": "04+dVPiQDQK+G0sztMWL7/pktrniZohXB/7rq5iOEr7BwYjOiHnznaWgd46fmo7w3/tIuswGTiMGr9b5avHv0VQ+E7RkjLdh9aCy/RcIDB52EJtaHz+YQPPDFqzcHGiaoebOiQoUJ42LcQV+gVS4Q9S/4CbvtWO4Oahx+64ZFdLjR1M5V2XQpIrhALyP/pewN08V86EdRCGgUsCX00r39rKRjcRvZUTTvQ5rjjTSlJwLDvYqlMPm8rFxvPk8m1E5aWu/HF1F640QLPB8G/HQtm35p0oYtU0EFs99G516xaK+uyC8aC9Qw5Tnvlqbhi+CF/bFy59hQ8JJEh+dhT1gYEitv5qAbQIlStjqSxz7LbEjFI70FreIHd88KzJipfjXVbR6cXuQUx6io8RrlD6zohLqAeNEw8wL9JeKI79keW6lxXo2pByF5G3clOBm1e4pqzqYShDj4zTwx70AYGa1TT7uunv/2GvRisrF1gskS4sKGFHSVKPG588JW5B5ak7Sa5vtBMZsIT+nnzYxSoMwOgDbIhpY"
 }
