@@ -751,7 +751,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Kit Mobilador Completo Hub Tipo C Mouse Gamer Teclado Uma Mão Mouse Pad Tripe": 528,
     "Furadeira De Impacto 3/8 Profissional 2 Baterias 21v Bivolt Amarelo 127/220v": 529,
     "Carregador Power Bank 20000mah Portátil de celular Universal Saida 4 Cabos": 530,
     "Suporte de Babá Eletrônica Para Berço Universal Ajustável Flexível Monitor Bebê": 531,
@@ -1050,7 +1049,8 @@
     "Smart TV AOC 50\" DLED 4K UHD Roku TV - 50U7066/78G": 829,
     "Motorola Carregador Original Turbo Power 68W USB-C Tipo-C Super Carregamento Ráp": 831,
     "Suporte Tv Fixo Parede Universal Tv Monitor 14 A 55 Polegadas Smart Suporta Ate ": 832,
-    "KIT 2 Luz Noturna com Sensor Movimento LED Lâmpada Magnética Recarregável-Parede": 833
+    "KIT 2 Luz Noturna com Sensor Movimento LED Lâmpada Magnética Recarregável-Parede": 833,
+    "Projetor Portátil 4K HY-103 Smart Android WI-FI Hd 1080p Espelhamento Celular": 834
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1094,8 +1094,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 7,
-    "geral_pg": 10
+    "busca_idx": 10,
+    "geral_pg": 11
   },
   "tiktok": {
     "usados": {
@@ -1190,5 +1190,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "XcU3cYpGeCT6Fz25RwH50k42mO7WEmh3OBrPv49pUUEd58BJ0bgYDlK0s/okIJRRugzQmjFGLy5vQ9Yx0ZUKP48Nso7qW1wYFsNZJiU4Z/ogw3nMNVvYT633+QoicRR72xnIGp16XO3oTHorwCvtJfi3CZx991pHlkD8y1ZyB/gyWGMjLh4303sXu7ELnZhYZIakcixe9DOVUmrqhWQjlpaEW2UZgeVDLmHCzQaSRWPhE/8ThWv7yu6oS1pSGUQEQnRNqr+VaDW5eqVqvUFTYfZUXaLSlv+7iVKzUXtfwANTVD6Yt99dzGjbmVoYSger5g+4OPQ0RrxsbIqZwPdDKXkedNiWGrvXd67qCuhNLqOF3cSYI9hu/I2fYAfJMxaBcIJz6PZirSqyuEHye2m+4bGOA96x1PHuaaaCe2fK3w+DwL56s3dKLjTQW/xOOq8wor/bELKwi2noSA6dga9QBW3SgHr4XjeUI/QPeYzj+0rdbaFhJg1PFY3RSZseH4b4JbFSZqxakOXl0jpjD0KG3+tprRny"
+  "cofre": "z//LVDCPgCyZGuc0z887PrukXJJyO0qY/G6P3Di1/01Sew/GNZGTtthvugh7/tBi9gb7M58uA0zTjpSGlBhiU/jQjkZwKE1R+zYdOTin6gduBm2QneMie5bnnHPmFzIfA7RSeulwZZUwxeGPUiLcTlPrAVha3yIcTPtgR1J+jgKbWRiYNISLIWw4ywSZw0YGCmaY9zdshBJ78CavIQTQX9xAtu3s3P+9X5mFrBKCur9DBhQme4yjyxr4I8TDcHf4aRjbTvyBavo2kOXQv2aCld3NG17csSE7ZI6jEldg4HHGvXzLo7YzNtgOz0TKyGvOdMyOqsLsxsbx460kpQdzA9FUpYjM4I3EPMDphzWXzViRPjSbRF2f7H0P2l8ZW/+w+KOv5sJ89bBFbvS1lyoC8ipRZmX15PkKSwAHDnlcpPa/nua3Nk8L7r/wsc+G0qTaX086Pp9cOGq6kV/6+Zz0MBeDgWmreqI42CNT9bCjAEOaWoW9uqFgYyI5MNJmU2+do3x6wZFhQP3d6pHY1JytnH2wIY7J"
 }
