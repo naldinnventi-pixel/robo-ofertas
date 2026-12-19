@@ -708,7 +708,9 @@
     "shp_22697654212": 1797642623.2669487,
     "shp_23597334946": 1797643220.580541,
     "shp_48950769608": 1797644429.3287885,
-    "shp_58207449353": 1797645021.0138695
+    "shp_58207449353": 1797645021.0138695,
+    "shp_22498431582": 1797645644.2877798,
+    "shp_58214745106": 1797645644.2877798
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -716,8 +718,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "1/2/3 Unidades Luminárias Solares Impermeáveis Prova De Chuva 100 Led Sensor Cou": 493,
-    "1 ou 2 Suporte Banheiro Plástico Para Adesivo Sem Furo Organizador Multiuso Na P": 494,
     "Teclado Mecânico Gamer Compacto 60% 63 Teclas Switch Blue Rainbow RGB Anti-Ghost": 495,
     "Fone De Ouvido Bluetooth Sem Fio Orelha De Gato LED Gamer Dobrável Som HD Microf": 496,
     "Monitor LG UltraFine - Tela IPS de 27” 4K UHD , HDR10 & DCI-P3 90% , 60Hz, 5ms (": 497,
@@ -1015,7 +1015,9 @@
     "Luminária De Teto Dobrável Lâmpada De Pétalas 6500K 28w Para Quarto / Sala De Es": 792,
     "Liquidificador Britânia 900W 2,6L 4 Velocidades Preto BLQE01": 793,
     "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F": 794,
-    "Suporte para Placa de Vídeo GPU Ajustável Nvidia, Radeon, Preto e Branco Univers": 796
+    "Suporte para Placa de Vídeo GPU Ajustável Nvidia, Radeon, Preto e Branco Univers": 796,
+    "Mouse Pad ZSoftwares Gamer Antiderrapante Grande 70x35 80x35 90x40 90x50 cm Bord": 797,
+    "Microfone Condensador USB Cardioid Rgb Para Pc Gamer E Gravação GM7 D": 798
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1049,8 +1051,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 8,
-    "geral_pg": 11
+    "busca_idx": 11,
+    "geral_pg": 12
   },
   "tiktok": {
     "usados": {
@@ -1123,5 +1125,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "+domwgcF9O4XIKkUwBNHzb3zJg0bPVY2YsTrqMWjwqQIpES+ehVyoog/927lEH5ucA8dz6CSp+5tukvpllyLGF4CzjCsvgqdy/ETvqYqLb8Jmgt/lgv4kPpKISAAQd0uFTeNTfrcUPXUb3n7wZqIhvRwfhqqiiwsFj5QhbnA5A+r1MvaZXLVaWRYAv0LmL6BdsQPAUwuMsFfl5W9GloMAMSoVzb5NvDlvIzAm4QzDk5XHIzsQ+ToWDV3jIpgpKjEiKjA3FBjcx5H36zyq65Zb/PT8B58eisOWhsJtMdzxDNCYl5ghqTF7L+xAB/eOip7LPY46P5Cy+cRlOGvnwSThgjFO4R7uSsSW8aJptKNXxYBjZXuauS1ivpxtMrQSot7uRW5L/EJiIuYISe1Ho6f60eiRPeZ6h88e7FKezW4v9nEthtumalg9wcxwwNGOWmvU+6m8rARxXiN7a04lzqrXNLtGXcXuSa2peFicsD97q+vZUPQ6xVHBJe2pX36B/SPPHWbD+jJLQLb7OPctF4OKd6G9lsg"
+  "cofre": "B+q6RYbJ76O+PLTAgrIuqHy32CCmBehJKap29kaD7iGUbitzVGtVk9qnxrTtZivGWr2tQYjIqIJbbLdhHwJbR9g8+hgJiRS/UtGsLZAqRnr3b6lFsaDm7/C49HZFFhgPz4H2/SoK9gmliR6vSp0ZyE/4TtqXodFzUYuZ/BHbTYOTil4GqYYgBcTx3xoqTASy2qRTAKp3wmxCU+6tozqlDnM91RXp9i5LtlJUgodXsh7kof54EfRHKkzGovzcM85MrX4sqYREwsD8wLf0zdDXiwLUtkOK/R+Dv/hCTMQtIkBHzyWfOoDqr9eJT/tTaq1kvf/GuQ0Oas3uzKZxZLvuPdCl/3z3R6aUyXUgrXD/5JAGxZrY41O4v03WMhq9wnAbG1ee/UFGljUgcmiuJ5Sn2EsuGoXOXzsrmr65j/tmpM8BrS9JuY8iKI0TBASdGLQ7o0pMHwePbzUNScLzNOCBrbo/b45I97EKM7g8A6Gskf6zJGXKFgYqmGy7rSGbkFUGtDMCAWnfrNfIUEzRzQCY3YuUj7I1"
 }
