@@ -739,7 +739,8 @@
     "shp_45014044371": 1797678623.6791055,
     "shp_23992857268": 1797679826.9146998,
     "shp_22594246146": 1797680437.6639018,
-    "shp_19998132816": 1797681023.5895019
+    "shp_19998132816": 1797681023.5895019,
+    "shp_48217403916": 1797682223.7083087
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -747,7 +748,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Kit 2x Mousepad Ergonômico Gamer Com Apoio De Punho Pulso Mouse Pad Ergonomico C": 524,
     "Smartwatch GPS BETTDOW com aplicativo de IA integrado, 100 modos esportivos, res": 525,
     "Suporte Babá Eletrônica Compatível Baby Monitor Vb603 Visão . Branco": 526,
     "Parafusadeira Furadeira De Impacto Profissional 21v Tb-21pw Amarelo 127/220v": 527,
@@ -1046,7 +1046,8 @@
     "HyperX FURY DDR4 Memória Desktop RAM 4GB 8GB 16GB 2133Mhz 2400Mhz 2666Mhz 3200Mh": 825,
     "Cadeira Gamer Premium Escritório Giratória 360º Reclinável Apoio Para Pés E Enco": 826,
     "Carregador Portátil Bateria Power Bank 80000mah / 50000mah Turbo 22.5W": 827,
-    "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Preto,": 828
+    "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Preto,": 828,
+    "Smart TV AOC 50\" DLED 4K UHD Roku TV - 50U7066/78G": 829
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1080,8 +1081,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 21,
-    "geral_pg": 12
+    "busca_idx": 24,
+    "geral_pg": 13
   },
   "tiktok": {
     "usados": {
@@ -1164,5 +1165,5 @@
     "expira": 1797681401.4469862,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "UNCLu1Gl1QFVOFsFXDBQbwugq/tWEeQmx3Vt0fXojyRzeGhCHkGmLAdtY2ugJSHuJnlombjBEkLGGEIHI5VTZLA1SPWFJtAyC9pB++gdK96ML0OakkTejfEneBWdwfSjhH0QimmK4Guc7TX/hRgi0TPf7VrOYoi4IcOmOp+Q1rC+um3zFuPjeXjT7iQw62X9B/X0eJelFecHb01PRPkBaAjL8dvhmtJg5O3an81L2FR9OFiXkLKpLgW6AhbkxTaeYgxX8j9BWlbezDYwE7FvQzSWBYeAdYPeb/P3odQE8QCW9G5PZ4pKzJHFWM/9RQ8pRqcA95yDI8L2ICbZv121TD/u/ngEw+feo2hBN10zBqzKAmC5X5Hf3M8A+VQPzmY7h4EHpmkaWMDxF2V5ahi8eHizBv76LMo8GAyv6tuHEju13SppNsUMtYCpRB/exblt0QMFMyy6Yv5eQxBdYmUmsms6vTlRC4jk5X+yAJOTHonKm43npJetTCkAuh8oVP4O4YdvOuhxBR8RiV5aycFYJEwVYHgE"
+  "cofre": "8oqD64UzpVN0/8lBadqO7rQJPjMrSwWx0BEXtFHjlxSGU3ADV781yvVhLuMjQC7hF18WOs6SA0+bsO+2GZtAR3qkZFO/cb3BlCD88LbJBkw725LCYVdV5zJQDhjqVgndJPdEvNPIL2h+cpz+8YOoGqkdLzmvXg4dEU83yVybeNv/GPVdBok6h1u/xEZ/j8dSHKqkIvwWAOYE/33KihgPwNSnSuaeqo4fUBDpMZiLB2GrGDR4Feka9I68eSWxSmP0/YJAqjOcbb/XBoC/XgL/ty7i2kRHd4+ZXSNai6nInnQB5rXCull7gxHkJJF2uGIPjx/229+NAm65Rjt/ZlWTEJANlJxBNbtlm+TUfk21dfCm8RRnaXD5NarS7ggCYykKaIn1ytDFzY6SpcDrMKGYedQjnu6SvHw2DWCbXaUu4FA5muaEyDPTaw4akJRrkp/BZdF9Hkyl6ITZJ5ZPSM7aNXnlxeNSgc8JNIn0t7qQdwywXU/8ZwuWJfJXLN/F0KLl1myLu9kYHqGIVPWsqeKvqH4yeMAd"
 }
