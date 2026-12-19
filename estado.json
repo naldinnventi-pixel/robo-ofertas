@@ -718,7 +718,8 @@
     "shp_45802919132": 1797647425.6549625,
     "shp_18698662638": 1797649834.0426052,
     "shp_22197398647": 1797649834.0426052,
-    "shp_22894954205": 1797651022.972004
+    "shp_22894954205": 1797651022.972004,
+    "shp_23097755866": 1797652220.1976473
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -726,7 +727,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Moedor Manual de Café Temperos Inox Portátil Cerâmica": 503,
     "Teclado Mecânico Gamer Titorion 60% Teclado Preto Computador ABNT2 Hot Swap RGB ": 504,
     "Memória DDR4 Spectrum Blitz, 8GB, 3200MHz, Preto, ST-RM-BZ8G32C16WD4": 505,
     "Monitor BRX MBRX21BK 21\\": 506,
@@ -1025,7 +1025,8 @@
     "Prateleira Suporte Roteador Invisivel Parede Wi-Fi e Controles MDF Organizador D": 803,
     "Liquidificador Britânia Turbo 900W 2,6L Vermelho BLQ970V": 804,
     "Kit Jogo Lençol 400 fios Micropercal Ponto Palito : Solteiro 2 Peças - Casal ; Q": 805,
-    "Monitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B": 806
+    "Monitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B": 806,
+    "Microfone Gamer Condensador Podcast Alta Sensibilidade Rgb - Microfones e Gravad": 807
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1059,8 +1060,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 7,
-    "geral_pg": 2
+    "busca_idx": 10,
+    "geral_pg": 3
   },
   "tiktok": {
     "usados": {
@@ -1133,5 +1134,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "fB65ows2wKctR4mw2pc4Zur6cf5NgwVMxXzoMqWycr1rUQ7ypmYzudMcq6LBSUeSkJc7SuuZ5TUCdG1rGcbANZzdAhmuTcS+EggcrTVhKO8cyLIdI8AscvIDC6yii7zdqPv8a4vQBnUWIOrGC0A7IF4tFPKTE4CjStDSodGRbHwNVPNkSwiqmd31rKh2J811cX8m2Mviv/7xYmxECxk0fdX/H1E/uHSKJ2spayW+Dxh00CloqPI7xAyjKZ6+tTUnk0p0unBEEp80aGTWDf05IjdlJa5ORcY3bjaSCpexgQyRntvx4USw3TMqqidF04dvHCb1OQNsPau9L2TX5U9qL2eLdwDyhBeI+TBR1cPZMgMk/Jd0jWg2c7SIKNh/P+SR304oxUv45CbYwyAL+pBb9KFFJyvpQZtcdFgVIznWN6BsLnUOxpXPpNpAs/pCC+k/nOUw1AahOCjHtaqUC1l3Pesz36/FLsUClNiZQgFp1Kp+wLr9JQcDYGJJyjQR6hHfFBgCX7gNYScuKxzMJelWUjMk9IMJ"
+  "cofre": "RNUiy6V9x7bN/AFLRsOUJfiBPMpM4FV0ze1dXzuYA+bOE6VzZM61NpH1y9odgCgqVbn8exOH3fc+ELIH53K3lNkGSnKHd67cRTpWwifdE2y+R6plByqBM7cPdoVagMkAJ4NeGQ+U4AXjylEw/xsa5LO1mQh2pbEA7nQ98aJZBSL88BoTyloLnmOvm5dDLsmgVdXBoY7saHVVqnacFXjFOkAeukQVI1wcaSElpbkNkid0NMP15GWP76W8uaaiK5Xa5PRjLBa4kPo333vXypw8kixZapG3GWaFqPKpE92niwQ3n/tSKlnqEpjh0pfHfs6k7R++ChWT8CN//FxHu8IocpKqA0aOdYFLFXhq/tdocOCvD0LRq/iIUTquM1snfQQjUGDkVoF1bnRLNBq31gqv6x7svqdTyvjFwCNW7ANsilq5S7E+3VuHY0aaMZGtptrftnlondfrbG+Obx3bwfA2twsPIubQifaLXJf76jrN2CdtGGq6x2UCV4RmRN4UbsbvBbZCAeMz6HZEs3kefWBNJU+hILu+"
 }
