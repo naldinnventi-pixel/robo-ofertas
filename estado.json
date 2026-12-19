@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 5
+    "vitrine_idx": 9
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -806,7 +806,9 @@
     "MLB8041921842": 1797715241.202214,
     "MLB7543048328": 1797715849.003944,
     "MLB6428241778": 1797715849.003944,
-    "MLB4067339459": 1797715849.003944
+    "MLB4067339459": 1797715849.003944,
+    "MLB6679142718": 1797716424.5331738,
+    "MLB7846703616": 1797716424.5331738
   },
   "ultimo_update": 975740747,
   "avisou_grupo": true,
@@ -814,8 +816,6 @@
   "whatsapp_vaga": "2026-12-19 18",
   "whatsapp_ultimo": "2026-12-19T18:02:00.659637-03:00",
   "mensagens": {
-    "Fone de Ouvido Gearelec DK02 Bluetooth 5.2 para Capacete, Com Redução de Ruído e": 599,
-    "Teclado Membrana Abnt2 Português Brasil RGB Com 12 Efeitos Cinza Gradiente Keyca": 600,
     "Escova Limpador De Ventilador Espanador De Pó Flexível Para Limpar Ar Condiciona": 601,
     "Kit Pilhas Clacier Recarregável 4700mAh ou 2700mAh": 602,
     "Parafusadeira Furadeira Sem Fio A Bateria 12v 3\\u002F8\\": 603,
@@ -1113,7 +1113,9 @@
     "Teclado Gamer Mecanico Redragon Fizz Rgb Branco Switch Brown Idioma Português Br": 903,
     "Tablet Android 15 10.1 Polegadas 30 Gb Ram+128 Gb Rom/tf 2 Tb,Com Gemini Ai,2.4G": 904,
     "Monitor 19 Led 75hz Hdmi Vga Gamer Cftv Escritório Hd Preto 127/220v": 905,
-    "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, ": 906
+    "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, ": 906,
+    "Olevs Relógio Masculino A Prova D'água Quartzo 9931 Prateado Azul": 907,
+    "Teclado Gamer Redragon Fizz Rgb Mecânico Switch Marrom Abnt2": 908
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1157,8 +1159,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 22,
-    "geral_pg": 9
+    "busca_idx": 25,
+    "geral_pg": 10
   },
   "tiktok": {
     "usados": {
@@ -1253,5 +1255,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "EN5dsXM8IAaYqGMmM6u++RikhrKMo9K9LuIpqlz6BahLoLaeYeACL026rduL4VrX3t2cXyyc7w3anxHHHabLrahrTor/Pomp7Cz8jKuylEzRxbUcleDLq4ea69Vs/UupKY/K9a33jDtP8+7qgh6CrGp+JX5pvUz4IClpIsxZQcI1HeuOHVQnBrbRGLuZHHbs1d4++dHr50BAfM725cHESzvvbZ0N1F+wt2pN9F81xSB5Vd1tPuxcu93hww/mqVM4kIvlPA2KwLOsFlJEuJNcGyuFuAE0HHKtCCdXVIOrwSOBTEOUN9drJFVJgpgAC03AEuAy6iJmVjzxCzwRbyX7afJSyC971IpAOFKB46fTjUbAQ0HZQAQ8Tq94NnXamcv6dLC11YzqK5lkfp1g+vNNJMb+2Oy51WZaBtUJEOrC0WY7hiH9gJSrOD5OtFt8nG0n/DI/drCq6rqSCF637Hs1+JhuqJztN3A6swCL9OcWqszzydyRwUP34Tcs7P927Ie591O53y/cDZeI8rTMlGSIuluzC2wD"
+  "cofre": "Pp7SEb0vtmhHzpOLjH/nzqpTRy8D2vz3kloe4hAUv/NoxxBAlnihla3xmp5xM5RQNDIjDcfiigfU3lABC1kG6i7lPF7Vsp5wNxT7aLi0/v0+XRQKSkO9nMKuFu++PSRzWOQtLpi6NFkB3DaaBR3niEbloAAIlwBjTp831UCRZWuGhd4aG5Go1bQPE3vAYkgxAmWZlt4lqbxEKhFw6hEM/6tdRp1gcbffuCbTnqYMdGPFpON27sUWDS/4LB0SOf9VE0VoRACxm8Z4/dOlveQe4z4N0f+88T8A+GHMKgcs/j73ExMA7zaRP/n8Zk7SsB4HVZdxGfwGusLEzBw+7ph0CaNmV+S8jaBkTHRnVFxtQutxgANrwLlEaSn6fvuw+ghdsICEC9kkOLA8VBO9LFSHiPtVG6csh/R8f3g0kDjvou+m94QY5B7a/NiV7app/o0WiTTMr8ClDjXMoPsfOZTlUqI+C+SZtTYZvKiGxdNttjgkOeRmqjDs5Hu6cU8dccPmiIlpsGFkbd7vYhMARQ5zl/VzgVVa"
 }
