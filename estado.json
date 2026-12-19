@@ -743,7 +743,8 @@
     "shp_48217403916": 1797682223.7083087,
     "shp_58209770732": 1797687623.866288,
     "shp_22698962517": 1797688223.7109156,
-    "shp_58201279644": 1797690022.8106022
+    "shp_58201279644": 1797690022.8106022,
+    "shp_22799196468": 1797694232.0323424
   },
   "ultimo_update": 975740739,
   "avisou_grupo": true,
@@ -751,7 +752,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Furadeira De Impacto 3/8 Profissional 2 Baterias 21v Bivolt Amarelo 127/220v": 529,
     "Carregador Power Bank 20000mah Portátil de celular Universal Saida 4 Cabos": 530,
     "Suporte de Babá Eletrônica Para Berço Universal Ajustável Flexível Monitor Bebê": 531,
     "Placa de Vídeo Soyo Radeon RX 580 8GB GDDR5 AMD 2048SP PCI-Express 3.0": 532,
@@ -1050,7 +1050,8 @@
     "Motorola Carregador Original Turbo Power 68W USB-C Tipo-C Super Carregamento Ráp": 831,
     "Suporte Tv Fixo Parede Universal Tv Monitor 14 A 55 Polegadas Smart Suporta Ate ": 832,
     "KIT 2 Luz Noturna com Sensor Movimento LED Lâmpada Magnética Recarregável-Parede": 833,
-    "Projetor Portátil 4K HY-103 Smart Android WI-FI Hd 1080p Espelhamento Celular": 834
+    "Projetor Portátil 4K HY-103 Smart Android WI-FI Hd 1080p Espelhamento Celular": 834,
+    "Carregador 45w Tipo C Turbo ORIGINALPara Galaxy A50 A52S A54 A70 A72 S20 Fe S21+": 835
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1094,8 +1095,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 13,
-    "geral_pg": 12
+    "busca_idx": 16,
+    "geral_pg": 13
   },
   "tiktok": {
     "usados": {
@@ -1190,5 +1191,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "Nar3wCdpnsVpM4YZrEIklJUAMDnY3fn4QN8xSB7CPP09fskIB7Lb09rVx5UJDNZOetSznj3MmPCovj60GJFrPqRirFQ5saztMOPJJZ70lfGTQ05RXJt7Bh/Wh7akXkN10MiIzRzSyfgXfCWHPHgOhp03t+REOKK2J/j8NGlVs0GqDfeMlRzonhQYZb+X5NcdyV4VkHAx6NoCSNhI2LGac0dcHv8GsJ5GTkjRzHTYcHHwpkwVcPuPLsqrnyksChWdEgHCmwA2WQs65eXQUNyDzEgjZqKQDGxbBo/TqXvy03ue91aAmQYCuu0bqKbIWN/4Zip4HTIiexq2K8PRkWDTnCJ2Fzswljr6LF2nruKXt/L5gwh/NG/6JzBaKJw8Pjys0Beeok85vU1IvfThoXA+Hy7V7BnvsWjorX9uuSxYD6lxydOiOymSiBayxHP5Xj90G0a5mgrmgLq4kYZA2pcBg6PyqIEcnhTvUIK/Wx9oDDyDXgWBgLO3KtX0vkgUv8rHeo5VVodFrZ7Hz6yEISEfAR8Q5cna"
+  "cofre": "p0WoyyHyHJ29WleUAvb8eMZEkPKhD++pPH2OmyIs6/aDDzINyZqk4TcImF8ZQM42TSeFSI0Ozjy37a93yLbc8/3R+f1K2Durwf+FWAZOKLo/guSWmX7v6cBa5dgGUfHZ0B0XWArFqCgS64aXqB9nf3dFX6sRaCC65qePdZ7DU/Xi/t7j0FTTUtbj7ML+CKeLxM5HHCnMpKVDxItalEN4AIz3fvaAg2SrMxOzhZpUZaLkN3Wr4SSPTLxEHpVeON7I6YB/cJCXNTdYDabRfX8AOu7XvayzPOED4OGZmKpdKaLox7qf+fsVPzXOer1dP2oF0zflxR4HCY7sjoQFH6Wee+AnDKGByYPFj2j3rfsfrfaYFCI2gbibiwvSTE7tmwT18nmoVl/dILrnpJ4oH7EAmj4fn/SzYBegCvzKUqzHa21ynvTVUcIRkRtt02UdiZYNgfYvzTCkV3QzgtuSJ5bmavyFeJHAE62aLrhUVB+5ctWro0Wm1HSM2U7x1nRHGAC5lWmXLL95/HZ2gT1i/fotzAZJi2S2"
 }
