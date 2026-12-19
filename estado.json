@@ -726,7 +726,8 @@
     "shp_23795144458": 1797654024.3921764,
     "shp_11323340220": 1797654024.3921764,
     "shp_23798203051": 1797655224.5094693,
-    "shp_18775453273": 1797657025.4954474
+    "shp_18775453273": 1797657025.4954474,
+    "shp_48865600019": 1797658231.7245207
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -734,7 +735,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Pasta Térmica Prata Gd900 - 4,8W/MK Original - Computadores Videogame Placas de ": 511,
     "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie ": 512,
     "Kit 4 Capas de Almofada 40x40 Suede Luxo Decorativa para Sofá Sala Quarto Macia ": 513,
     "Microfone Celular Lapela Sem Fio Iphone Profissional Karaokê1/ 2 Microfone Para": 514,
@@ -1033,7 +1033,8 @@
     "Hub USB Type C 8 Em 1 Com Leitor De Cartão Divisor 3.0 2.0 SD TF Docking Station": 812,
     "Suporte Tv Articulado De Parede Para Monitor De 10 Até 56 Tv Monitor Lcd Led Pla": 813,
     "Kit 100 forma de airfryer descartavel antiaderente de papel cozinha quadrado fri": 814,
-    "Liquidificador Britânia 2,6L 900W 4 Lâminas BLQ970P Turbo": 815
+    "Liquidificador Britânia 2,6L 900W 4 Lâminas BLQ970P Turbo": 815,
+    "Caixa Caixinha De Som Bluetooth Pendrive Fm Sd Portátil 50w Preto Ipx4": 816
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1067,8 +1068,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 3,
-    "geral_pg": 12
+    "busca_idx": 6,
+    "geral_pg": 13
   },
   "tiktok": {
     "usados": {
@@ -1141,5 +1142,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "Sml2BZ4Q4RlVrh3pp3IN5d81MW7bcYeGDrbLBPMaDF3BCwYZSQyLgZH/S7/b6D2cjx+J4nvAUCsjDgKpgixNWPX/baEZyXTiWzKwlkndiA59atUWAzGf26zmAaMJtqT1Nk2W4YOi378sYnbBeXuReNKCbOmybwILsQIMO8ldKY4Rodl5EliBRiSle130lFY8dPX8qYyiNscYmbptdiuUR1ZYPR7ksAtmA26L0zvR8/vl5s2PjrAcKBI7u01iRjEAm7lIFfaejAZmy0Z5lExwU62NGO/LMSQmIvIP+v9QVu/KMyjg1FwK/qMmoHgI9hgb9RzNZjWtDKf+PD1x/Bivk+xLfHAgi2j6lxR+AzlOxeK44VlJTgNd8ZV1W3Ic+K9liTbl8JCGVAniqmncjgMZh5emJClVRn62dTYmpd5TzbZyegAOAyLhnPBG00Nrdpa3PRQRSAg3Pt8lBsUzRG14uoWRUPFcRhZXHVuCGk8nEF7rCdq3nDn/hEmuji78IJ3r0Xc7yiUDJi32rAfUpsnQHN6KzYUz"
+  "cofre": "59G/m0q2XRHfxfb6es9OIy+OcR8ckDGYJgtUcbiqNG8SSYEArjuPcnDYKXf1mBrgxLfkZVb9uKEeX+MgVlZ2vrzl3EDcVTdVVOLUT0yIjRWGQyS7iR5EDQxMV/1ChDWIF/Y9eKxMQ3/ycwQolH4yjsvFzRWJTHAuHGubxpKEu73FnWNybJ25U/hfIEnV1qIOudYBllX2277qCgrFMa9M10xZoeF3r9C3p3BRK9G5oTFo661vR1mmS93ILwN7w6N6WHLmaFckvRPLTBts5Wwfzo88bwHKkjC3FKV930XHEeIl5n6RBdSdDxV6ftN35X89og+jBrlozPXrUu1AgXZuPxYcNC0iedXxbzu9Cyuz0HfKOGny+7NoPkV+Qis95iC26IV3hJLPeQJLq5dGtr5vgzDxtgP5zdGAIxQ2VkzVXYOGrq/T7XTgAPxL9XMYVrOK4PVVht1/j5ZQ/AXPu5FkCCrhBxiZtt8MhkFfEMjk6iOmAL2Uh24lbvJKSQYK6v5t28hoj7QOVfWY+XyK0giGH58i5+1E"
 }
