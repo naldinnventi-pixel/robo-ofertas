@@ -781,7 +781,10 @@
     "MLB5342037913": 1797699631.5356708,
     "MLB7946714462": 1797699631.5356708,
     "shp_22498904690": 1797699631.5356708,
-    "shp_22994995312": 1797699631.5356708
+    "shp_22994995312": 1797699631.5356708,
+    "MLB5448313361": 1797700223.6708777,
+    "MLB4268042659": 1797700223.6708777,
+    "MLB7168740128": 1797700223.6708777
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -789,10 +792,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Panela De Pressão Elétrica Digital 6l, Fmaxx, Inox 1000w": 570,
-    "Calça Jeans Baggy Masculina Balão Larga Carpenter Streetwear Skatista Wide Leg P": 571,
-    "Dissipador de Calor Para SSD NVME e Vídeo Game com Thermal Pad": 572,
-    "Jogo de Lençol Solteiro 2 Pç Casal 3 Pç Queen 3 Pç 400 fios Ponto Palito Micro P": 573,
     "Fritadeira Air Fryer Dako Digital 6 Litros 360° 4 Em 1 Cor Preto": 574,
     "Headset Fone Gamer Led RGB com microfone USB e P2 Para PC Computador Headphone V": 575,
     "[Fone de Ouvido Sem Fio Bluetooth 5.3 Alta Qualidade Compatível com Android e iP": 576,
@@ -1088,7 +1087,11 @@
     "Teclado Mecânico 60% Vinik Anihi Red Switch RGB ABNT2 USB Preto": 872,
     "Monitor Gamer 24'' LG Fhd 144hz 1ms Hdr10 Hdmi Vga - 24u411b Preto 127/220v": 873,
     "Suporte para Placa de Vídeo GPU Ajustável Nvidia e Radeon Universal": 874,
-    "Carregador Portatil 10000mah Com Cabos Integrados E Display": 875
+    "Carregador Portatil 10000mah Com Cabos Integrados E Display": 875,
+    "Webcam Full Hd 1080p Microfone Pc Notebook Home Office Nova Pronta Entrega": 876,
+    "Carregador Power Bank 20000mah Portátil Turbo Rápido 22.5w Preto": 877,
+    "Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Bateri": 878,
+    "Teclado Gamer Redragon Crescent Rgb Abnt2 K524-rgb-pt Pto Preto Português Brasil": 879
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1132,8 +1135,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 9,
-    "geral_pg": 2
+    "busca_idx": 12,
+    "geral_pg": 3
   },
   "tiktok": {
     "usados": {
@@ -1228,5 +1231,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "KVFnb9Ho+qyBL8uXksU2CivTFiNPpm4xHh/N/EGtL9wTZ2MHWHlM3X6xsX20eP9qqEm30evx9vy6qoi2eKpqpPnJSYiXROt00k92sa+QpakeppNr8yub0t6dfficnlChPnjSVXStV6U17oQ+y8gDAsHuuPpSdeuc+SCdYe1sS+yTFaQHI17ropGdezYGSipclg+C2qW5MWHp/zOSKCZd8PofFi1z2MTTaMaZ8U46/LEGjDdQU+SAzDQHKJNLAn5MI2lrmsmmZKfXvZ1bLo3S1UjBF2Hvykmk7hzvAVx0DShf1yRVh/kR/GTLnyawbo5fvIkNkCylUYKrBmBiRKKYDCenLFW5Bl4RV7gYaggUT4lWKVIJPscaXo+yGKaTswz7mLFj+e4KbZtu9/xJe5ea+o5IboIh+WkkDWvFVodLERbQz0A8vK83R0Jyj/WGc2Z8ZsRsXbKgmfgwvigyhBc9ainleboTwcSWG+ERmMjaJ3aMcJKikCXdDIlLjlFT5Z0WZGJ706avWOI8QjAXfbQr5CfUYUUZ"
+  "cofre": "EcwqEt7emMB4ri886ZqYwISKQTzjwmjryVIhC8Ey8ynxJpB+VOhtWFXmQodIP8qFTPoKC1TZn5FXa+a/G5G0JCLL+B1lnLCJyFRhxFMwlS/IzTIQ7omvnjow0o4sNtn/mOaS/mPYSHR+9WuxsnopZTNK5HjnuuO/reZHiplSHb4bgSA4QSDhCKHNo0MKZvBfK7Z3/guj/U7JqLiluj1qWVWnM5IPV6s3aUqDOYM39ZzwAxEai9MTSQQerpZ65yhwtkI1llgJzDmn8VldjRguhHOHSjPd7U0PhSKr2rfqZz45ssN75p2ppmFdbHD7ZkBbPg2ovQ+yxlyfh+5XeylfL/OhHohijzkq3qXRjhiTvDBDkSboLb7MXa5q2n5OK5/6WssPSdZAxHQAv0pt8z7pJ4AK9A2Rz8psJKa8Dv2/W2Uo2QZzeYafTDFrHGadt8Q5Zd+czvwQGEzzTDq8rUWNTvtAQdJhZ/mve2Jo0WW7HtqVejcM1DmNouOoc3b2KpEZlPZaNvFNXfiZKrucyYrBVhXshkNr"
 }
