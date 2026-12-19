@@ -1076,8 +1076,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 16,
-    "geral_pg": 19
+    "busca_idx": 19,
+    "geral_pg": 20
   },
   "tiktok": {
     "usados": {
@@ -1086,9 +1086,10 @@
       "shp_58267928915": 1797588170.1959507,
       "shp_23494413505": 1797606143.831191,
       "shp_58204629642": 1797631933.89895,
-      "shp_23594336224": 1797639120.3932872
+      "shp_23594336224": 1797639120.3932872,
+      "shp_23294534939": 1797674510.3261483
     },
-    "busca_idx": 18,
+    "busca_idx": 21,
     "posts": [
       {
         "quando": 1797544892.3958678,
@@ -1137,6 +1138,14 @@
         "pid": "shp_23594336224",
         "titulo": "Garrafa 1700, 900ml Térmica Prática Versátil Aço Inoxidável Com Alça Transporte ",
         "publish_id": "v_inbox_file~v2.7720801048613406726"
+      },
+      {
+        "quando": 1797674506.568922,
+        "cat": "perifericos",
+        "gancho": 6,
+        "pid": "shp_23294534939",
+        "titulo": "Microfone Condensador Cardioide USB RGB Profissional para Games e Lives com Trip",
+        "publish_id": "v_inbox_file~v2.7720953091713517576"
       }
     ],
     "feitos": [
@@ -1145,10 +1154,11 @@
       "2026-12-18 7",
       "2026-12-18 12",
       "2026-12-18 19",
-      "2026-12-18 21"
+      "2026-12-18 21",
+      "2026-12-19 7"
     ],
-    "expira": 1797646000.6816826,
+    "expira": 1797681401.4469862,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "7fddDDG2PvGD55Zs6p2z2CG9RhamX9U57+xfUGggDi+6f/Go0+SLWv7ZjZ+rRVhPivEfKMhHeQv909ojVU2qZTpVi/d2wsQVWV3KU9uImKjs1QtJAt3Ke9vOtSDVIlsgW3OXcfgd1wfXCESGditd7+9P2nzWPBi4eU8U4SsryjH8ijVBdbueWDy4nuKKlhLyjRghWRVLfZte4hTWHn8gRzmv2orrTiOfJaUmtRF1Dt92cFhCB3YAWTfQ8v4d7FOLXbVzRFTsHEqqcvG8Kwrgmu1j7Ft2txJIQAJ9JFhwAh0ClRFRLA/yn2BSiynAo45jMCR6PoZKnqYk2eAXpH+xg7ceQBQCvL5jae4f/iyNUcUOS9HNrspO7358Eaxiw0L2QdNALLpUskwjEca/g6DhZ41zLGkNPHdC1zsqMxB+kYzMihutXNLNcdjccSQMK1+R2V+yhl6yJoRD3DvtpecA5tHlhq5hPJ0KJkvNmH8rTmknZcphbp10lds7JtgHfTGAz6ZGWcLdXOyk9X+bfFzV4clhTPk1"
+  "cofre": "3iAoKzhB6zRJk/I+ojz1WbrBX0bALcPVSVZC+YDVAWyWCTjrd8uLXb9XKZDPDYGAxLlWCcHW+0nLZqlgsFYt3Vw+qiBRmwddDF8ZsfmJKwwK+QMKLMrynxrA+lLlrMqU6RX3NB0GjIxjSWla1C2Sz+U1CNcNTQjEtwBFnJ+YdhAiT7BpoWkogE/en8sRu/JP0htG0EC1eNcGcsAae79XsKd6aIaPGgYGm8EbLBk9DoKQg+Enh/lf8MrVNfvz+cehj9l7qjMbgmje3HXflPJ+MNCdrpTCfuNdcPCBSLk1OIY9sFbFW215ZM4ALZZZzIgLbsDXg++lTjeSIw818LUXl/tK2hSpBFKgq1jyZbrE6vy59gIBCesnOcPhPURH0PvQGs9tGtsn2HlgZe/izn/hTSzIbnTVLD/45t5qrYi9GP6uDVDsglP/ybSH4ugDfv4d35P2LoS8D5UfOpQNHuzvfyH8pxzWTQ8sYvsHh748iz0vfJP/fOrUMad6v4gQ/jnKA7fHeWelDg2XVS57fVsK0t7Lizns"
 }
