@@ -57,6 +57,21 @@ def text_msg(items, now, tg=False):
     if len(result)>3800: raise ValueError('Lote de texto excede o limite; divida em lotes menores.')
     return result
 
+def digest_parts(items, now):
+    """Split a complete daily digest into safe Telegram-sized drafts."""
+    part = []
+    for item in items:
+        try:
+            text_msg(part + [item], now)
+        except ValueError:
+            if not part:
+                raise
+            yield text_msg(part, now)
+            part = []
+        part.append(item)
+    if part:
+        yield text_msg(part, now)
+
 def telegram(method, payload, token):
     req=Request('https://api.telegram.org/bot'+token+'/'+method, data=json.dumps(payload).encode(),
         headers={'Content-Type':'application/json'}, method='POST')
@@ -81,7 +96,8 @@ def run(send=False):
     ledger=read_json(DATA/'ledger.json',{'entries':{},'batches':0})
     new=[x for x in items if x['key'] not in ledger['entries']]
     if items:
-        print(text_msg(items,now))
+        for preview in digest_parts(items,now):
+            print(preview)
     if not new:
         print('Nenhum cupom novo e recente; nenhum envio.')
         return
@@ -119,8 +135,9 @@ def run(send=False):
     if ledger['batches']%2==0:
         owner=int(os.environ.get('TELEGRAM_DONO') or state.get('dono') or 0)
         if owner>0:
-            digest=text_msg(items,now)
-            telegram('sendMessage',{'chat_id':owner,'text':'📋 COPIE NO WHATSAPP (rascunho, não publicado)\n\n'+digest,'link_preview_options':{'is_disabled':True}},token)
+            todays=[x for x in items if ledger['entries'].get(x['key'],{}).get('status')=='sent' and dt.datetime.fromisoformat(ledger['entries'][x['key']]['date']).astimezone(TZ).date()==now.date()]
+            for digest in digest_parts(todays,now):
+                telegram('sendMessage',{'chat_id':owner,'text':'📋 COPIE NO WHATSAPP (rascunho, não publicado)\n\n'+digest,'link_preview_options':{'is_disabled':True}},token)
             print('WHATSAPP_DRAFT_DELIVERED_TO_OWNER_TELEGRAM')
 
 if __name__=='__main__':
