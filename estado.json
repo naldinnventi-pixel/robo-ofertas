@@ -771,7 +771,11 @@
     "MLB5600779749": 1797698426.6907713,
     "MLB8045270530": 1797698426.6907713,
     "shp_21798030664": 1797698426.6907713,
-    "shp_22294191902": 1797698426.6907713
+    "shp_22294191902": 1797698426.6907713,
+    "MLB4264540139": 1797699026.9596598,
+    "MLB8116839104": 1797699026.9596598,
+    "MLB5553428135": 1797699026.9596598,
+    "shp_18198179258": 1797699026.9596598
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -779,10 +783,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Pen Drive de Metal USB 2.0 DataTraveler SE9 - 8GB/16GB/32GB/64GB/128GB/256GB": 561,
-    "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Ca": 562,
-    "{ORIGINAL} KIT Carregador Cabo E Fonte Tipo C Lightning XR,11,12,13,14 LACRADO l": 563,
-    "Macaron Teclado Fidget Chaveiro ASMR Clicky Interruptor Mecânico Brinquedo Alívi": 564,
     "bobina picotada sacos plásticos saquinhos para alimentos freezer microondas": 565,
     "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 Azul 40 Br": 566,
     "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case FLUX": 567,
@@ -1078,7 +1078,11 @@
     "Teclado Redragon Gamer Fizz Rainbow Switch Brown Mecanico Cor de teclado Preto I": 863,
     "Parafusadeira E Furadeira Sem Fio 18v Com 2 Baterias Amarelo-35 Nm - 1400 Rpm 12": 864,
     "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos": 865,
-    "MousePad Grande Rosa Desk Pad Couro Gamer Office": 866
+    "MousePad Grande Rosa Desk Pad Couro Gamer Office": 866,
+    "Teclado Mecânico Gamer Titorion TM-002 60% com Switch Vermelho para PC": 867,
+    "Mini Power Bank 10000mah Portátil Com Lightning E Tipo C Preto": 868,
+    "SSD M.2 NVMe Kingston NV3 1TB - Ultra Velocidade para Seu PC ou Notebook!": 869,
+    "Furadeira Parafusadeira De Impacto 48v 2 Baterias Com Maleta Amarelo 127/220v": 870
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1122,8 +1126,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 3,
-    "geral_pg": 20
+    "busca_idx": 6,
+    "geral_pg": 1
   },
   "tiktok": {
     "usados": {
@@ -1218,5 +1222,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "mRfFq1F4srGn7wroRmxlb6mRMdiKLswF9HcwwYO1kIUe6qYmp6aqpaoXx+7g0L+qyNHw8mIULpVc3DSJ9q0XyXK6eExi9dVxK/l64dQ9zzElQuJP8kK0BTeF7igdJq23hjgmWtYxN5k1HXvxq0ZZo+ImCIe8NqgNYgIyBGYOP6OAcOUa8tUliEWCtIOmwJN41POZzYZf6kXu996wC8GdnHpt840RVzIcA5EUfkFjW0UIS642tuuzcI1w41SdhJ5aMMw/BPrMGWpDPQmZ01Ah4zF0ck86AkaDvBj2EIRrWrIR8rFA2Ipq9PGQ6rpsaTyBG4R8SQon1p+qDc0LeuhTcmurc9iRrQWXCwizdFP6IuIDs9cHGWJhzmnV9iW9V+YT3ZrJ34QU1ngWhGtbvrn5YtUl9qeGLcSfuWR1ND8+2L4kODcnHgPPC3TaQq91OCg3hIngzjCUvDiCyT/fmtsS1ds83EFit1lrmZKdokT18n3iYjp+eLWmvUGmfG8LOsmxTyI9E5CEQ2/eiVV4kdwA8ryPGbjZ"
+  "cofre": "BdHt90bWdZIxasazLEFuv/73E+xQZmC/jiR5Z5PpIQ5LQKeVXEcwA1GIQq68CnBV9X2CJmkWEfS/X2ef+7OpwWHVsEIKBDC3FIGDD/iK6xD4tpX+U7+I6gL0LG4vp9BIT92D4cdfjwzUVAAOMMKdcw5p0XGApVZqjvnoSLBR4TVlbtiK4s7nHU6PM4D2FdQBVlELb14OuFFf2c+2A7372A0Dg8CgsysygBETzb72yRHwqfMp2F9xBR0l0I8PtFryBGQTuySfzu7EXPmZPQ0EROlK5onrAS3QeOmR0+ZN72t/j5mlxJoFb5LuTt8FG+KyZZ9SOK7ulnuvR1//63Usty0tDluIXwSM4VtVV4mHwzMmyZVaL584vaYGPFH1tHCmyWq895ybQZl5EwLdewzDl2XJ/7dDydTL4Ko7F102TNlKqint7fsBLq47gFg1qiwyoPnEqV29EAA5PHIg94tPpKjcqyWpjZbOiAhbFNPNmRPI40wQFn9Otcc6GOXv+RUQwt9nXxrviEH5I+xnlTe441mN8SJv"
 }
