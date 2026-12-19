@@ -1,0 +1,29 @@
+name: RATEC Cupons - lote revisado
+on:
+  push:
+    branches: [feature/ratec-coupons-only]
+    paths: [ratec_cupons/inbox.json]
+permissions:
+  contents: write
+concurrency:
+  group: ratec-coupons-dedicated
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: feature/ratec-coupons-only
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Validar lote
+        run: python -m unittest discover -s ratec_cupons -p 'test_*.py'
+      - name: Publicar cupons conferidos no grupo existente
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_GRUPO: ${{ secrets.TELEGRAM_GRUPO }}
+          TELEGRAM_DONO: ${{ secrets.TELEGRAM_DONO }}
+        run: python ratec_cupons/cupon.py --send
