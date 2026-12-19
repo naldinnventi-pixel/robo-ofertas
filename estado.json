@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 9
+    "vitrine_idx": 5
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -744,19 +744,19 @@
     "shp_58209770732": 1797687623.866288,
     "shp_22698962517": 1797688223.7109156,
     "shp_58201279644": 1797690022.8106022,
-    "shp_22799196468": 1797694232.0323424
+    "shp_22799196468": 1797694232.0323424,
+    "MLB7698725778": 1797694832.7590253,
+    "MLB8130753794": 1797694832.7590253,
+    "MLB5642546613": 1797694832.7590253,
+    "MLB5288554315": 1797694832.7590253,
+    "MLB6756757832": 1797694832.7590253
   },
-  "ultimo_update": 975740739,
+  "ultimo_update": 975740743,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Carregador Power Bank 20000mah Portátil de celular Universal Saida 4 Cabos": 530,
-    "Suporte de Babá Eletrônica Para Berço Universal Ajustável Flexível Monitor Bebê": 531,
-    "Placa de Vídeo Soyo Radeon RX 580 8GB GDDR5 AMD 2048SP PCI-Express 3.0": 532,
-    "Carrinho de Controle Remoto Sem fio Esportivo Competição Ferrari Lamborghini Bug": 533,
-    "Lavadora De Alta Pressão The Black Tools Tblv175 1750psi Potência De 1500w Com A": 534,
     "Pen Drives e OTGs USB 2.0 8GB 16GB 32GB 64GB 128GB Flash Drive Memória Portátil ": 535,
     "Fone de Ouvido Bluetooth Kimaster TWS300 TWS350 | Touch | Estojo Carregador | Or": 536,
     "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Frit": 537,
@@ -1051,7 +1051,12 @@
     "Suporte Tv Fixo Parede Universal Tv Monitor 14 A 55 Polegadas Smart Suporta Ate ": 832,
     "KIT 2 Luz Noturna com Sensor Movimento LED Lâmpada Magnética Recarregável-Parede": 833,
     "Projetor Portátil 4K HY-103 Smart Android WI-FI Hd 1080p Espelhamento Celular": 834,
-    "Carregador 45w Tipo C Turbo ORIGINALPara Galaxy A50 A52S A54 A70 A72 S20 Fe S21+": 835
+    "Carregador 45w Tipo C Turbo ORIGINALPara Galaxy A50 A52S A54 A70 A72 S20 Fe S21+": 835,
+    "Parafusadeira Furadeira Impacto Sem Fio 2 Baterias Recarregável 48v Bivolt Veloc": 836,
+    "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync": 837,
+    "Teclado Mecânico Ajazz Nk61 60% Rgb Switch Red Hot Swappable Preto Inglês Us": 838,
+    "Power Bank 20000mAh Carga Rápida 22.5W para iPhone e Samsung, Com Cabos Embutido": 839,
+    "Power Bank 20000mah Carregador Portátil Turbo Rápido 22.5w Display Digital Preto": 840
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1095,8 +1100,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 16,
-    "geral_pg": 13
+    "busca_idx": 19,
+    "geral_pg": 14
   },
   "tiktok": {
     "usados": {
@@ -1191,5 +1196,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "p0WoyyHyHJ29WleUAvb8eMZEkPKhD++pPH2OmyIs6/aDDzINyZqk4TcImF8ZQM42TSeFSI0Ozjy37a93yLbc8/3R+f1K2Durwf+FWAZOKLo/guSWmX7v6cBa5dgGUfHZ0B0XWArFqCgS64aXqB9nf3dFX6sRaCC65qePdZ7DU/Xi/t7j0FTTUtbj7ML+CKeLxM5HHCnMpKVDxItalEN4AIz3fvaAg2SrMxOzhZpUZaLkN3Wr4SSPTLxEHpVeON7I6YB/cJCXNTdYDabRfX8AOu7XvayzPOED4OGZmKpdKaLox7qf+fsVPzXOer1dP2oF0zflxR4HCY7sjoQFH6Wee+AnDKGByYPFj2j3rfsfrfaYFCI2gbibiwvSTE7tmwT18nmoVl/dILrnpJ4oH7EAmj4fn/SzYBegCvzKUqzHa21ynvTVUcIRkRtt02UdiZYNgfYvzTCkV3QzgtuSJ5bmavyFeJHAE62aLrhUVB+5ctWro0Wm1HSM2U7x1nRHGAC5lWmXLL95/HZ2gT1i/fotzAZJi2S2"
+  "cofre": "5oPEg67g5PukNcaRRQjENvOQGoNH0thMonNBGu0TXpO5ZTVytF2fB4cVei1h74gO2HqVvEwQ5HEsX5aD8QxPPE20d75ZK/FZQHQtW5ycRGRcfWr3Krg1l4ZfIrbh0aPvN74+5DhpLr4xGm50sY00QkzyO4+sfQepno9y++gO8IapDmyCpML0rdK39vg4EpJk3E80IAHudLkTlqGrJZYnX9DUgjxOEoexcTjxlDkZMzsmLLa9+7cVxk9hjjw33nzJDhIN5xLjSPJQRFSjrSrc2bm/Lmn6st80EZ6Z4Abea98xFK5lO2LM7EX6UydRUXEAwoiJAiwbak2bUwhDB9U5KF4UZ2WBF/LWLyWKZCo2GCEgKqca1jKWNEsMczrzunlOp608uYD/DafgBRmeYrNWyt4hArGRURq0ZCRzw2KgQMC1CshTADc9fXwPEcflzbRR62JutNq63qLwAAZFBl8Pz2DH4CfJojRE1dhR39OJRxeI8//xWjUcJAqKhUFBeQbihKI1RTMRVXPiEZAIqXAlFxpzBMZS"
 }
