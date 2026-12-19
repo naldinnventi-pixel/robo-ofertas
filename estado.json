@@ -749,7 +749,11 @@
     "MLB8130753794": 1797694832.7590253,
     "MLB5642546613": 1797694832.7590253,
     "MLB5288554315": 1797694832.7590253,
-    "MLB6756757832": 1797694832.7590253
+    "MLB6756757832": 1797694832.7590253,
+    "MLB3456075419": 1797695424.932263,
+    "MLB4277201923": 1797695424.932263,
+    "MLB4612343149": 1797695424.932263,
+    "MLB5112726435": 1797695424.932263
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -757,11 +761,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Pen Drives e OTGs USB 2.0 8GB 16GB 32GB 64GB 128GB Flash Drive Memória Portátil ": 535,
-    "Fone de Ouvido Bluetooth Kimaster TWS300 TWS350 | Touch | Estojo Carregador | Or": 536,
-    "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Frit": 537,
-    "Luminária LED Sobrepor Bastão Recarregável Sem Fio Suporte Magnética Touch 3 Cor": 538,
-    "Smart Watch Q11 Três em Um Original Masculino Feminino Esportivo Tela de Toque H": 539,
     "Kit 12/24/36 Forminhas Silicone Cupcake Empadinha Air Fryer": 540,
     "Monitor Gamer Pivot 24 Ox Órbita Ips Full Hd, 165hz, Hdmi Preto": 541,
     "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD": 542,
@@ -1056,7 +1055,12 @@
     "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync": 837,
     "Teclado Mecânico Ajazz Nk61 60% Rgb Switch Red Hot Swappable Preto Inglês Us": 838,
     "Power Bank 20000mAh Carga Rápida 22.5W para iPhone e Samsung, Com Cabos Embutido": 839,
-    "Power Bank 20000mah Carregador Portátil Turbo Rápido 22.5w Display Digital Preto": 840
+    "Power Bank 20000mah Carregador Portátil Turbo Rápido 22.5w Display Digital Preto": 840,
+    "Parafusadeira Furadeira De Impacto Profissional Sem Fio Duas baterias de 48V Com": 841,
+    "Teclado Mecânico Redragon K617 Fizz de 60% com Switch Brown, em Português Brasil": 842,
+    "Monitor LED 20 Brazil PC 20WR - 1600x900, 75Hz, 5ms - HDMI/VGA - Preto": 843,
+    "Carregador Portátil Hardline Turbo 20000mAh com Display Digital e 3 Portas USB-C": 844,
+    "Carregador Portátil Power Bank Turbo i2GO 10000mah 20w Com Display Digital": 845
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1100,8 +1104,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 19,
-    "geral_pg": 14
+    "busca_idx": 22,
+    "geral_pg": 15
   },
   "tiktok": {
     "usados": {
@@ -1196,5 +1200,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "5oPEg67g5PukNcaRRQjENvOQGoNH0thMonNBGu0TXpO5ZTVytF2fB4cVei1h74gO2HqVvEwQ5HEsX5aD8QxPPE20d75ZK/FZQHQtW5ycRGRcfWr3Krg1l4ZfIrbh0aPvN74+5DhpLr4xGm50sY00QkzyO4+sfQepno9y++gO8IapDmyCpML0rdK39vg4EpJk3E80IAHudLkTlqGrJZYnX9DUgjxOEoexcTjxlDkZMzsmLLa9+7cVxk9hjjw33nzJDhIN5xLjSPJQRFSjrSrc2bm/Lmn6st80EZ6Z4Abea98xFK5lO2LM7EX6UydRUXEAwoiJAiwbak2bUwhDB9U5KF4UZ2WBF/LWLyWKZCo2GCEgKqca1jKWNEsMczrzunlOp608uYD/DafgBRmeYrNWyt4hArGRURq0ZCRzw2KgQMC1CshTADc9fXwPEcflzbRR62JutNq63qLwAAZFBl8Pz2DH4CfJojRE1dhR39OJRxeI8//xWjUcJAqKhUFBeQbihKI1RTMRVXPiEZAIqXAlFxpzBMZS"
+  "cofre": "3cUtH52tT4h3iOHEyeoTg2WqC62gy6PrPr9WJs3EJD13YFxcwX/ePFP4REeQcLdckFwE4hvAVqlnXK4sl2uKIgyEXnT2I2o4V3z7I36DaWTM/1nkEAS1rWAmxmsXj9UblqmmJlSXdu1JPmEEPqJfVopHrJihn4RESXga/sgTgYsc+SHMfzc7OibrYJlGSGK7yui4JgCeRUEAGbNWCzAIDTlZcFlecJl9P2d0VXFlAmDTD9kB5XeGXxqVfj+17X0QudemaNl74XRrFJPKx7iYHO6xKAo1dAi+7YDchGpefFuqaUX57PDRt7xUMEJf5Lv4aiLY+5vNu+Rv89eNHMPGEfrD4PlU8/5Syk5pVXXtLMDeHG9jaaJoV5N7sFn3Y/VnhtmQ38/LQEy7+3TuLxik7hDvT6cZVm6xW8LJAM6qYVLAt+1gayrV2evnWEMg23B+6wARStqCuTxI1xSyTSNYfToH3HWAtXQ5psqqSEpI9rb+ZvOnkPBqdWEEJO3CEGaPtk9CFcQTtFxwF2Evt7c+3wW60RmG"
 }
