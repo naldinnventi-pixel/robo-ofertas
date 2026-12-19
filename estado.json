@@ -757,7 +757,10 @@
     "MLB4169895537": 1797696031.8989792,
     "MLB5498771233": 1797696031.8989792,
     "MLB8131575410": 1797696031.8989792,
-    "MLB5147603499": 1797696031.8989792
+    "MLB5147603499": 1797696031.8989792,
+    "MLB5826895834": 1797696621.4130595,
+    "MLB4483054141": 1797696621.4130595,
+    "MLB7784031574": 1797696621.4130595
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -765,11 +768,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz B": 545,
-    "【Fone De Ouvido Sem Fio Fone BluetoothTWS Compacto com Case | Som EstereoCompact": 546,
-    "Notebook Gamer Intel Core I7 | 16GB RAM + 512GB SSD, W11 Tela 15,6\\": 547,
-    "Repetidor Wifi 2800m 6 Antenas Roteador Amplificador De Sinal Modem 300MBPS": 548,
-    "Controle Tv Samsung Smart 4k Led Universal": 549,
     "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra ": 550,
     "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viage": 551,
     "Monitor Curvo Gawfolk 24.5 Fhd 120hz Com Som Integrado Preto": 552,
@@ -1064,7 +1062,12 @@
     "Chave De Impacto e Parafusadeira A Bateria 21v 450Nm 4ah Brushless Sem Escova 2 ": 847,
     "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port F": 848,
     "Carregador Portátil Power Bank Turbo 20000mah 22.5w universal para iphone samsun": 849,
-    "Teclado Gamer Ajazz Nk61 Mecânico 60% Iluminação Rgb Switch Red Hot Swappable": 850
+    "Teclado Gamer Ajazz Nk61 Mecânico 60% Iluminação Rgb Switch Red Hot Swappable": 850,
+    "Parafusadeira Furadeira Impacto 48v 2 Baterias E Maleta Amarelo 127/220v": 851,
+    "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms": 852,
+    "Teclado Mecânico Gamer 60% Rgb Anti Ghosting Switch Blue Fps Preto Português Bra": 853,
+    "Carregador Portátil Power Bank Ultra Rápido 20000mah 22.5w Cor Preto": 854,
+    "Parafusadeira 48 Volts Furadeira De Precisão C/ 2 Baterias Com Maleta Kit Comple": 855
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1108,8 +1111,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 25,
-    "geral_pg": 16
+    "busca_idx": 28,
+    "geral_pg": 17
   },
   "tiktok": {
     "usados": {
@@ -1204,5 +1207,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "KYxul2HcH2VJ/EC9dWeBkewgGEXvO+xzi6GC0UIrKRA9QToL1mbKSWeI1di3P/t+Usm4C4ChK2P9YnHEh7qDwHEy1B+JPfHe9wFc/ozmg1HJ2EUJbkxwYBXo5dhYMWAQNViKd7Z7Zj7qtYYPHLKvcbslosziCIzoWm622J8dIB0EADtbyBkHSmb5CYmxPZHHIXlR6kVK+Br2cX/J6DJ0uVjCOdXlEMUjBq0XdGifWssRynYCyRnnbmiprAn0EhUIv8CQqQlC3RbqRP3hWyR1c9fG3HgQDY4CPQVp9hx+MarFxsC5rmJia5rcHMFEXedJ7J8fuLu9NQFENZpY0mlZHUOY+xMsyIhjkRRJ8Lw+D+bR4CjjbRm/XFv+ET1Z2QabFh/AqGGALphbykYwBkMLHJRxN+sGDK29E1LCsMlaB82fWT/3tcyfBvDyYkasHd4HjWXQas/e+xfDIDoAvyFkTzKDWG/Xhu7XP8mO6nUGtf56R4Acab0038RQbXT4FLUljhKxOTXelMvo6uxGm/g2wqkr0aCi"
+  "cofre": "uRtwIPFSuS5FiKAatn+P98erJlYVwizrMgRr/Zi0N02EYcMtReaI+0fYypDQy09NILV7lahHLf9/smCEQC+Mb9rNlX+V7baIdHhwu6R9fhVLMp2ywMrJSEEJE2yDB59U2ace7MYCX51qhlQfYgUWRkEZSvz1Fq+E8pp1BOAp3fFKXUsou8Bc+SybzZYPTdUb7ORdvKUgNcWRC6JlAf8OlXIXfckwtfbrI53LmdYWcWO8Ntq1+XCTTLgfPB06Npz5yxY0CU6HrW99WFuFP0RGbQ/r8tqTLCc1tzSt3eXhNG0gQRCLOsNImnDMLUq+H+xr1fWXDazP4/0sO1AvwI/90SLcxprizmUtY2fmpyutjCwk3dSGzBtfs1EGvIf5rKUCGskR46GW3/nC7WBdRo3I3TGAYMBZGqBh0vkCk4132LTFN/wI4S7HAyN0P2KIJHXo1yT3Zm7WOdqdx20fmqpfsTva9GK0M16h0FHdDEcwZWlHO7SRmokNPRTLnI2aS9zAFVNT6FlLWMZBGOA4gGZtqRNjpIBY"
 }
