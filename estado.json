@@ -705,7 +705,8 @@
     "shp_22194675243": 1797640237.5807614,
     "shp_58167640679": 1797640841.1191542,
     "shp_58213895899": 1797642026.5720007,
-    "shp_22697654212": 1797642623.2669487
+    "shp_22697654212": 1797642623.2669487,
+    "shp_23597334946": 1797643220.580541
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -713,7 +714,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Monitor Curvo Gamer 27 Polegadas 144hz 1ms Com Alto-falante Preto 127/220v": 490,
     "Alexa Echo Dot 5ª Geração Som Speaker Controle Voz": 491,
     "Notebook Intel Core i7-6500U 16GB 512GB SSD 15,6\\": 492,
     "1/2/3 Unidades Luminárias Solares Impermeáveis Prova De Chuva 100 Led Sensor Cou": 493,
@@ -1012,7 +1012,8 @@
     "Suporte Câmera Babá Eletrônica Universal Para Berço": 789,
     "Suporte Adesivo de Parede Roteador e Modem Wi-Fi Leve Sem Furar Fita Dupla Face ": 790,
     "Cafeteira Nescafé Dolce Gusto Mini Me 2.0 Cinza Chumbo": 791,
-    "Luminária De Teto Dobrável Lâmpada De Pétalas 6500K 28w Para Quarto / Sala De Es": 792
+    "Luminária De Teto Dobrável Lâmpada De Pétalas 6500K 28w Para Quarto / Sala De Es": 792,
+    "Liquidificador Britânia 900W 2,6L 4 Velocidades Preto BLQE01": 793
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1046,8 +1047,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 30,
-    "geral_pg": 7
+    "busca_idx": 33,
+    "geral_pg": 8
   },
   "tiktok": {
     "usados": {
@@ -1120,5 +1121,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "um8X1h4pOqPJAtAL4Kb4Bacu9nQIN9N0UNsapBbGnJusDN2VKuv3H6dipVELV7YsCocNBjtaQ9t5p6CaA2TEFWF1IITpZPKxJXlbDxDeUQDRESPE2ckq3M9QexBW8bnhoXx1toEbXdIHF3k8oae72b+qhTHyjaWzlfaN6+5PCiA2Ai6RBd2X04kU7GNdVEgpdyWD4O98iRqAN3Xyk+221Q+VNsKbAvUF8OTXkHgfCsgUbnbf5qmPWqO8ohbI5fuga7D3y6zzmb8Ng1zdH0tu+yirXwsNO8cU20SL8pp+TpeV25lA67ZnShjH2LWlIw/mknnF1Wu3BroPWvolyq1hBGNQW3U0BmhLHXzy0rF7EAz8+p6v/cGElra+8EqzYJhMs74mxnZTWov+J5BeL4S5QUKtSVFAy9hNlPq/+X3NPkppWgHrVS7YfbQwH3DKX16b8GlUyzz109IKvYL1IKKodc2Vu+S/AspsC6WDlMFpMUL1bamMJ2y2wE4ENyuxR49M9Yr9o2kZFX6Q8vL49RS57KtPFpFs"
+  "cofre": "ghJuq6daWtGHzrhCBBLGkibWCJh35pFJq8o21cDsYxpyiMhEw83CuyTmnIQgnPpXFbVTOO2Pj4EQoRpDbzbZZqF4hMpoBEHU26VBpN1bNL+pY3r0eB/bRkEW2dyBvXTVIe1ROVczl8g0e/0FQu1epNHIQmwaWRPjcPTg4bsth6F5goY2abn+KULKaG8euQW1cDIqI5JODz9T/MSBnGBt9uf5/oOZ9Y2kVwHPowqIlzCwPbK1+i0IvoJEEqcMvteEK2gcOUWcIJ4ZB1zPwrF6VOQIyhFkRhSV8iKRARfdA6iYq5r/ZwPkaWcStW69scmPjyOsZB/GCpw9aYDF05TcKRkoNPS3ceRZAkZagFHzRgYFntgEjrV+G4hCBsUFpnQabl7MIiR97l78yuAEpe+7W/9LHO66T884UC75eXqSR6LeLkakTMJkRqWP3usgr3ZjCusqWqR3UyRKsalXmx5jAdQegOeD8QCrNvVXy9E2p0GMUtgEKaTwhkTqBQ8yUUo9rQGp5Tv9t5dYp9sGAcY3IU2kxZM9"
 }
