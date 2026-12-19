@@ -707,15 +707,15 @@
     "shp_58213895899": 1797642026.5720007,
     "shp_22697654212": 1797642623.2669487,
     "shp_23597334946": 1797643220.580541,
-    "shp_48950769608": 1797644429.3287885
+    "shp_48950769608": 1797644429.3287885,
+    "shp_58207449353": 1797645021.0138695
   },
-  "ultimo_update": 975740737,
+  "ultimo_update": 975740738,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Notebook Intel Core i7-6500U 16GB 512GB SSD 15,6\\": 492,
     "1/2/3 Unidades Luminárias Solares Impermeáveis Prova De Chuva 100 Led Sensor Cou": 493,
     "1 ou 2 Suporte Banheiro Plástico Para Adesivo Sem Furo Organizador Multiuso Na P": 494,
     "Teclado Mecânico Gamer Compacto 60% 63 Teclas Switch Blue Rainbow RGB Anti-Ghost": 495,
@@ -1014,7 +1014,8 @@
     "Cafeteira Nescafé Dolce Gusto Mini Me 2.0 Cinza Chumbo": 791,
     "Luminária De Teto Dobrável Lâmpada De Pétalas 6500K 28w Para Quarto / Sala De Es": 792,
     "Liquidificador Britânia 900W 2,6L 4 Velocidades Preto BLQE01": 793,
-    "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F": 794
+    "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F": 794,
+    "Suporte para Placa de Vídeo GPU Ajustável Nvidia, Radeon, Preto e Branco Univers": 796
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1048,8 +1049,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 5,
-    "geral_pg": 10
+    "busca_idx": 8,
+    "geral_pg": 11
   },
   "tiktok": {
     "usados": {
@@ -1122,5 +1123,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "te5em1E3iCvixa+P1WeMWG+UGsrwFamoCEXyYUBAyY0YxHK8CQwC8NsJfhTJj3+3VqoUWwMXfTLB7RCAZYFwq0PqY5agmb5ueoGD0GTTcNZppBa3cILXWmx+lulEJmcuQk7NG4M5RBahUrs48ATt8Xn6DkJ+fij0Mx3mBrlY1M2OOSfpcrDLyV+3dST3Txpof6SuGKnjIr6S5M/39gfw6Mu4BY8oO+x02jvtgR7JL4Vj8MxRB6fOvnDk41a0nLtbFx3WJ1lMIYJgtMSIfzBl+FN/m5aD+cfNP80cikWr8iVqsrbNjj1Rxzq3yQNqK/W8mji2LEf4+iCD1yk8DtR2tIgxzCgI/4b/b4HH03Gt9dhCWf1EFUEqdYm1hmYTjNGD1+ggGYbk6N0l8R/UA0xMLxQO5xm/aRNBxhcnzjd/+Y/fn0bLnRkYezdd5yuMS6tpXWJYcrYhSxxHwkB9oDYGE4WTOG6EUgSpzN7xk772iE7ojKkC/5RQl1xLucXj8RQ1ksAVHZ76sl33f8eFE5Zx5hlTHtld"
+  "cofre": "+domwgcF9O4XIKkUwBNHzb3zJg0bPVY2YsTrqMWjwqQIpES+ehVyoog/927lEH5ucA8dz6CSp+5tukvpllyLGF4CzjCsvgqdy/ETvqYqLb8Jmgt/lgv4kPpKISAAQd0uFTeNTfrcUPXUb3n7wZqIhvRwfhqqiiwsFj5QhbnA5A+r1MvaZXLVaWRYAv0LmL6BdsQPAUwuMsFfl5W9GloMAMSoVzb5NvDlvIzAm4QzDk5XHIzsQ+ToWDV3jIpgpKjEiKjA3FBjcx5H36zyq65Zb/PT8B58eisOWhsJtMdzxDNCYl5ghqTF7L+xAB/eOip7LPY46P5Cy+cRlOGvnwSThgjFO4R7uSsSW8aJptKNXxYBjZXuauS1ivpxtMrQSot7uRW5L/EJiIuYISe1Ho6f60eiRPeZ6h88e7FKezW4v9nEthtumalg9wcxwwNGOWmvU+6m8rARxXiN7a04lzqrXNLtGXcXuSa2peFicsD97q+vZUPQ6xVHBJe2pX36B/SPPHWbD+jJLQLb7OPctF4OKd6G9lsg"
 }
