@@ -695,7 +695,11 @@
     "shp_8020679826": 1797636628.466199,
     "shp_51607933821": 1797637225.9951591,
     "shp_18199595185": 1797637225.9951591,
-    "shp_23099201597": 1797637822.1142554
+    "shp_23099201597": 1797637822.1142554,
+    "shp_21197619864": 1797639022.1009324,
+    "shp_58212806016": 1797639022.1009324,
+    "shp_22698825515": 1797639022.1009324,
+    "shp_22192883552": 1797639022.1009324
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -703,10 +707,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Controle Remoto Para Tv Philco Smart Tecla Netflix Globoplay Youtube Prime": 479,
-    "Mini Aspirador De Pó Robô Automático Inteligente Doméstico E Recarregável": 480,
-    "Notebook Acer Aspire 5 A515-45-R2A3 AMD Ryzen 5 5500U Windows 11 Home 8GB 512GB ": 481,
-    "Monitor Led 21.5 Full Hd 75hz Widescreen Cor Preto": 482,
     "PenDrive Tipo-c/Micro OTG 64GB/128GB/256GB/512GB/1TB/2TB USB2.0 Pen Drive 16GB/8": 483,
     "Ventilador de Teto com Luz para Pequenos Espaços Controle Remoto Instalação Fáci": 484,
     "Notebook Positivo Vision C15M Intel Celeron N4500 Windows 11 Home 4GB RAM 128GB ": 485,
@@ -1002,7 +1002,11 @@
     "Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades": 778,
     "Interruptores De Teclado Mecânico Linear Tátil Clicky , Interruptor À Prova De P": 779,
     "Headset Fone Gamer Free Fire Pubg Cod Microfone Surround P2": 780,
-    "Monitor Gamer Mancer Horizon Z Pro, 23.8 Pol, IPS, FHD, 1ms, 144Hz, HDMI/VGA, MC": 781
+    "Monitor Gamer Mancer Horizon Z Pro, 23.8 Pol, IPS, FHD, 1ms, 144Hz, HDMI/VGA, MC": 781,
+    "Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto": 782,
+    "Cadeira Gamer Preta Ergonômica Reclinável Confortável Com Rodinha": 783,
+    "Controle joystick sem fio Playstation Dualshock PS4": 784,
+    "Luminária De Led Sobrepor Bastão Recarregável Sem Fio Com Suporte Magnético E To": 785
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1036,8 +1040,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 9,
-    "geral_pg": 20
+    "busca_idx": 12,
+    "geral_pg": 1
   },
   "tiktok": {
     "usados": {
@@ -1045,9 +1049,10 @@
       "shp_22794156375": 1797552094.1333709,
       "shp_58267928915": 1797588170.1959507,
       "shp_23494413505": 1797606143.831191,
-      "shp_58204629642": 1797631933.89895
+      "shp_58204629642": 1797631933.89895,
+      "shp_23594336224": 1797639120.3932872
     },
-    "busca_idx": 15,
+    "busca_idx": 18,
     "posts": [
       {
         "quando": 1797544892.3958678,
@@ -1088,6 +1093,14 @@
         "pid": "shp_58204629642",
         "titulo": "Teclado Mecânico Gamer Red Switch Rayder RGB 60% Compacto Profissional ABNT2 Ori",
         "publish_id": "v_inbox_file~v2.7720769877560297490"
+      },
+      {
+        "quando": 1797639116.4658723,
+        "cat": "geral",
+        "gancho": 4,
+        "pid": "shp_23594336224",
+        "titulo": "Garrafa 1700, 900ml Térmica Prática Versátil Aço Inoxidável Com Alça Transporte ",
+        "publish_id": "v_inbox_file~v2.7720801048613406726"
       }
     ],
     "feitos": [
@@ -1095,10 +1108,11 @@
       "2026-12-17 21",
       "2026-12-18 7",
       "2026-12-18 12",
-      "2026-12-18 19"
+      "2026-12-18 19",
+      "2026-12-18 21"
     ],
-    "expira": 1797638815.7151856,
+    "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "9w/JsaYiFHklAAk2Qh+K5DhkIwkcsZb+lrXBMrEcDM0dVOkInHRjglwsy5ljYBlUXLrhKen52aR0k5XmpeluWncNEOyOd3ggE8xgMpg0kxp5j9HzLeCdtbeot6DhXHNKAgLoFY6DVt+RM/9OOlUv48DyRJjC2ILUJIw5x1ahXwSSZZbQO1GQ2+/P4a13uZTEFK/TSGDnmt8KepC9mXb7eowV29fRDq6QqSAHf83XR5izRW4EGllHcg6y1aMxykiDicxKDf7TNea6Qo4ZTQG2+3V+C7RnOTkdvP9mwz0fnUaBdPIDky0oppc0+69SF8vFqBXrXuvTnj00cFGBQHJNJiEq1Quz/Pm1f/oSGdg+S//fQkLw9oztbo0rYICx/heDui9CFZpdtOft7aAbhkNKtyIgp8UL4+w3TL84Qz9en7soSdzjLP0Hp2CHtVRac5sqWFnrFujluiwlI70AFQsl/GQP2IkRfMH3Omf6JBChwtyXJDgg1GXXDjGtW3sPnmADcPZP3umBmxluL3vvrjPt7mID02vg"
+  "cofre": "OUY0HVoaBz9DSbyg+Oa5zO9/Dbpk96RrEBwjnyfg2c1zTJxctWZWFkECpMberMLCNazoCatHGawoaOSEo01M8TxPbkdQv+812HkyzWM1OWL6JzUZOVVsvs6VtBAXhVdsvUE/WIGaGiKuDZBqdP6vxWaMClvcxfvS/+r+mZaMX7ETW9yUIwHgiL4IcaJPwmhpff2iIoJNI/WjwEH2DBdG6HUf9CbPYW8r4po255SrWDHvtru7OSzGBe2bBApl3hxompUlY6J2mOwOk2zqDvrtMQBECWaLaVlLrMql9bLuquDq0qBqvb6F4OWy2oB3hkh9h0V3vNNp9lcr/firPG1EnHYXwMtuDhypXkN2iy1Ie10sws+UJAZD59Xn10kOcUQ7D27kEPZ/F6vAgBt4zFMW2AZKVwqVRaACZi1RyUW0rE+CcrXhJcpOmDkjrP44L8BJMGh2+fZIt9/kEKhA7528fNnm9P+BAHdYF8bmzuSYydh8myJ4aIRjSYq+JU2Snq9u1jqAnQM2cb5yP/HcwmO4Pns0vHV1"
 }
