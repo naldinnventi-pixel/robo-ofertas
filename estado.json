@@ -760,7 +760,10 @@
     "MLB5147603499": 1797696031.8989792,
     "MLB5826895834": 1797696621.4130595,
     "MLB4483054141": 1797696621.4130595,
-    "MLB7784031574": 1797696621.4130595
+    "MLB7784031574": 1797696621.4130595,
+    "MLB7927928556": 1797697223.4857743,
+    "MLB5681337703": 1797697223.4857743,
+    "MLB7948039824": 1797697223.4857743
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -768,9 +771,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra ": 550,
-    "Necessaire Bolsa De Maquiagem Em Couro Armazenamento De Cosméticos Saco De Viage": 551,
-    "Monitor Curvo Gawfolk 24.5 Fhd 120hz Com Som Integrado Preto": 552,
     "Mini Pendrive original 4GB/8GB/16GB/32GB/64GB Modelo Chaveiro Metal Usb 2.0": 553,
     "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar": 554,
     "Luminária Solar Poste Rua Refletor Sensor Movimento Com controle 9 Led": 555,
@@ -1067,7 +1067,10 @@
     "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms": 852,
     "Teclado Mecânico Gamer 60% Rgb Anti Ghosting Switch Blue Fps Preto Português Bra": 853,
     "Carregador Portátil Power Bank Ultra Rápido 20000mah 22.5w Cor Preto": 854,
-    "Parafusadeira 48 Volts Furadeira De Precisão C/ 2 Baterias Com Maleta Kit Comple": 855
+    "Parafusadeira 48 Volts Furadeira De Precisão C/ 2 Baterias Com Maleta Kit Comple": 855,
+    "Power Bank Carregador Portátil 20000mah Preto": 856,
+    "Teclado Mecânico Gamer Tavaro M61 60% 61 Teclas Switch Red Hot Swap RGB Personal": 857,
+    "Parafusadeira Furadeira Bateria 12v Maleta E Acessorios 127/220v": 858
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1111,8 +1114,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 28,
-    "geral_pg": 17
+    "busca_idx": 31,
+    "geral_pg": 18
   },
   "tiktok": {
     "usados": {
@@ -1207,5 +1210,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "uRtwIPFSuS5FiKAatn+P98erJlYVwizrMgRr/Zi0N02EYcMtReaI+0fYypDQy09NILV7lahHLf9/smCEQC+Mb9rNlX+V7baIdHhwu6R9fhVLMp2ywMrJSEEJE2yDB59U2ace7MYCX51qhlQfYgUWRkEZSvz1Fq+E8pp1BOAp3fFKXUsou8Bc+SybzZYPTdUb7ORdvKUgNcWRC6JlAf8OlXIXfckwtfbrI53LmdYWcWO8Ntq1+XCTTLgfPB06Npz5yxY0CU6HrW99WFuFP0RGbQ/r8tqTLCc1tzSt3eXhNG0gQRCLOsNImnDMLUq+H+xr1fWXDazP4/0sO1AvwI/90SLcxprizmUtY2fmpyutjCwk3dSGzBtfs1EGvIf5rKUCGskR46GW3/nC7WBdRo3I3TGAYMBZGqBh0vkCk4132LTFN/wI4S7HAyN0P2KIJHXo1yT3Zm7WOdqdx20fmqpfsTva9GK0M16h0FHdDEcwZWlHO7SRmokNPRTLnI2aS9zAFVNT6FlLWMZBGOA4gGZtqRNjpIBY"
+  "cofre": "slz3M2urn9EtUbadyHKfYZHDrMw6B39x5UhLM+YEv/fZDHf5Uc7kxpL6Re5w3Ss7KKvDWC2Nrq24WJ5Oy9booJ/WBKnsB2f+7h8y2WFf8AIOSX5ys5z7wH/JvREumkGAg4NFFox7kwPsTatq++qjmETDaXN1851LTP6ROtHA6t1sgKu0u2znLpTalIr6yR3Owphn5+0MxlcOJhNiQA16ujfhSy/Wm4UORJfZy1RhSNoy/q4FW3kHSvqX6lESiWS8mF4qEUgNzLBNF79msC5kIrnZuZRZhCl3ffA+/3jDmyQ2vti+44A1uJFJT0ZG0Qi6ahaSb1Id3qyqPpv2eUsfmvga9fvMTFyAy+VuioZOH0FrdrqLISVgjGbf2nYm7xQLyqL/n3cxdgmA5V7uMIlA/VHg1qwNfKZ945mM4sAT6eJM/GsIPqsSgAPy8dx9giZrx2tA6W6YVOA3gGofkNvj38DlwOk4QAyjYgNDa4AFBhmzWM9rLCtV7ornQD1gnn/R3o5T8P6i1XXOeP6IPUKCt60A5p3y"
 }
