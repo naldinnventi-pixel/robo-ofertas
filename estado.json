@@ -715,7 +715,9 @@
     "shp_58263751179": 1797646821.781795,
     "shp_58259749592": 1797646821.781795,
     "shp_9212570285": 1797647425.6549625,
-    "shp_45802919132": 1797647425.6549625
+    "shp_45802919132": 1797647425.6549625,
+    "shp_18698662638": 1797649834.0426052,
+    "shp_22197398647": 1797649834.0426052
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -723,8 +725,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Camisa de Compressão Poliamida LISA Masculina Camiseta BASICA Rash Guard Jiujits": 500,
-    "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Reca": 501,
     "Dissipador de Calor SSD M.2 NVMe 2280 com Thermal Pad": 502,
     "Moedor Manual de Café Temperos Inox Portátil Cerâmica": 503,
     "Teclado Mecânico Gamer Titorion 60% Teclado Preto Computador ABNT2 Hot Swap RGB ": 504,
@@ -1022,7 +1022,9 @@
     "Hub USB-C 8 em 1 Adaptador Tipo C HDMI 4K USB 3.0 RJ45 SD TF PD 100W Docking Sta": 800,
     "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note ": 801,
     "Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition": 802,
-    "Prateleira Suporte Roteador Invisivel Parede Wi-Fi e Controles MDF Organizador D": 803
+    "Prateleira Suporte Roteador Invisivel Parede Wi-Fi e Controles MDF Organizador D": 803,
+    "Liquidificador Britânia Turbo 900W 2,6L Vermelho BLQ970V": 804,
+    "Kit Jogo Lençol 400 fios Micropercal Ponto Palito : Solteiro 2 Peças - Casal ; Q": 805
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1056,8 +1058,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 29,
-    "geral_pg": 18
+    "busca_idx": 32,
+    "geral_pg": 19
   },
   "tiktok": {
     "usados": {
@@ -1130,5 +1132,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "9+AnlK/6SI9txKzcyVZu8BUoOxbEfgIJLDJ4niEdpo8F8/7JEZFib98SmbouF9L2DiIXHkQ4RFYEmhNr/1HB7MXskkrKTN631x98Ald1Im4gFfMq8w+DT0Y6D+colJ3f7rnAWEFTlJgXDePPOgQjcCGfkoXnXjmIGlJtLK6V65iySh12q3t5jOoqoPSjaQM80E26sDmF3Zx8iKB/D/c+eqdryVSw75WIzNrZ37giWph2g7HyMuSj31488XdC8l810LSuV+OA0r2dc+cyiTrbfB0veP0XH52QW5Fihd7n5Xpzc8QKKCXhgmmWXrEX9DS2QbadtfZHeeO0nRXVdiDiiZ3/fNJFX2KaGQe/FFdTX11N29/G/XkDx4CwfSOwZX1UVbAeG+8NFURWAOXhBmfAM6Hmf3I1YC2Wwt7KkFxGL8uy/Uve7NoGyGSgWAto/AeBCj/qg79RNNDYlfrChjsLJxj9m3W/iA2I74BjOuDLofLtW6nxrPkXQDQQTtbsbwg26yVxHOCnTVOm3zBl6DuWjt/8aHc/"
+  "cofre": "E5Uh/EA8kbvH9SYvjmBRvfJXpCd4ViFHRWkkYkAibyi2rCYEOk13wDCgtjqJNQSnJi4/22gH796P86WCo8LQzpFNHkF6KIukR1JtOcyhbD8Uu+U1Kit3/mMkzlcOJ9fA2v46S7oO1eWMPUhLhDNqLuotZX0N10IXIU9gTmTtr/QODWvfTycH9X1K7jk4wrWKsqFz04OQ05WXXvgclguY7BXIJSFJBfchFZv2IfrxJ7AULMGKh8C/VBJHnOTiZGTlRSRrpUnafMRfUK+RJ/lAfn8Rx4txumBSj9c/QV7gSXSsoRhXltyUdpB80AXuJqw4LsHrM1qyasOH2ETOvijeGs5XWJcXNzSbQ046O1aEEUbcxCLMo0QvEoPkH86XonvPbJXcBU4JyEeo3znTSNw/uIFmnEkIAoPRsyFRI7YhN8F9KbY9pzhrsbPm2XfQ5ynxDFmKEwzTm7A6SshkrO4blVx3msJsdNLMAFC7A3Va2INzHJVUmptuvpib2uXeTZv5cJBozOLSg8cnDdvgT8glRDiWzyDD"
 }
