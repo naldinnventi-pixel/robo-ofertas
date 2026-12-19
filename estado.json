@@ -763,7 +763,10 @@
     "MLB7784031574": 1797696621.4130595,
     "MLB7927928556": 1797697223.4857743,
     "MLB5681337703": 1797697223.4857743,
-    "MLB7948039824": 1797697223.4857743
+    "MLB7948039824": 1797697223.4857743,
+    "MLB5678841717": 1797697827.4787097,
+    "MLB6158816220": 1797697827.4787097,
+    "MLB5102488723": 1797697827.4787097
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -771,9 +774,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Mini Pendrive original 4GB/8GB/16GB/32GB/64GB Modelo Chaveiro Metal Usb 2.0": 553,
-    "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar": 554,
-    "Luminária Solar Poste Rua Refletor Sensor Movimento Com controle 9 Led": 555,
     "Notebook, Processador Intel, memória RAM de 16GB, SSD de 512GB, tela de 15,6 pol": 556,
     "Monitor Gamer 27 Mini Led 4k Uhd 320hz 1ms Ips Freesync Rgb Branco 127/220v": 557,
     "Suporte Roteador WIFI Parede Sem Furo Adesivo 3m Dupla Face Extra Forte WiFi Mod": 558,
@@ -1070,7 +1070,10 @@
     "Parafusadeira 48 Volts Furadeira De Precisão C/ 2 Baterias Com Maleta Kit Comple": 855,
     "Power Bank Carregador Portátil 20000mah Preto": 856,
     "Teclado Mecânico Gamer Tavaro M61 60% 61 Teclas Switch Red Hot Swap RGB Personal": 857,
-    "Parafusadeira Furadeira Bateria 12v Maleta E Acessorios 127/220v": 858
+    "Parafusadeira Furadeira Bateria 12v Maleta E Acessorios 127/220v": 858,
+    "Parafusadeira Furadeira 21v Bateria Bivolt Com Maleta E Kit 127/220v": 859,
+    "Inova Power Bank 20000mAh Carregador Portátil 22.5w Turbo Rápida Com Cabos LED D": 860,
+    "Teclado Gamer Mecanico 60% Rgb Anti Ghosting Switch Blue Fps Cor De Teclado Pret": 861
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1114,8 +1117,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 31,
-    "geral_pg": 18
+    "busca_idx": 0,
+    "geral_pg": 19
   },
   "tiktok": {
     "usados": {
@@ -1210,5 +1213,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "slz3M2urn9EtUbadyHKfYZHDrMw6B39x5UhLM+YEv/fZDHf5Uc7kxpL6Re5w3Ss7KKvDWC2Nrq24WJ5Oy9booJ/WBKnsB2f+7h8y2WFf8AIOSX5ys5z7wH/JvREumkGAg4NFFox7kwPsTatq++qjmETDaXN1851LTP6ROtHA6t1sgKu0u2znLpTalIr6yR3Owphn5+0MxlcOJhNiQA16ujfhSy/Wm4UORJfZy1RhSNoy/q4FW3kHSvqX6lESiWS8mF4qEUgNzLBNF79msC5kIrnZuZRZhCl3ffA+/3jDmyQ2vti+44A1uJFJT0ZG0Qi6ahaSb1Id3qyqPpv2eUsfmvga9fvMTFyAy+VuioZOH0FrdrqLISVgjGbf2nYm7xQLyqL/n3cxdgmA5V7uMIlA/VHg1qwNfKZ945mM4sAT6eJM/GsIPqsSgAPy8dx9giZrx2tA6W6YVOA3gGofkNvj38DlwOk4QAyjYgNDa4AFBhmzWM9rLCtV7ornQD1gnn/R3o5T8P6i1XXOeP6IPUKCt60A5p3y"
+  "cofre": "8QZV6Q5wCPBeEE3eC89F8kDgTPp68fHkLJ/zx2SiRi2xRx6YRCol5wSv2lm5pUkdGrEHbM3tNSJk4AQC9bYw9q99APlhn3TLoDK7nzge5Fbq39imJz3OTE4cDP42l6k+6jl8ixH9tdTUaGGpostBdu2hZnzWY7gw6HTMoUiR9aDxILjvD+ToHajvgaM5M9tqjpLjRSyjV2qLOibx+586L1zC9/1jZvKnuwJMOg+2ZY2T425NifBTY2Bexl7MAe7ElKydeoLTamtWMzDRwU8AXfRKrRANN6LTwuy0fplhD7wU7fOzP65ADkfg5J50nvVX7+A0A5h3uBHI6nB2PJ+uhx5gqa7Yhs8qrgc9o1bZWS+3j4BFDqM3fqKV1CcVGtZuvU9kKsT4w/AyQSWPIRcygs6Bsik1H+AN++Vp3tfvCKacnLiDW06e9Ejh10ex/wg24+rr0vjTrK3R7OH4oSTjlI5SLiIwCO4jSUV6DIzCsIbGif4K1BtnucL8hq0qtw69yd+pnKoPSjLQzbkDzrY73yj/N7Xs"
 }
