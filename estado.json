@@ -710,7 +710,8 @@
     "shp_48950769608": 1797644429.3287885,
     "shp_58207449353": 1797645021.0138695,
     "shp_22498431582": 1797645644.2877798,
-    "shp_58214745106": 1797645644.2877798
+    "shp_58214745106": 1797645644.2877798,
+    "shp_22494456015": 1797646233.3859806
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -718,7 +719,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Teclado Mecânico Gamer Compacto 60% 63 Teclas Switch Blue Rainbow RGB Anti-Ghost": 495,
     "Fone De Ouvido Bluetooth Sem Fio Orelha De Gato LED Gamer Dobrável Som HD Microf": 496,
     "Monitor LG UltraFine - Tela IPS de 27” 4K UHD , HDR10 & DCI-P3 90% , 60Hz, 5ms (": 497,
     "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur ": 498,
@@ -1017,7 +1017,8 @@
     "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F": 794,
     "Suporte para Placa de Vídeo GPU Ajustável Nvidia, Radeon, Preto e Branco Univers": 796,
     "Mouse Pad ZSoftwares Gamer Antiderrapante Grande 70x35 80x35 90x40 90x50 cm Bord": 797,
-    "Microfone Condensador USB Cardioid Rgb Para Pc Gamer E Gravação GM7 D": 798
+    "Microfone Condensador USB Cardioid Rgb Para Pc Gamer E Gravação GM7 D": 798,
+    "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Cas": 799
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1051,8 +1052,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 11,
-    "geral_pg": 12
+    "busca_idx": 14,
+    "geral_pg": 13
   },
   "tiktok": {
     "usados": {
@@ -1125,5 +1126,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "B+q6RYbJ76O+PLTAgrIuqHy32CCmBehJKap29kaD7iGUbitzVGtVk9qnxrTtZivGWr2tQYjIqIJbbLdhHwJbR9g8+hgJiRS/UtGsLZAqRnr3b6lFsaDm7/C49HZFFhgPz4H2/SoK9gmliR6vSp0ZyE/4TtqXodFzUYuZ/BHbTYOTil4GqYYgBcTx3xoqTASy2qRTAKp3wmxCU+6tozqlDnM91RXp9i5LtlJUgodXsh7kof54EfRHKkzGovzcM85MrX4sqYREwsD8wLf0zdDXiwLUtkOK/R+Dv/hCTMQtIkBHzyWfOoDqr9eJT/tTaq1kvf/GuQ0Oas3uzKZxZLvuPdCl/3z3R6aUyXUgrXD/5JAGxZrY41O4v03WMhq9wnAbG1ee/UFGljUgcmiuJ5Sn2EsuGoXOXzsrmr65j/tmpM8BrS9JuY8iKI0TBASdGLQ7o0pMHwePbzUNScLzNOCBrbo/b45I97EKM7g8A6Gskf6zJGXKFgYqmGy7rSGbkFUGtDMCAWnfrNfIUEzRzQCY3YuUj7I1"
+  "cofre": "8nRoyr3DDqACnLJ4oIHa4oCB4iyqDiPT+hW5bMS2BWAWXTmbQy7VTnUFoQBarVlqSCO2sqhZl9HXBQUCSSeLKmZ9X0J8+P0o8PwuW+fp5bZWAE0bDyNQu9t5nL9kXx4kd2MTVNq051uTJDW7943nnykGrbc1kNzfGZNhmp1RAh0JPFIyqd13MiUrJevMzPakSmV5zjA3tJurcSx7yAUoe8nfCYuuw/6dEel6XmnHpktsrTZYYUZJ0Fb3TfLRHxk/H/dXY3EijR0Nhn1IVV4pn/73TN9wJv5YbevXeynafmwszNQHdAFzLh1loc/QymFB9C/2YjdGOfVivweT0kvDRbyQPzDL02iF8PwFGS5fjEFZVsE2vRamLJ6CYdQJ0FhLuiX7RdUuLk9uL5YxLs+LaR2PEHrZ2jLV3gQgU6VWdeB3awANIOkJLI9re3d/rEPj0G8nxChDSy9eb3txW4A2zuubUnOMmSI5FuFsMJf4zEC0+pF0kxqTRJqqjtdR1l4OFhKnncKMFossMZgwkDrG8IFOfrug"
 }
