@@ -722,7 +722,9 @@
     "shp_23097755866": 1797652220.1976473,
     "shp_58257588955": 1797652829.3136568,
     "shp_22098500509": 1797652829.3136568,
-    "shp_58257222814": 1797653421.1112807
+    "shp_58257222814": 1797653421.1112807,
+    "shp_23795144458": 1797654024.3921764,
+    "shp_11323340220": 1797654024.3921764
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -730,8 +732,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4": 507,
-    "Jogo De Lençol Todos os Tamanhos Berço Solteiro Casal Queen King 02 e 03 Peças": 508,
     "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quar": 509,
     "Placa De Vídeo AITEK RX 580 2048SP 8GB GDDR5 256 Bits PCIe 3.0 Recondicionada 6 ": 510,
     "Pasta Térmica Prata Gd900 - 4,8W/MK Original - Computadores Videogame Placas de ": 511,
@@ -1029,7 +1029,9 @@
     "Microfone Gamer Condensador Podcast Alta Sensibilidade Rgb - Microfones e Gravad": 807,
     "Fone De Ouvido X55 Sem Fio Bluetooth Com Display Led À Prova D'água": 809,
     "Kit Mouse Gamer + Mouse Pad Led Kit Gamer LED Iluminado RGB Para Jogos 1200DPI": 810,
-    "Carregador Turbo 120w Fonte Usb Carregador + cabo Ultra Rápido 120w Usb C Turbo": 811
+    "Carregador Turbo 120w Fonte Usb Carregador + cabo Ultra Rápido 120w Usb C Turbo": 811,
+    "Hub USB Type C 8 Em 1 Com Leitor De Cartão Divisor 3.0 2.0 SD TF Docking Station": 812,
+    "Suporte Tv Articulado De Parede Para Monitor De 10 Até 56 Tv Monitor Lcd Led Pla": 813
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1063,8 +1065,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 16,
-    "geral_pg": 5
+    "busca_idx": 19,
+    "geral_pg": 6
   },
   "tiktok": {
     "usados": {
@@ -1137,5 +1139,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "2ba1aj4IyzS8KqCIx4gCarjIXPlg6DrXW4FkhKDV4HY6qVKjmCg3xdi8f9iZaFy0UKoYmRJ3jazAc92lvCCrEa+BroUoq5arGaUxKEH89rnmVuxu9ZKNXPNZleUhmwVSglXx1YJ2ktCNvWcSDQE0BbkqejC2q07wFGQm4kJ8SJS1wtGLi/eZiVZf0xfriuxYp6/p5jqK4u92bqV59V3sjHja+LLSxVzwYDD2obI1ztpptoejcE6Q16q1QXFOuuYKe/NEr1e4rov9A1gO3keNwETerNIuCChP/koML6GZfbLvIxigfS7InvYk5s3cxvy/yik9HsXa6rYGs+/roncq8lr4xonEYqpLmOpzE02Q+1tCnSzLqbbh7si1Qf9FeW31D217StIaua/4RXkCwAfLMSBxWSWmxy57t5zAFVMrrBZN4PowvlomttHvHXf6ViwxkRVu9k9AEMUrKFwVb1r/pgUufAcjx4OVaIS0fOEVdmqg3dRQBTz1V8el/jzC7q6W5XliutXC6wxExyayDfGMV1Mmw586"
+  "cofre": "RAKDWwKVT9dzDwYQ9hRb0xPVZoNIwDfT+75XH6xs85Yd9c6JLVenJIQ9m8TdMhqLRDi+hyWeAJuWjQxH8/sX8iDLDgXScUXztk7mWxkX+fBww94vclImqkCQOK0pI4J/phQIaFIYB3cVo4oiNjZbtZA0hnixBA1EViSIHZ3IFfVZ3tjfXctfKRGPu5DZwM9Sk7jyApP+q0L/fFwsG0j+yXtYcI2dHtJVfRXs4GM5HPS+wvREK2D3Q9+v+t4Tx6g1vxcZSOs4SH2MeXypWIQpZPKs3DnMutEHIkaXKZkWYg0XvXiZAQ6rXH7M5+B8cYlTGOCnhYWiY8O+5vujDEPPpiaQkOYvzqerbj9S4rKMm4CfJKi4qsDvLJfZAx0UluN3wQZunKZP6bIpp3IQoKgNt8y2Nyc62/3h6B83Ff/6RJe84gbw9v7k798cMvx8EbtsdvVO4M9D3WWh4GpeWSlzYCmu+0nISRms8fwIB8toI30fdbWRD5skhb+LBCDEI2ro/oZPRu0ovoRj0DgyLOpkJtLnooqI"
 }
