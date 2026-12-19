@@ -81,6 +81,17 @@
       "link": "https://shopee.com.br/m/cupom-de-desconto",
       "source": "https://shopee.com.br/m/cupom-de-desconto",
       "verified_at": "2026-12-19T09:20:08-03:00"
+    },
+    {
+      "store": "Mercado Livre",
+      "label": "Meli+ eletrônicos e tecnologia",
+      "code": "MELIGARANTEOFF",
+      "benefit": "10% OFF",
+      "rules": "Fonte externa conferida às 11h30 de 19/12: exclusivo Meli+, produtos elegíveis de eletrônicos e tecnologia, mínimo R$ 199, limite R$ 100, enquanto durarem os estoques. Sem teste de checkout; confirme na conta. Link sem rastreamento de afiliado.",
+      "link": "https://www.mercadolivre.com.br/cupons",
+      "source": "https://ofertasmixonline.com.br/cupons/",
+      "verified_at": "2026-12-19T11:30:00-03:00",
+      "expires_at": "2026-12-19T23:59:00-03:00"
     }
   ]
 }
