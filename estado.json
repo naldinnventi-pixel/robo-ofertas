@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 9
+    "vitrine_idx": 5
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -803,7 +803,10 @@
     "MLB5342029853": 1797714622.0202708,
     "MLB5625365099": 1797714622.0202708,
     "MLB5616320570": 1797715241.202214,
-    "MLB8041921842": 1797715241.202214
+    "MLB8041921842": 1797715241.202214,
+    "MLB7543048328": 1797715849.003944,
+    "MLB6428241778": 1797715849.003944,
+    "MLB4067339459": 1797715849.003944
   },
   "ultimo_update": 975740747,
   "avisou_grupo": true,
@@ -811,10 +814,6 @@
   "whatsapp_vaga": "2026-12-19 18",
   "whatsapp_ultimo": "2026-12-19T18:02:00.659637-03:00",
   "mensagens": {
-    "Mini Power Bank 10000mAh para Viagens Recarga Sem Fio e Cabo iPhone e Tipo-C 2em": 595,
-    "Fogão Cooktop - Mueller 5 Bocas - Queimadores Preto": 596,
-    "Mochila Reforçada Impermeável 45cm 25 Litros Notebook Masculina Feminina Escola ": 597,
-    "Parafusadeira Furadeira Potente Sem Fio 12v Com Bateria Amarelo 127/220v": 598,
     "Fone de Ouvido Gearelec DK02 Bluetooth 5.2 para Capacete, Com Redução de Ruído e": 599,
     "Teclado Membrana Abnt2 Português Brasil RGB Com 12 Efeitos Cinza Gradiente Keyca": 600,
     "Escova Limpador De Ventilador Espanador De Pó Flexível Para Limpar Ar Condiciona": 601,
@@ -1110,7 +1109,11 @@
     "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto": 898,
     "Tablet 10.1 Polegadas Android 16GB+512GB Com Teclado Mouse Caneta Tela Grande": 899,
     "Relógio Olevs 3615 Masculino Aço A Prova D'água Luminoso": 901,
-    "Vetra Relógio Masculino Relogio A Prova D'água Aço Azul B503 Prateado Amarelo Az": 902
+    "Vetra Relógio Masculino Relogio A Prova D'água Aço Azul B503 Prateado Amarelo Az": 902,
+    "Teclado Gamer Mecanico Redragon Fizz Rgb Branco Switch Brown Idioma Português Br": 903,
+    "Tablet Android 15 10.1 Polegadas 30 Gb Ram+128 Gb Rom/tf 2 Tb,Com Gemini Ai,2.4G": 904,
+    "Monitor 19 Led 75hz Hdmi Vga Gamer Cftv Escritório Hd Preto 127/220v": 905,
+    "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, ": 906
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1154,8 +1157,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 19,
-    "geral_pg": 8
+    "busca_idx": 22,
+    "geral_pg": 9
   },
   "tiktok": {
     "usados": {
@@ -1250,5 +1253,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "420BII70nvcUAtvgPOneENZBH5Cj14DIr+lXIN6RMyU4C+GakXZsvdVEil3sHwGIC3b/rRrgEEieQEz13k5diZhygTu6nyj6MSUQemIFMhjWMWGMmSe7JH+bCTPRPmsScUSnVd/DXrBQzdv6HloCk9xZl7RIkNEFH9zbAj71Av9nKIG7ZOPeY7LO4dcPTP63jMhfnKuOZvZ3ZOYlMXbynkQSYhlYSeivAHWqE9VMmt090Tbquylw2yxBTx4mKsiD19oVd0ny8+59FDjiOB2NgxGmhJ9MDYaA3zxraGee8DbIjp9wqZPmSz1t4KT6meesxoirBku94egDLCmqpIbP+I3V1b4V4x/FTNdXi3/l4k0tUiTUfd2hFs8g78S7Tc2EaAb8/YVsiwC9+QC1yFK6wJuBre9oVtebak2O+5hpNspigRGPJx3bUacGuy/8u6O/2/qEeBykYFD4V67qGibJNFZCvIlKSOI8bjfHrH5jCxcL14bBC7xDJt8KpsKC+Fwz2qcffNgvCnuHAQAcSgxN6MBAl3C+"
+  "cofre": "EN5dsXM8IAaYqGMmM6u++RikhrKMo9K9LuIpqlz6BahLoLaeYeACL026rduL4VrX3t2cXyyc7w3anxHHHabLrahrTor/Pomp7Cz8jKuylEzRxbUcleDLq4ea69Vs/UupKY/K9a33jDtP8+7qgh6CrGp+JX5pvUz4IClpIsxZQcI1HeuOHVQnBrbRGLuZHHbs1d4++dHr50BAfM725cHESzvvbZ0N1F+wt2pN9F81xSB5Vd1tPuxcu93hww/mqVM4kIvlPA2KwLOsFlJEuJNcGyuFuAE0HHKtCCdXVIOrwSOBTEOUN9drJFVJgpgAC03AEuAy6iJmVjzxCzwRbyX7afJSyC971IpAOFKB46fTjUbAQ0HZQAQ8Tq94NnXamcv6dLC11YzqK5lkfp1g+vNNJMb+2Oy51WZaBtUJEOrC0WY7hiH9gJSrOD5OtFt8nG0n/DI/drCq6rqSCF637Hs1+JhuqJztN3A6swCL9OcWqszzydyRwUP34Tcs7P927Ie591O53y/cDZeI8rTMlGSIuluzC2wD"
 }
