@@ -1,0 +1,23 @@
+name: Validar dependências de mídia
+on:
+  push:
+    branches: [feature/ratec-fix-video-deps]
+    paths: ['.github/workflows/validar-dependencias-midia.yml', '.github/workflows/postar.yml']
+  pull_request:
+    paths: ['.github/workflows/postar.yml', '.github/workflows/validar-dependencias-midia.yml']
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar e testar imports, sem credenciais ou envio
+        run: |
+          python -m pip install -q "pillow==11.*" imageio-ffmpeg
+          python -c "import PIL, imageio_ffmpeg, tiktok_bot, whatsapp, video_nativo; print('MEDIA_IMPORTS_OK', PIL.__version__); print(imageio_ffmpeg.get_ffmpeg_version())"
+          python -c "import tiktok_bot; e = {}; assert isinstance(tiktok_bot.vaga_agora(e), bool); print('SCHEDULE_CHECK_OK')"
