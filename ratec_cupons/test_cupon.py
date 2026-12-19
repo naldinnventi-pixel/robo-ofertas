@@ -1,7 +1,7 @@
 import datetime as dt
 import json
 import unittest
-from cupon import fresh,text_msg,TZ,DATA
+from cupon import fresh,text_msg,digest_parts,TZ,DATA
 class TestCoupon(unittest.TestCase):
     def setUp(self):
         self.now=dt.datetime(2026,12,19,1,0,tzinfo=TZ)
@@ -16,6 +16,12 @@ class TestCoupon(unittest.TestCase):
         self.assertFalse(fresh(self.data,self.now+dt.timedelta(days=2)))
     def test_reject_unknown_host(self):
         self.assertFalse(fresh([{**self.data[0],'link':'https://evil.example/coupon'}],self.now))
+    def test_digest_keeps_all_current_coupons(self):
+        records=[{**self.data[0], 'code':'PROMO'+str(i),'rules':'Condições: '+('a'*300)} for i in range(20)]
+        parts=list(digest_parts(fresh(records,self.now),self.now))
+        self.assertGreater(len(parts),1)
+        self.assertTrue(all(len(p)<=3800 for p in parts))
+        self.assertTrue(all('*PROMO'+str(i)+'*' in '\n'.join(parts) for i in range(20)))
     def test_reject_future(self):
         self.assertFalse(fresh([{**self.data[0],'verified_at':'2026-12-20T01:00:00-03:00'}],self.now))
 if __name__=='__main__': unittest.main()
