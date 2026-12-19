@@ -775,7 +775,13 @@
     "MLB4264540139": 1797699026.9596598,
     "MLB8116839104": 1797699026.9596598,
     "MLB5553428135": 1797699026.9596598,
-    "shp_18198179258": 1797699026.9596598
+    "shp_18198179258": 1797699026.9596598,
+    "MLB6116176500": 1797699631.5356708,
+    "MLB5676645125": 1797699631.5356708,
+    "MLB5342037913": 1797699631.5356708,
+    "MLB7946714462": 1797699631.5356708,
+    "shp_22498904690": 1797699631.5356708,
+    "shp_22994995312": 1797699631.5356708
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -783,11 +789,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "bobina picotada sacos plásticos saquinhos para alimentos freezer microondas": 565,
-    "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 Azul 40 Br": 566,
-    "Fone De Ouvido Qkz Ak6 Ultra Gamer Músico Com Mic E Case FLUX": 567,
-    "Creatina Monohidratado Pura 600g Dark Lab - 100% Pura": 568,
-    "Mouse Gamer Wireless com Conexão 2.4GHz Estável": 569,
     "Panela De Pressão Elétrica Digital 6l, Fmaxx, Inox 1000w": 570,
     "Calça Jeans Baggy Masculina Balão Larga Carpenter Streetwear Skatista Wide Leg P": 571,
     "Dissipador de Calor Para SSD NVME e Vídeo Game com Thermal Pad": 572,
@@ -1082,7 +1083,12 @@
     "Teclado Mecânico Gamer Titorion TM-002 60% com Switch Vermelho para PC": 867,
     "Mini Power Bank 10000mah Portátil Com Lightning E Tipo C Preto": 868,
     "SSD M.2 NVMe Kingston NV3 1TB - Ultra Velocidade para Seu PC ou Notebook!": 869,
-    "Furadeira Parafusadeira De Impacto 48v 2 Baterias Com Maleta Amarelo 127/220v": 870
+    "Furadeira Parafusadeira De Impacto 48v 2 Baterias Com Maleta Amarelo 127/220v": 870,
+    "Furadeira De Impacto Profissional 21v 1350rpm Com Bateria Amarelo 127/220v": 871,
+    "Teclado Mecânico 60% Vinik Anihi Red Switch RGB ABNT2 USB Preto": 872,
+    "Monitor Gamer 24'' LG Fhd 144hz 1ms Hdr10 Hdmi Vga - 24u411b Preto 127/220v": 873,
+    "Suporte para Placa de Vídeo GPU Ajustável Nvidia e Radeon Universal": 874,
+    "Carregador Portatil 10000mah Com Cabos Integrados E Display": 875
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1126,8 +1132,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 6,
-    "geral_pg": 1
+    "busca_idx": 9,
+    "geral_pg": 2
   },
   "tiktok": {
     "usados": {
@@ -1222,5 +1228,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "BdHt90bWdZIxasazLEFuv/73E+xQZmC/jiR5Z5PpIQ5LQKeVXEcwA1GIQq68CnBV9X2CJmkWEfS/X2ef+7OpwWHVsEIKBDC3FIGDD/iK6xD4tpX+U7+I6gL0LG4vp9BIT92D4cdfjwzUVAAOMMKdcw5p0XGApVZqjvnoSLBR4TVlbtiK4s7nHU6PM4D2FdQBVlELb14OuFFf2c+2A7372A0Dg8CgsysygBETzb72yRHwqfMp2F9xBR0l0I8PtFryBGQTuySfzu7EXPmZPQ0EROlK5onrAS3QeOmR0+ZN72t/j5mlxJoFb5LuTt8FG+KyZZ9SOK7ulnuvR1//63Usty0tDluIXwSM4VtVV4mHwzMmyZVaL584vaYGPFH1tHCmyWq895ybQZl5EwLdewzDl2XJ/7dDydTL4Ko7F102TNlKqint7fsBLq47gFg1qiwyoPnEqV29EAA5PHIg94tPpKjcqyWpjZbOiAhbFNPNmRPI40wQFn9Otcc6GOXv+RUQwt9nXxrviEH5I+xnlTe441mN8SJv"
+  "cofre": "KVFnb9Ho+qyBL8uXksU2CivTFiNPpm4xHh/N/EGtL9wTZ2MHWHlM3X6xsX20eP9qqEm30evx9vy6qoi2eKpqpPnJSYiXROt00k92sa+QpakeppNr8yub0t6dfficnlChPnjSVXStV6U17oQ+y8gDAsHuuPpSdeuc+SCdYe1sS+yTFaQHI17ropGdezYGSipclg+C2qW5MWHp/zOSKCZd8PofFi1z2MTTaMaZ8U46/LEGjDdQU+SAzDQHKJNLAn5MI2lrmsmmZKfXvZ1bLo3S1UjBF2Hvykmk7hzvAVx0DShf1yRVh/kR/GTLnyawbo5fvIkNkCylUYKrBmBiRKKYDCenLFW5Bl4RV7gYaggUT4lWKVIJPscaXo+yGKaTswz7mLFj+e4KbZtu9/xJe5ea+o5IboIh+WkkDWvFVodLERbQz0A8vK83R0Jyj/WGc2Z8ZsRsXbKgmfgwvigyhBc9ainleboTwcSWG+ERmMjaJ3aMcJKikCXdDIlLjlFT5Z0WZGJ706avWOI8QjAXfbQr5CfUYUUZ"
 }
