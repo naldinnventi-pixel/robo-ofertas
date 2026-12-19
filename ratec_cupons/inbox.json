@@ -2,23 +2,85 @@
   "date": "2026-12-19",
   "coupons": [
     {
-      "store": "Mercado Livre", "label": "Meli+ tecnologia", "code": "MELIMAISTEMTEC",
-      "benefit": "10% OFF", "rules": "Exclusivo Meli+. A partir de R$ 199, limitado a R$ 100. Divulgado em 18/12; confirme se continua disponível.",
-      "link": "https://mercadolivre.com/sec/2eyd4MA", "affiliate": true,
-      "source": "https://www.melhorescartoes.com.br/cupom-mercado-livre-20-off-18dez26.html",
-      "verified_at": "2026-12-18T12:01:00-03:00"
+      "store": "Mercado Livre",
+      "label": "Meli+ tecnologia",
+      "code": "MELIMAISTEMTEC",
+      "benefit": "10% OFF",
+      "rules": "Exclusivo Meli+. A partir de R$ 199, limite R$ 100. Fonte externa (visto em 18/12 às 18h12); confira se ainda está disponível na sua conta.",
+      "link": "https://www.mercadolivre.com.br/cupons",
+      "source": "https://cupomspot.com.br/cupons/mercado-livre/hoje",
+      "verified_at": "2026-12-18T18:12:00-03:00"
     },
     {
-      "store": "Mercado Livre", "label": "Cupom 20 por cento", "code": "BHDJEBU",
-      "benefit": "20% OFF", "rules": "Acima de R$ 119, limitado a R$ 40. Verifique produtos e contas elegíveis.",
-      "link": "https://www.mercadolivre.com.br/cupons", "source": "https://cupomspot.com.br/cupons/mercado-livre/hoje",
-      "verified_at": "2026-12-19T00:07:00-03:00"
+      "store": "Mercado Livre",
+      "label": "Cupom 20 por cento",
+      "code": "BHDJEBU",
+      "benefit": "20% OFF",
+      "rules": "Acima de R$ 119, limite R$ 40. Conforme fonte externa, restrito a quem já havia resgatado. Visto às 01h41; confirme no app.",
+      "link": "https://www.mercadolivre.com.br/cupons",
+      "source": "https://cupomspot.com.br/cupons/mercado-livre/hoje",
+      "verified_at": "2026-12-19T01:41:00-03:00"
     },
     {
-      "store": "Shopee", "label": "Lojas Oficiais (resgate)", "code": "",
-      "benefit": "20% OFF", "rules": "Lojas oficiais, limitado a R$ 20. Resgate no app; disponibilidade varia. Validade divulgada: 20/12.",
-      "link": "https://shopee.com.br/m/cupom-de-desconto", "source": "https://cupomspot.com.br/cupons/shopee/hoje",
-      "verified_at": "2026-12-18T15:14:00-03:00", "expires_at":"2026-12-21T00:00:00-03:00"
+      "store": "Shopee",
+      "label": "Lojas Oficiais (resgate)",
+      "code": "",
+      "benefit": "20% OFF",
+      "rules": "Fonte externa: lojas oficiais, limite R$ 20. Resgate no app sujeito à disponibilidade. Validade divulgada até 20/12; valor mínimo não informado.",
+      "link": "https://shopee.com.br/m/cupom-de-desconto",
+      "source": "https://cupomspot.com.br/cupons/shopee/hoje",
+      "verified_at": "2026-12-18T20:01:00-03:00",
+      "expires_at": "2026-12-21T00:00:00-03:00"
+    },
+    {
+      "store": "Mercado Livre",
+      "label": "Cupom WHJEURB",
+      "code": "WHJEURB",
+      "benefit": "15% OFF",
+      "rules": "Acima de R$ 299, limite R$ 60. Fonte externa conferida no ML às 09h01. Produtos, conta elegível e prazo não informados; confirme na loja. Link sem rastreamento de afiliado.",
+      "link": "https://www.mercadolivre.com.br/cupons",
+      "source": "https://cupomspot.com.br/cupons/mercado-livre/hoje",
+      "verified_at": "2026-12-19T09:01:00-03:00"
+    },
+    {
+      "store": "Mercado Livre",
+      "label": "Cupom SJBFJGK",
+      "code": "SJBFJGK",
+      "benefit": "15% OFF",
+      "rules": "Acima de R$ 89, limite R$ 20. Fonte externa conferida no ML às 09h01. Produtos, conta elegível e prazo não informados; confirme na loja. Link sem rastreamento de afiliado.",
+      "link": "https://www.mercadolivre.com.br/cupons",
+      "source": "https://cupomspot.com.br/cupons/mercado-livre/hoje",
+      "verified_at": "2026-12-19T09:01:00-03:00"
+    },
+    {
+      "store": "Mercado Livre",
+      "label": "Cupom DHIEBAK",
+      "code": "DHIEBAK",
+      "benefit": "10% OFF",
+      "rules": "Acima de R$ 89, limite R$ 40. Fonte externa conferida no ML às 09h01. Produtos, conta elegível e prazo não informados; confirme na loja. Link sem rastreamento de afiliado.",
+      "link": "https://www.mercadolivre.com.br/cupons",
+      "source": "https://cupomspot.com.br/cupons/mercado-livre/hoje",
+      "verified_at": "2026-12-19T09:01:00-03:00"
+    },
+    {
+      "store": "Shopee",
+      "label": "Todas as lojas: R$ 15 OFF (resgate)",
+      "code": "",
+      "benefit": "R$ 15 OFF",
+      "rules": "Página oficial: acima de R$ 189, todas as lojas; botão de resgate exibido. Prazo e condições adicionais não informados na página pública. Confira no app. Link sem rastreamento de afiliado.",
+      "link": "https://shopee.com.br/m/cupom-de-desconto",
+      "source": "https://shopee.com.br/m/cupom-de-desconto",
+      "verified_at": "2026-12-19T09:20:08-03:00"
+    },
+    {
+      "store": "Shopee",
+      "label": "Automóveis e motocicletas (resgate)",
+      "code": "",
+      "benefit": "R$ 60 OFF",
+      "rules": "Página oficial: categoria automóveis e motocicletas, acima de R$ 599. Prazo e condições adicionais não informados na página pública. Confira e resgate no app. Link sem rastreamento de afiliado.",
+      "link": "https://shopee.com.br/m/cupom-de-desconto",
+      "source": "https://shopee.com.br/m/cupom-de-desconto",
+      "verified_at": "2026-12-19T09:20:08-03:00"
     }
   ]
 }
