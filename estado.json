@@ -702,7 +702,8 @@
     "shp_22192883552": 1797639022.1009324,
     "shp_23798855636": 1797639620.2707393,
     "shp_24293312600": 1797640237.5807614,
-    "shp_22194675243": 1797640237.5807614
+    "shp_22194675243": 1797640237.5807614,
+    "shp_58167640679": 1797640841.1191542
   },
   "ultimo_update": 975740737,
   "avisou_grupo": true,
@@ -710,7 +711,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Pen Drive De Alta Velocidade De Metal À Prova D'água , 2TB , 64GB , 128GB , 256G": 487,
     "25/ 50 / 100 Etiqueta Adesiva Feliz Natal | Adesivo Natalino | 4x4 redondo | Lem": 488,
     "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha": 489,
     "Monitor Curvo Gamer 27 Polegadas 144hz 1ms Com Alto-falante Preto 127/220v": 490,
@@ -1009,7 +1009,8 @@
     "Garrafa 1700, 900ml Térmica Prática Versátil Aço Inoxidável Com Alça Transporte ": 786,
     "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo H": 787,
     "10000mAh/5000mAH/3000mAh Carregador portátil indução iPhone MagSafe bateria sem ": 788,
-    "Suporte Câmera Babá Eletrônica Universal Para Berço": 789
+    "Suporte Câmera Babá Eletrônica Universal Para Berço": 789,
+    "Suporte Adesivo de Parede Roteador e Modem Wi-Fi Leve Sem Furar Fita Dupla Face ": 790
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1043,8 +1044,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 18,
-    "geral_pg": 3
+    "busca_idx": 21,
+    "geral_pg": 4
   },
   "tiktok": {
     "usados": {
@@ -1117,5 +1118,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "QvcbYdGZlT4SWDhgWJ+1tE0lif2TIrLc7MwW6xsRNkcrc1bBZ2XFvGP/bEliLpD9A3pUCce2g3IQBG65etr3B3GBPH8f4Zc70x0fnX80oPSbdUyqwWzYttQtUk4VB+Hd7vhpYC8RVkqOSx2XRBjwfEEkfa62wyubQ0e9QAoGzIy/dGhTJarfHOPRfaZsiUf5vPJEjbooOuWzOdLyT4UhiPfSbXFaM+E/PN3ceemD/Umw6EdYeysqmwBjPs3pBLCaXu7x+d3MMe6Tpq32yaJ4IPGelvTT4Jj5q2uS3iqj6bnBc565Zl2RfXRwOo/W6sXXvRx5w33S4+x4EiJTZbKzHWdwMkgeG4kKbcncppEF7rII0FrTouUaXpHmt51ib2ieBKFp0GnKvt9xI9yFjWH0XhAkgYq1p2vmddgrrEf1Ce7enLNbgmy7C6XW2CGBRJ0mI8b8PJI9/2dcnyW/5CAMVKJrWnLi3FadgBA4Ku094Xk+55XSFmWngsjvmQw+DO3nPUCDI4jCy67EXgjL7jk6OHszDXUi"
+  "cofre": "Y2BI0LfOBtU6VF0e9us7bnjht030Lb6oOzCVIRGjz08mTexm41ic2vfV7VjgrOM3DPoyQc/Pwn2aBte5c+HSqt57eWEnY+6YpHaI+JtoEWR2z5iLOCoh401Co2w8m/TX/r7gvi+9AC2/Ih9UJ7euQ03w21SmsW2uNDNPq3xw1KSf+O8HyCNjNxggRWf+mPgf7qtpRcECxWBgCCpqJmPxOHd0IpzQ43+KtIDdPnIM6VnG25T/yHri8rnVSaxu0JlUPLPPhHbUuXpPItFfdauS4/LsmxkTptszeO0dpuASyDp7alN/6gpBW6i+a0f3p5bidRRRCFe2L9iauL566W92YSSL5G171wi0zMR/OKRAtfHSNKW9JYkPRj8mI9grAvdCEfMouTM1155g44Vo2t5U+N/OoJP0xo/7ZxbGkEdsBCM0njFjxpZDbl732KiFBtB49v5/TJN59z0ix4jXLq8VTu0ffn9T28u0bae7jY/rTfy3nVW6zZZEUPnVLmUkvuvccj3BwqMa7O2ZtwYi9v5z3+o7i/pH"
 }
