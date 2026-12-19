@@ -24,7 +24,7 @@
     },
     "rodizio": 3,
     "expira": 1797519161.864054,
-    "vitrine_idx": 9
+    "vitrine_idx": 5
   },
   "vistos": {
     "MLB5487858133": 1797498361.6047688,
@@ -808,7 +808,9 @@
     "MLB6428241778": 1797715849.003944,
     "MLB4067339459": 1797715849.003944,
     "MLB6679142718": 1797716424.5331738,
-    "MLB7846703616": 1797716424.5331738
+    "MLB7846703616": 1797716424.5331738,
+    "MLB8155433794": 1797717023.266907,
+    "MLB6844847596": 1797717023.266907
   },
   "ultimo_update": 975740747,
   "avisou_grupo": true,
@@ -816,8 +818,6 @@
   "whatsapp_vaga": "2026-12-19 18",
   "whatsapp_ultimo": "2026-12-19T18:02:00.659637-03:00",
   "mensagens": {
-    "Escova Limpador De Ventilador Espanador De Pó Flexível Para Limpar Ar Condiciona": 601,
-    "Kit Pilhas Clacier Recarregável 4700mAh ou 2700mAh": 602,
     "Parafusadeira Furadeira Sem Fio A Bateria 12v 3\\u002F8\\": 603,
     "Controle Remoto Smart TV Universal Compatível Samsung": 604,
     "Suporte Universal Fixo Para Smart TV LED LCD TV 4K Parede Painel 10 24 32 43 50 ": 605,
@@ -1115,7 +1115,9 @@
     "Monitor 19 Led 75hz Hdmi Vga Gamer Cftv Escritório Hd Preto 127/220v": 905,
     "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, ": 906,
     "Olevs Relógio Masculino A Prova D'água Quartzo 9931 Prateado Azul": 907,
-    "Teclado Gamer Redragon Fizz Rgb Mecânico Switch Marrom Abnt2": 908
+    "Teclado Gamer Redragon Fizz Rgb Mecânico Switch Marrom Abnt2": 908,
+    "Tablet 10.8 Android 15 24GB RAM 512GB WiFi 2.4G e 5G Kit Completo Caneta Teclado": 909,
+    "Monitor Isync 27 Polegadas Full Hd Led Hdmi Vga 75hz Preto 127/220v": 910
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1159,8 +1161,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 25,
-    "geral_pg": 10
+    "busca_idx": 28,
+    "geral_pg": 11
   },
   "tiktok": {
     "usados": {
@@ -1255,5 +1257,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "Pp7SEb0vtmhHzpOLjH/nzqpTRy8D2vz3kloe4hAUv/NoxxBAlnihla3xmp5xM5RQNDIjDcfiigfU3lABC1kG6i7lPF7Vsp5wNxT7aLi0/v0+XRQKSkO9nMKuFu++PSRzWOQtLpi6NFkB3DaaBR3niEbloAAIlwBjTp831UCRZWuGhd4aG5Go1bQPE3vAYkgxAmWZlt4lqbxEKhFw6hEM/6tdRp1gcbffuCbTnqYMdGPFpON27sUWDS/4LB0SOf9VE0VoRACxm8Z4/dOlveQe4z4N0f+88T8A+GHMKgcs/j73ExMA7zaRP/n8Zk7SsB4HVZdxGfwGusLEzBw+7ph0CaNmV+S8jaBkTHRnVFxtQutxgANrwLlEaSn6fvuw+ghdsICEC9kkOLA8VBO9LFSHiPtVG6csh/R8f3g0kDjvou+m94QY5B7a/NiV7app/o0WiTTMr8ClDjXMoPsfOZTlUqI+C+SZtTYZvKiGxdNttjgkOeRmqjDs5Hu6cU8dccPmiIlpsGFkbd7vYhMARQ5zl/VzgVVa"
+  "cofre": "CdsDuLPdt1e6zd3fFUxHP9MAZU/P3RmM65kYKSoIJJtn1MNFgSiG7qpQFOYASZ1SeEhPp8tYr3kjD/9pHWSOaj3YneNx8v8yjV1AcMyVWYDWRztVGljBiaF+NOiKbxdHU3+/Mr9aTB0y3uKdo5ss/l/KhRJJWpiXvUSviR+DxHUm+tBBK6fblLToixhsUk1cHdl3PNtlrVmHg5Mb1vLNgGPXOZs/thqQJxZVGn46y0qhJ9ScqnKb2d4KXItoUmht79RW1VEQ8J/O8YRqwwPGL62xq8M67i5Ov0TtkmxTXy/U9BprhuSh/ndU3Gjkcg0goWIXhBxXTo/ZkpY5bA09AFujrm8kOvPLvypvg/DnxmyF407Y7UhaEmnnAm4jY3IcqFtw/jmsstSTznypldoebhkgRMEiWMtMBL0Ebftppxhga/HoNRF78LQa7WJM1R4YxmVaYCheM3HYn7tR6dbBVryq2v75KG7TAoh/Upt5J6yun1r2ix4yhz8SdWf8fQ/VxWLCtqRzMrAjvAV9BPe7PXMMKoBE"
 }
