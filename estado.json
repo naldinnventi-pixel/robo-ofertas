@@ -713,7 +713,9 @@
     "shp_58214745106": 1797645644.2877798,
     "shp_22494456015": 1797646233.3859806,
     "shp_58263751179": 1797646821.781795,
-    "shp_58259749592": 1797646821.781795
+    "shp_58259749592": 1797646821.781795,
+    "shp_9212570285": 1797647425.6549625,
+    "shp_45802919132": 1797647425.6549625
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -721,8 +723,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Luminária De Mesa Recarregáveis Led Com Proteção Os Olhos Usb Iluminaria Abajur ": 498,
-    "Webcam Full HD 1080p com Microfone Embutido e Lente Grande Angular para Videocha": 499,
     "Camisa de Compressão Poliamida LISA Masculina Camiseta BASICA Rash Guard Jiujits": 500,
     "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Reca": 501,
     "Dissipador de Calor SSD M.2 NVMe 2280 com Thermal Pad": 502,
@@ -1020,7 +1020,9 @@
     "Microfone Condensador USB Cardioid Rgb Para Pc Gamer E Gravação GM7 D": 798,
     "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Cas": 799,
     "Hub USB-C 8 em 1 Adaptador Tipo C HDMI 4K USB 3.0 RJ45 SD TF PD 100W Docking Sta": 800,
-    "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note ": 801
+    "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note ": 801,
+    "Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition": 802,
+    "Prateleira Suporte Roteador Invisivel Parede Wi-Fi e Controles MDF Organizador D": 803
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1054,8 +1056,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 17,
-    "geral_pg": 14
+    "busca_idx": 20,
+    "geral_pg": 15
   },
   "tiktok": {
     "usados": {
@@ -1128,5 +1130,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "3PXH1mRforgBa/9Hz+eCl9gx2P87ltPqQOUGORlFMWiyIiC3mtHtcpweOfgZkdAHQ9pmxrq5R+kL0gjetBaoqwRMLM1VAckF6ellqmaeYBQYDKoaif05aW6+NyROXYm8EoFPHIFhwNfZ33aLpHnyVKhCoA5L4AgTUnN8P8sxHCi+yiEuXRSfOvTd7goUgkbvMybFaOXrsRkzxtWHuCvL/8BeibvhvBaoMfhHGsmYvKi5SSiLNr6aXlJuFiO/q11B9ofksv0XKsumxS05aICVsiyjNOF5i2+lKtBgImVEG7un1nL2IiJsL2txllOpnj16pLyK7lqnfoeiMoMjjcQtbRam9ff4O8eDZ1V3t7oEITctsyJcSzYZyQjsTv1zqc9Lg3bMIKWWnYL+Psrd7pYqIeqOGGzZDAjn6Le1CAyGt1KqN0UFMvbRHP4+LH28HXdiyOnuZO0OAv5WLFQkmBB31CUTUwptSSivevlXFsnMxvTeJhaV5bRG64lErkp6llVwPoF1AagtEm5+pVEFzY3KAUUCs/xy"
+  "cofre": "7+76NDx6d5dvAFhItEmhGtoeU9ew2PXh6637/MqDBchsSesk6HKDq7t+0qOXFN6JzCwNiVr0q5aYsDIuZeZtcx7Ve3dreZ5whqc41m5jRSlcTNafi1PhJMy120eeogirBsQGKzgSpvruzRvk+VxxnlF5rbU7YJobT3CgavlZ57Voun8vtjz8eVmJnFO9XTzBn9fwR/an82Ova9oslh6JUGNNMFjJn2IdYbkK9j61VZkIkoQpz/qGlNgpb2zbzpbRVMn/8vc2ghcsvab9Kl3kENcNbZja0DZ1lew6GtDMZ4WO1AIwo7fHa+5q4/Mq2dV6Qmegn03d3FKIutuD+A6SvVpB4T9ExBQe2DxZW5sS9YVycqHwq/SLimhJpb86bKzRVMXBcEyj6ANYtghCQVIg85H3KlH6Sb1DeLd9StIOQ8byDI9ITA2GNGaPvwikFOYJBokcYmh6jzd/VmBz50MhahvkJir1EmKsS3hotsXMG6xMoO74CEYgj7LKbiUN7oERAqkybq8+X2myiqq9YnaWhnWvkOsi"
 }
