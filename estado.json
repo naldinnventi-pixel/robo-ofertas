@@ -753,7 +753,11 @@
     "MLB3456075419": 1797695424.932263,
     "MLB4277201923": 1797695424.932263,
     "MLB4612343149": 1797695424.932263,
-    "MLB5112726435": 1797695424.932263
+    "MLB5112726435": 1797695424.932263,
+    "MLB4169895537": 1797696031.8989792,
+    "MLB5498771233": 1797696031.8989792,
+    "MLB8131575410": 1797696031.8989792,
+    "MLB5147603499": 1797696031.8989792
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -761,11 +765,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Kit 12/24/36 Forminhas Silicone Cupcake Empadinha Air Fryer": 540,
-    "Monitor Gamer Pivot 24 Ox Órbita Ips Full Hd, 165hz, Hdmi Preto": 541,
-    "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD": 542,
-    "Adaptador 8 In 1 Hub To 2.0 3.0 HDMI 4K RJ45 Network SD TF Extension High Speed ": 543,
-    "Led Teclado Gamer Mecânico Com Luzes Rgb Intensas Ideal Para Seu Setup": 544,
     "Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz B": 545,
     "【Fone De Ouvido Sem Fio Fone BluetoothTWS Compacto com Case | Som EstereoCompact": 546,
     "Notebook Gamer Intel Core I7 | 16GB RAM + 512GB SSD, W11 Tela 15,6\\": 547,
@@ -1060,7 +1059,12 @@
     "Teclado Mecânico Redragon K617 Fizz de 60% com Switch Brown, em Português Brasil": 842,
     "Monitor LED 20 Brazil PC 20WR - 1600x900, 75Hz, 5ms - HDMI/VGA - Preto": 843,
     "Carregador Portátil Hardline Turbo 20000mAh com Display Digital e 3 Portas USB-C": 844,
-    "Carregador Portátil Power Bank Turbo i2GO 10000mah 20w Com Display Digital": 845
+    "Carregador Portátil Power Bank Turbo i2GO 10000mah 20w Com Display Digital": 845,
+    "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60%": 846,
+    "Chave De Impacto e Parafusadeira A Bateria 21v 450Nm 4ah Brushless Sem Escova 2 ": 847,
+    "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port F": 848,
+    "Carregador Portátil Power Bank Turbo 20000mah 22.5w universal para iphone samsun": 849,
+    "Teclado Gamer Ajazz Nk61 Mecânico 60% Iluminação Rgb Switch Red Hot Swappable": 850
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1104,8 +1108,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 22,
-    "geral_pg": 15
+    "busca_idx": 25,
+    "geral_pg": 16
   },
   "tiktok": {
     "usados": {
@@ -1200,5 +1204,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "3cUtH52tT4h3iOHEyeoTg2WqC62gy6PrPr9WJs3EJD13YFxcwX/ePFP4REeQcLdckFwE4hvAVqlnXK4sl2uKIgyEXnT2I2o4V3z7I36DaWTM/1nkEAS1rWAmxmsXj9UblqmmJlSXdu1JPmEEPqJfVopHrJihn4RESXga/sgTgYsc+SHMfzc7OibrYJlGSGK7yui4JgCeRUEAGbNWCzAIDTlZcFlecJl9P2d0VXFlAmDTD9kB5XeGXxqVfj+17X0QudemaNl74XRrFJPKx7iYHO6xKAo1dAi+7YDchGpefFuqaUX57PDRt7xUMEJf5Lv4aiLY+5vNu+Rv89eNHMPGEfrD4PlU8/5Syk5pVXXtLMDeHG9jaaJoV5N7sFn3Y/VnhtmQ38/LQEy7+3TuLxik7hDvT6cZVm6xW8LJAM6qYVLAt+1gayrV2evnWEMg23B+6wARStqCuTxI1xSyTSNYfToH3HWAtXQ5psqqSEpI9rb+ZvOnkPBqdWEEJO3CEGaPtk9CFcQTtFxwF2Evt7c+3wW60RmG"
+  "cofre": "KYxul2HcH2VJ/EC9dWeBkewgGEXvO+xzi6GC0UIrKRA9QToL1mbKSWeI1di3P/t+Usm4C4ChK2P9YnHEh7qDwHEy1B+JPfHe9wFc/ozmg1HJ2EUJbkxwYBXo5dhYMWAQNViKd7Z7Zj7qtYYPHLKvcbslosziCIzoWm622J8dIB0EADtbyBkHSmb5CYmxPZHHIXlR6kVK+Br2cX/J6DJ0uVjCOdXlEMUjBq0XdGifWssRynYCyRnnbmiprAn0EhUIv8CQqQlC3RbqRP3hWyR1c9fG3HgQDY4CPQVp9hx+MarFxsC5rmJia5rcHMFEXedJ7J8fuLu9NQFENZpY0mlZHUOY+xMsyIhjkRRJ8Lw+D+bR4CjjbRm/XFv+ET1Z2QabFh/AqGGALphbykYwBkMLHJRxN+sGDK29E1LCsMlaB82fWT/3tcyfBvDyYkasHd4HjWXQas/e+xfDIDoAvyFkTzKDWG/Xhu7XP8mO6nUGtf56R4Acab0038RQbXT4FLUljhKxOTXelMvo6uxGm/g2wqkr0aCi"
 }
