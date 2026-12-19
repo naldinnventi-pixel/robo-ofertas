@@ -794,7 +794,8 @@
     "MLB8011418084": 1797702623.6653664,
     "MLB5561915277": 1797703247.4224486,
     "MLB5692432081": 1797705026.545583,
-    "MLB5042031983": 1797705026.545583
+    "MLB5042031983": 1797705026.545583,
+    "MLB8131863758": 1797706225.4211688
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -802,7 +803,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Microfone Condensador P2 3,5mm com Tripé de Mesa e Cabo para PC Notebook Gravaçã": 584,
     "Novo Smartwatch Relógio Inteligente Assistente De Voz Bluetooth Chamada À Prova ": 585,
     "Placa De Vídeo Gigabyte Rtx 5060 Windforce Max Oc 8gb Gddr7": 586,
     "Frigideira Eletrica Antiaderente Chapa Assadeira Grill Multifuncional 600W 110v ": 587,
@@ -1101,7 +1101,8 @@
     "Teclado Mecanico Gamer Branco 60% Rgb Switch Red  Abnt2 Usb Branco Português Bra": 886,
     "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto": 887,
     "Parafusadeira Furadeira Impacto 48v 2 Baterias E Acessórios 127/220v": 888,
-    "Teclado Mecânico Gamer 60% Led Rgb Switch Blue Anti Ghosting Preto Português Bra": 889
+    "Teclado Mecânico Gamer 60% Led Rgb Switch Blue Anti Ghosting Preto Português Bra": 889,
+    "Carregador Motorola Turbo Power 30w Original Para Moto G34 Cinza-escuro": 891
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1145,8 +1146,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 5,
-    "geral_pg": 12
+    "busca_idx": 8,
+    "geral_pg": 13
   },
   "tiktok": {
     "usados": {
@@ -1241,5 +1242,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "tLCNAYtfIpL6rIQF763SNjtpngh/+SESdhW219YkDnPie+e/aeEM5nxzhgQGgka0NRMCgXEgHYcPoOG3thYQMi+lI3Q4LcYnuosocagJm8y2xndg8cyfAUFZOTyfkOePT6l+aFIfLaiOUZHSDrjYCU/j17RYbqJXl0JPK/TzIGIFyLXccrHQRjdq4aIg8Y9CNDrZWvREIiUFA85lh/Rn3GSofmW2cNqEfUxWNTqTpfmDRBJwBu0N/lB4Lxc+ani9fWsI0rmhtCOWNPFenAAx03zigb8uNkoqB5fQkfIbeI6Z379z2MVAzCH8n5LmGdlWJ3dOe1Z+R0jTu/5M34XD65h4lr83nm6RPZw6dwbVLlQo3X8CvL5BuOghXX8UPHW6nu2WhFUxsB0tKCel031nn2NA7jwzCu6LlemVPVk/BzLN01r888bpqWRfiCTgQ6VsBagciQ2bfadEARCsd8wAj0BKoitHKtCjUTQQKz0RaxBXXDGJD5bi4/nRj6FCY9894WzjNXPUGVqjsu8EmOaMBosd7oZk"
+  "cofre": "OVeERBctkbUeGAq6Ue7sDoSHmaEK2h8jcECQi7Rzz9T5pQ6ptOo2Bd/BNEfFM/o1nui7Xxn3ujAGGJnzmaaZVn4tZosrTPz7mgUiqZ0pyQibA72NbwX8cy6zCChqUyg+3cdd2+9mnUw+xZUygSWNgNvi0nhD2KLMU7CDNLXnB8xBJxn+4SYHjkKjbw81hL01zL1rS+6jyv7JKyxadhDJzyWHmYeW9QL/AxIIzoyGWPEFORz6OKi8re+tlUWKT7DM01cAJl9FrJqDje3q4TKRCYQLjQwqZmvYHbvts7twBQQTIGKODHDodvy8DHkuX9DegfOdTwxIzUHUajA2fL0aoTp4TOdIPKrFg49Hd0F/f8CXokK6vaYeQgcTd0v7oy4KLXc0BtTWE3d2PtYIWZeUXDyBUjaD2vajQEV/ROYS2SgB+ojy3hRd71Q/eVrQr06FIfBI0FeSTSvHkv8deX32Ck881ajjj6Zro+rcFvy4GDDpm7xdo6+TTOxTLyj3jVoB0k4xQmloWRHQkf17oMTZ1kI93SYv"
 }
