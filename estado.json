@@ -731,7 +731,8 @@
     "shp_23094807799": 1797658822.8786404,
     "shp_58201644897": 1797659424.7107773,
     "shp_22499533305": 1797660035.0201395,
-    "shp_19165743604": 1797660640.1676738
+    "shp_19165743604": 1797660640.1676738,
+    "shp_21998076187": 1797666023.5509255
   },
   "ultimo_update": 975740738,
   "avisou_grupo": true,
@@ -739,7 +740,6 @@
   "whatsapp_vaga": "2026-12-18 18",
   "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
   "mensagens": {
-    "Cadeira Gamer Reclinável com Almofadas de Apoio Lombar e Cervical Altura Ajustáv": 516,
     "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequa": 517,
     "Papel Adesivo Madeira Escura Varias Cores 5 Metros x 45cm para Decoração de Sala": 518,
     "Webcam Câmera Full Hd 1080p Microfone Pc Notebook Home Office": 519,
@@ -1038,7 +1038,8 @@
     "Microfone Gamer Condensador Fifine SuperFrame Edition SFM2 USB RGB Black": 817,
     "Cadeira Gamer TGT Heron TC3, Preto e Vermelho, TGT-HRTC3-BLRD": 818,
     "Carregador Veicular Universal Turbo com 3 USB e 1 Porta QC3.0, Carregamento Rápi": 819,
-    "Organizador Gaveteiro Suporte Para Monitor Folha A4 3 Gavetas": 820
+    "Organizador Gaveteiro Suporte Para Monitor Folha A4 3 Gavetas": 820,
+    "Cadeira Gamer Fox Racer Nordic Branca B98": 821
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1072,8 +1073,8 @@
     "https://s.shopee.com.br/9KkT2Wk7Bc"
   ],
   "shopee": {
-    "busca_idx": 8,
-    "geral_pg": 5
+    "busca_idx": 11,
+    "geral_pg": 6
   },
   "tiktok": {
     "usados": {
@@ -1146,5 +1147,5 @@
     "expira": 1797646000.6816826,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "55CG4Rbeb6tIpHW6aUPbnpd3cHe+yHcE8WzmIfZgU1dqdW06QxulUU/+uAXreCJcrqQDKZPKWH71agseV2o2xpt+R6Nyk3w6LwdHCedSWaNkwlxGbgeA57i0T8YTpFeTKYVQ/m3dOXhu8dErnj3cmnhPzE88ErrJwPO/LX+64d2C5fheygGRk/4/U89f50igMZo40qdCFT0vy7qf2FVCisRm9MyCntsppG/TQzayujtDbH/4s7LOQ++/rJEgFp78m9VPC9FWO7n3uDnKJ/yPyvJOOyQ+4LSafdyo+cnmEt7YV9XXaRaqwpkRX/flX5wXeMDnVSLMeybM2TF/FDYiZGd+XkVb8lvRhSoihD/OA6in8aJYUGK/0V0HXmdb+RtLqOke9072dGCPnaN/ZV7Foc+fsLGWpuqpMmaUOTlnGwphmoMIle14sVhMxj2A6TCw0yplZUvo9dl3oJg3/GyvYnOrQ37lNAwLu3AWh8U+AaqLd8nyBzJC7ASCbDzcOrO7FWZmxzTCwxQlGpxXkA9UQ225I+JM"
+  "cofre": "wJ9yjyq0Qrqy7Idcok4WpjDilgkKJL6NSyU5vyDEpcQcy7a3UybRj6eJp2O7qkNfYQtn5+BKrfaMGKsV9KCEBdE26jA+dV9z+o4r8O8mUUMJ5W1AX9io0qBRdkc/k8L1feWhAFOSTKBtNCzlmPZFJQcO5m7LSIa8zBgRkQBF0qf8FSMF2oDH/EQ/w+F2GdARohKv1tDKiIzemRrW9rayHmvwSFqmMlseBrPsXZPHLFvooI2A8G/gDS8zdhrdlh9wFqdF+5Vx1zJE7iDDonA2FS7ab3dlHw9Y+GOGuc0F5S5n5+iIQajNiKizWjdb4LHMUGmMZvNzPOqscZYmeQMLP5/Cmr20hMnpzw4szglDpQ9rSm3UUzZ7Ko2mzXIyD8TtJvYlEvlm612u8+jx1yLQ5tA8y1UnsESkJSHgjANHzWESquqBwY7IIuPSRIBc2M8G1aSCe18Cq8t0nZTkOOUS7mVehY4r4v4j2MBJDqoNSaZx4A4Y3dMTL7dThCsiLn9pfn4vVncfN3KCpL5ayTbNTg8np/pY"
 }
