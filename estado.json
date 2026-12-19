@@ -766,7 +766,12 @@
     "MLB7948039824": 1797697223.4857743,
     "MLB5678841717": 1797697827.4787097,
     "MLB6158816220": 1797697827.4787097,
-    "MLB5102488723": 1797697827.4787097
+    "MLB5102488723": 1797697827.4787097,
+    "MLB6867741698": 1797698426.6907713,
+    "MLB5600779749": 1797698426.6907713,
+    "MLB8045270530": 1797698426.6907713,
+    "shp_21798030664": 1797698426.6907713,
+    "shp_22294191902": 1797698426.6907713
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -774,11 +779,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Notebook, Processador Intel, memória RAM de 16GB, SSD de 512GB, tela de 15,6 pol": 556,
-    "Monitor Gamer 27 Mini Led 4k Uhd 320hz 1ms Ips Freesync Rgb Branco 127/220v": 557,
-    "Suporte Roteador WIFI Parede Sem Furo Adesivo 3m Dupla Face Extra Forte WiFi Mod": 558,
-    "Webcam For Business Logitech Full Hd Graphite Brio 105 Grafite": 559,
-    "Kit Com 10 potes 800ml Tampa Com Trava Marmita Fitness Lavavel Freezer Microonda": 560,
     "Pen Drive de Metal USB 2.0 DataTraveler SE9 - 8GB/16GB/32GB/64GB/128GB/256GB": 561,
     "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Ca": 562,
     "{ORIGINAL} KIT Carregador Cabo E Fonte Tipo C Lightning XR,11,12,13,14 LACRADO l": 563,
@@ -1073,7 +1073,12 @@
     "Parafusadeira Furadeira Bateria 12v Maleta E Acessorios 127/220v": 858,
     "Parafusadeira Furadeira 21v Bateria Bivolt Com Maleta E Kit 127/220v": 859,
     "Inova Power Bank 20000mAh Carregador Portátil 22.5w Turbo Rápida Com Cabos LED D": 860,
-    "Teclado Gamer Mecanico 60% Rgb Anti Ghosting Switch Blue Fps Cor De Teclado Pret": 861
+    "Teclado Gamer Mecanico 60% Rgb Anti Ghosting Switch Blue Fps Cor De Teclado Pret": 861,
+    "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premiu": 862,
+    "Teclado Redragon Gamer Fizz Rainbow Switch Brown Mecanico Cor de teclado Preto I": 863,
+    "Parafusadeira E Furadeira Sem Fio 18v Com 2 Baterias Amarelo-35 Nm - 1400 Rpm 12": 864,
+    "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos": 865,
+    "MousePad Grande Rosa Desk Pad Couro Gamer Office": 866
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1117,8 +1122,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 0,
-    "geral_pg": 19
+    "busca_idx": 3,
+    "geral_pg": 20
   },
   "tiktok": {
     "usados": {
@@ -1213,5 +1218,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "8QZV6Q5wCPBeEE3eC89F8kDgTPp68fHkLJ/zx2SiRi2xRx6YRCol5wSv2lm5pUkdGrEHbM3tNSJk4AQC9bYw9q99APlhn3TLoDK7nzge5Fbq39imJz3OTE4cDP42l6k+6jl8ixH9tdTUaGGpostBdu2hZnzWY7gw6HTMoUiR9aDxILjvD+ToHajvgaM5M9tqjpLjRSyjV2qLOibx+586L1zC9/1jZvKnuwJMOg+2ZY2T425NifBTY2Bexl7MAe7ElKydeoLTamtWMzDRwU8AXfRKrRANN6LTwuy0fplhD7wU7fOzP65ADkfg5J50nvVX7+A0A5h3uBHI6nB2PJ+uhx5gqa7Yhs8qrgc9o1bZWS+3j4BFDqM3fqKV1CcVGtZuvU9kKsT4w/AyQSWPIRcygs6Bsik1H+AN++Vp3tfvCKacnLiDW06e9Ejh10ex/wg24+rr0vjTrK3R7OH4oSTjlI5SLiIwCO4jSUV6DIzCsIbGif4K1BtnucL8hq0qtw69yd+pnKoPSjLQzbkDzrY73yj/N7Xs"
+  "cofre": "z0f+bac8u/Blhs7U47YnetmArNDGlHOSRnAiSmYICtuqm5fN89DqhVkKZ4RuEAxzw3Qc2UeONZiFQza6dnwr3brAZG7hi4t4rjGqPOCGdtTLM7dFiidx7dIi3g3GHvYobIMh0E+LRlb9dJxRO0obo/mgYj+FniIBU/8nPNkF71OdOIpCMBwjNrWe0neXOdLK5gPc41osv7vdNWF7pXsuvSScSAGalqoVlMqVFzHB0W/npWE+a98nL5tile8dcsVICJtUHzC7pf4iDWhxQQ+uU/dRR2O3h2YTFnVlFfAF1B8r99bnbP7BRjzikEhYB+mNacOYG1L5z8F2zBhx3gUp2vPlcjTcU+AMdIbi9HxlDl0DKEGBtNQwvt9iSaq46uWETN3cLLIMOX3TcU3Ucb1vyyjiHKAl97es47iJ+zEPc70JupA7UdssIv3o4UfolOVLs4tupgz8qHnKs09l5oGz5Vdsp/3yWWiBLSLjCiHeIPniiQpbusf4qw6vEnTzlqneXAv8ABtovyxhjKNvCsfdtALxHPMz"
 }
