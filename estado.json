@@ -748,8 +748,8 @@
   "ultimo_update": 975740739,
   "avisou_grupo": true,
   "boas_vindas_id": 97,
-  "whatsapp_vaga": "2026-12-18 18",
-  "whatsapp_ultimo": "2026-12-18T12:02:09.148046-03:00",
+  "whatsapp_vaga": "2026-12-19 12",
+  "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
     "Kit Mobilador Completo Hub Tipo C Mouse Gamer Teclado Uma Mão Mouse Pad Tripe": 528,
     "Furadeira De Impacto 3/8 Profissional 2 Baterias 21v Bivolt Amarelo 127/220v": 529,
@@ -1094,8 +1094,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 4,
-    "geral_pg": 9
+    "busca_idx": 7,
+    "geral_pg": 10
   },
   "tiktok": {
     "usados": {
@@ -1105,9 +1105,10 @@
       "shp_23494413505": 1797606143.831191,
       "shp_58204629642": 1797631933.89895,
       "shp_23594336224": 1797639120.3932872,
-      "shp_23294534939": 1797674510.3261483
+      "shp_23294534939": 1797674510.3261483,
+      "shp_23098979052": 1797692530.019708
     },
-    "busca_idx": 21,
+    "busca_idx": 24,
     "posts": [
       {
         "quando": 1797544892.3958678,
@@ -1115,7 +1116,9 @@
         "gancho": 0,
         "pid": "shp_19651910894",
         "titulo": "Luminária Lustre Pendente Abajur de Teto Quarto Sala Decoração Iluminação Decora",
-        "video_id": "7720591769246649620"
+        "video_id": "7720591769246649620",
+        "views": 42,
+        "likes": 0
       },
       {
         "quando": 1797552089.842872,
@@ -1164,6 +1167,14 @@
         "pid": "shp_23294534939",
         "titulo": "Microfone Condensador Cardioide USB RGB Profissional para Games e Lives com Trip",
         "publish_id": "v_inbox_file~v2.7720953091713517576"
+      },
+      {
+        "quando": 1797692527.3898058,
+        "cat": "eletronicos",
+        "gancho": 6,
+        "pid": "shp_23098979052",
+        "titulo": "Projetor Portátil 4K HY-103 Smart Android WI-FI Hd 1080p Espelhamento Celular",
+        "publish_id": "v_inbox_file~v2.7721030204097693702"
       }
     ],
     "feitos": [
@@ -1173,10 +1184,11 @@
       "2026-12-18 12",
       "2026-12-18 19",
       "2026-12-18 21",
-      "2026-12-19 7"
+      "2026-12-19 7",
+      "2026-12-19 12"
     ],
-    "expira": 1797681401.4469862,
+    "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "+4hTruh8y1K/sN/9MIy6UEWznqHa9Ui2OBtI+RUvWbQklTVuiyY0YWgMKItsZDVEwAUw44VlDwOSmnlLNBaQMLjv4UZkrzCzIlC5xbnDfIrDkEnSJomv9TmNxUsH5ihu+sBA6IQXaXgrkUQwKQ5ycWq9aJ4lFRmM/QFCnSjhCYzFuU1DCMCaXOhaU/8s3KuZA7bMrlqnOmQg1Ij8SmwXNhtqdKWkERNkfGpFAMzUxQ27oIPbPD1c73D2L4D02XVoTXMMPmjZsWyqB4eRvXzHdZ2S/+L9NB8siOGqYkhcY3Wis4i4IA+BKbbXxievn09et70ZFK2hk4V4oIO2iYjf4fvZtDQSEqa8Mv5/+rTOZXgXeAltnbPUburnTmRZ0x6e4YWBKjQgGCJPB8+O+HkZBwFQAi840VAuplLk4sEoME57ZindTgbTRI06LOE6Yf7rovCaVbmJG1XZxk/sh7eMcLrfgOWx5bZEWbtM846Fp1yFPi5xYmMmwnUzB4+196Zt/2UVO3jauNe5NHZoACcpMOWRq/PD"
+  "cofre": "XcU3cYpGeCT6Fz25RwH50k42mO7WEmh3OBrPv49pUUEd58BJ0bgYDlK0s/okIJRRugzQmjFGLy5vQ9Yx0ZUKP48Nso7qW1wYFsNZJiU4Z/ogw3nMNVvYT633+QoicRR72xnIGp16XO3oTHorwCvtJfi3CZx991pHlkD8y1ZyB/gyWGMjLh4303sXu7ELnZhYZIakcixe9DOVUmrqhWQjlpaEW2UZgeVDLmHCzQaSRWPhE/8ThWv7yu6oS1pSGUQEQnRNqr+VaDW5eqVqvUFTYfZUXaLSlv+7iVKzUXtfwANTVD6Yt99dzGjbmVoYSger5g+4OPQ0RrxsbIqZwPdDKXkedNiWGrvXd67qCuhNLqOF3cSYI9hu/I2fYAfJMxaBcIJz6PZirSqyuEHye2m+4bGOA96x1PHuaaaCe2fK3w+DwL56s3dKLjTQW/xOOq8wor/bELKwi2noSA6dga9QBW3SgHr4XjeUI/QPeYzj+0rdbaFhJg1PFY3RSZseH4b4JbFSZqxakOXl0jpjD0KG3+tprRny"
 }
