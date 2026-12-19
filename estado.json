@@ -784,7 +784,11 @@
     "shp_22994995312": 1797699631.5356708,
     "MLB5448313361": 1797700223.6708777,
     "MLB4268042659": 1797700223.6708777,
-    "MLB7168740128": 1797700223.6708777
+    "MLB7168740128": 1797700223.6708777,
+    "MLB8027532402": 1797700824.1786752,
+    "MLB5665056537": 1797700824.1786752,
+    "MLB6108363652": 1797700824.1786752,
+    "shp_40331456554": 1797700824.1786752
   },
   "ultimo_update": 975740743,
   "avisou_grupo": true,
@@ -792,10 +796,6 @@
   "whatsapp_vaga": "2026-12-19 12",
   "whatsapp_ultimo": "2026-12-19T12:01:49.461815-03:00",
   "mensagens": {
-    "Fritadeira Air Fryer Dako Digital 6 Litros 360° 4 Em 1 Cor Preto": 574,
-    "Headset Fone Gamer Led RGB com microfone USB e P2 Para PC Computador Headphone V": 575,
-    "[Fone de Ouvido Sem Fio Bluetooth 5.3 Alta Qualidade Compatível com Android e iP": 576,
-    "Memória DDR4 Spectrum Blitz, 16GB, 3200MHz, Preto, ST-RM-BZ16G32C16WD4": 577,
     "Kit 4 Capas Almofada 40x40 Suede Luxo Zíper Invisível Decoração Sala Sofá Quarto": 578,
     "Webcam com Microfone Full HD 1080p Giratória 360° Ajuste de Ângulo Livre para PC": 579,
     "Fonte Gamer Zeus 500w | Rise Mode | Selo Teclab Preto": 580,
@@ -1091,7 +1091,11 @@
     "Webcam Full Hd 1080p Microfone Pc Notebook Home Office Nova Pronta Entrega": 876,
     "Carregador Power Bank 20000mah Portátil Turbo Rápido 22.5w Preto": 877,
     "Parafusadeira Furadeira De Impacto The Black Tools Profissional TB-21PX 2 Bateri": 878,
-    "Teclado Gamer Redragon Crescent Rgb Abnt2 K524-rgb-pt Pto Preto Português Brasil": 879
+    "Teclado Gamer Redragon Crescent Rgb Abnt2 K524-rgb-pt Pto Preto Português Brasil": 879,
+    "Power Bank 20000mAh Carregador Portátil Turbo 22.5W Carga Rápida Display Digital": 880,
+    "Parafusadeira Furadeira Ayefall Torque 60nm Com Kit Brocas Preto 127/220v": 881,
+    "Monitor Gamer Curvo 24'' Fhd 144hz 1ms Com Alto-falante Hdmi Preto 127/220v": 882,
+    "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fideli": 883
   },
   "em_divulga": [
     "https://www.mercadolivre.com.br/placa-mae-gigabyte-b550m-aorus-elite-am4-ddr4-hdmi-m-atx-cor-preto/p/MLB22492221?matt_word=samuel10santos06&matt_tool=96833758",
@@ -1135,8 +1139,8 @@
     "https://s.shopee.com.br/1Cp6CLDzo"
   ],
   "shopee": {
-    "busca_idx": 12,
-    "geral_pg": 3
+    "busca_idx": 15,
+    "geral_pg": 4
   },
   "tiktok": {
     "usados": {
@@ -1231,5 +1235,5 @@
     "expira": 1797699417.2589865,
     "escopos": "user.info.basic,video.list,video.publish,video.upload"
   },
-  "cofre": "EcwqEt7emMB4ri886ZqYwISKQTzjwmjryVIhC8Ey8ynxJpB+VOhtWFXmQodIP8qFTPoKC1TZn5FXa+a/G5G0JCLL+B1lnLCJyFRhxFMwlS/IzTIQ7omvnjow0o4sNtn/mOaS/mPYSHR+9WuxsnopZTNK5HjnuuO/reZHiplSHb4bgSA4QSDhCKHNo0MKZvBfK7Z3/guj/U7JqLiluj1qWVWnM5IPV6s3aUqDOYM39ZzwAxEai9MTSQQerpZ65yhwtkI1llgJzDmn8VldjRguhHOHSjPd7U0PhSKr2rfqZz45ssN75p2ppmFdbHD7ZkBbPg2ovQ+yxlyfh+5XeylfL/OhHohijzkq3qXRjhiTvDBDkSboLb7MXa5q2n5OK5/6WssPSdZAxHQAv0pt8z7pJ4AK9A2Rz8psJKa8Dv2/W2Uo2QZzeYafTDFrHGadt8Q5Zd+czvwQGEzzTDq8rUWNTvtAQdJhZ/mve2Jo0WW7HtqVejcM1DmNouOoc3b2KpEZlPZaNvFNXfiZKrucyYrBVhXshkNr"
+  "cofre": "C5slYRZnrLh0zVe51el7zHUqjYSdgoegPWmm/2TI0dzVBAfdZK6cCIqAOAH/dXJrZ9xF0e/2kBmmTH2BbcYL8bSpRieDLNt027S0uEnA3COuKcm5rWjNxRGuSP55BhFY8jJzQCbwwBMqIMnUQqw+2Nc7Hi5DrffHNLNjqFP7hJnM2V44LIE5eI9C4uOgR6NxoOFK3Rv9XFJgEO6GsW3ItqVrUtkvH3JMGv0I1WEVa8xOFABo+h+bgq1QHbT7qqI8BErmziE1PA9A4kF+GnnLdApvhc9s5Xfjb14CDzsvuemM29ScPXjNnUemk+RdXx6olWahu1NQjj7v425Kg1I6mA7MI8sb1Arkpr8jfSEzc0hoa46RGhpKLC2lnGckmOSt0WpX/89GiMbcQ40DxQoarRP8fBNEqUqH0cWElErv1b22cvAtkUuCXcAJJOnqsNEs48jXoE2aOnVz5GvlkRXVYG7AwFbH7fQFt491D5fSDKHTWlYsItvh0+T/Zm/DPcB1jX2z4Y/32Pzh1Ty8SgBhHgDvvSnw"
 }
