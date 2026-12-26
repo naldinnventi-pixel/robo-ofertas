@@ -8,7 +8,7 @@ import base64, copy, hashlib, hmac, json, os
 
 # (seção, campo) que nunca podem ficar em texto aberto
 SENSIVEIS = [("ml", "token"), ("ml", "refresh"), ("tiktok", "access"), ("tiktok", "refresh"), ("tiktok", "open_id"),
-             ("assinantes", None), ("dono", None)]  # None = a chave inteira (ids do Telegram de quem assina os alertas)
+             ("assinantes", None), ("alertas_pendentes", None), ("dono", None)]  # None = a chave inteira (ids do Telegram de quem assina os alertas)
 
 
 def _chave():
